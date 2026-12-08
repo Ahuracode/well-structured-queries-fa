@@ -120,3 +120,11 @@ The user reported again that lessons after 9 (e.g. lesson 50, pagination) were s
 - Homepage FAQ (`assets/fa-f83331fc.js`, demo-only wording — the source translation in `../translate/shell-fa.json` is untouched, it still faithfully mirrors the original site): `faq1a`, `faq4a`, `faq5a` now lead with the demo state — all 57 lessons open, no payment, no sign-in — and mention the original site's $5 unlock / $10 All-Access Pass / Google sign-in only as what the real site does.
 
 **Warning: these fixes also live OUTSIDE `patch-build.mjs`** — re-running the script reverts them; re-apply the edits in this section, the "Unlock by default" section and the GitHub Pages section afterwards.
+
+## Drawer opens with all chapters collapsed (2026-12-08, after user report)
+
+The user reported the drawer list ends and does not go further down — chapter 09 (Designing Tables) was unreachable. A live-browser check confirmed the cause: when the drawer opens, the current lesson's chapter is auto-expanded, so its 8 lessons take the space and chapter 09 sits below the drawer's bottom edge, reachable only by scrolling inside the drawer (`.chapters{overflow:auto}`) — which does not work for the user. Chapter 09 itself, its 5 lessons and normalization all exist and open fine once reached. Fixed with a targeted edit (verified locally: chapter-09 lessons in DOM, normalization renders; live drawer behavior to be confirmed by a real-browser check):
+
+- Drawer toggle (`wsq-app/assets/index-CfNQlW8N.js`, `Gl`): on open it used to `scrollIntoView` the current lesson link; now it collapses every chapter (`Z.openChap=null,su()`) so all 9 chapter headers fit in the drawer without inner scrolling. The current chapter still gets the `active` (accent) folder mark, so the user can see where he is; tapping any chapter expands it as before (`cu` is untouched).
+
+**Warning: this fix also lives OUTSIDE `patch-build.mjs`** — re-running the script reverts it; re-apply the edits in this section and the sections above afterwards.
