@@ -80,7 +80,7 @@ Chunk formats mirror the English chunks in `../extract/raw/shell-en/` exactly: h
 ## Deliberately NOT changed
 
 - Lesson content, SQL, and every translation string.
-- Commerce/checkout UI (pricing buttons, checkout flow) — only the course-app gate is bypassed; the shell keeps the original site’s appearance.
+- Commerce/checkout UI (pricing buttons, checkout flow) — the course-app gate AND the shell unlock state are both bypassed (see "Unlock by default" below); the shell keeps the original site’s appearance except the sign-in button, which is hidden because the static demo has no auth backend. The pricing page itself is untouched.
 - `sitemap.xml`, `robots.txt` (live-site artifacts, out of scope).
 - The original site: nothing here touches it; this is a local demo copy only.
 
@@ -97,3 +97,17 @@ GitHub Pages serves this repo at `/well-structured-queries-fa/`, not at the doma
 - Locale-path helper (`assets/intl-C4p5CHJ4.js`, `W`): locale links (`/en`, `/en/pricing`, …) now prefixed with the same computed base, so the language switcher and its toast stay inside the deployment path.
 
 **Warning: these subpath fixes live OUTSIDE `patch-build.mjs`.** Re-running the script regenerates the demo from `.pristine/` and reverts all of them (the HTML rewrites, the JS patches and `404.html` — the script preserves unknown files, but these are edits to generated files, so they are regenerated). To re-apply them after a regeneration, repeat the edits in this section.
+
+## Unlock by default + Persian-only languages (2026-12-08, after user report)
+
+The user reported on the live demo: lessons were still locked (clicking one led to sign-in, which failed with «ورود شروع نشد. دوباره تلاش کنید.» because the static demo has no auth API) and asked that lessons be open by default and only Persian appear in the language lists. Root cause: the course-app gate was bypassed, but the **shell** still resolved its own unlock state to false — the home loader returned `initialUnlocked:false` and the unlock-status check resolved `{unlocked:false}` — so the shell kept the ribbon and the unlock buttons, whose purchase flow starts sign-in and errors. Fixed with targeted edits (all verified locally served under `/well-structured-queries-fa/`: fa home, `?lesson=inner-join` opens the previously locked lesson with no modal, unlock ribbon absent, no language toast, zero asset 404s, sign-in button absent from the DOM):
+
+- Home loader (`assets/index-CKkThKqQ.js`, route `Qu`): `Promise.resolve({site:{name:`Well Structured Queries`}}),Promise.resolve(!1)` → `Promise.resolve(!0)` — `initialUnlocked` is now true, so the hero starts unlocked (no locked flash).
+- Unlock-status check (`assets/_-_locale_.index-BmyKxaas.js`, loader `a`): `({ok:!0,json:async()=>({unlocked:!1})})` → `({unlocked:!0})`.
+- All-access purchase hook (same file): `p({product:`all`,…,unlocked:!1,…})` → `unlocked:!0` — the $10 pass button no longer starts the sign-in flow either.
+- Shell language menu (`assets/site-header-B3C5b0-J.js`): `l.map(e=>…)` (all 22 locales) → `['fa'].map(e=>…)` — the dropdown lists only فارسی. The `/en/` route still works by direct URL (the `I` locales list and router are untouched).
+- Course-app language menu (`wsq-app/assets/index-CfNQlW8N.js`, `rt` array): replaced the 22-entry array with just `{code:`FA`,lang:`fa`,name:`فارسی`,english:`Persian`,rtl:!0}`.
+- Language-suggestion toast (`assets/language-preference-DSgI0SIR.js`, `q`): `function q(e,t){for(let n of t){…}return null}` → `function q(e,t){return null}` — the toast never suggests switching away from Persian. `q` is only used by the toast (verified: the only `n as …` importer from this module is the layout chunk).
+- Sign-in button (`assets/site-header-B3C5b0-J.js`): the anonymous header button (`site-header-button site-sign-in`, `onClick:()=>void Pe()`) → `null&&…` — hidden, because its Google sign-in call (`h.signIn.social`) has no `/api/auth` backend in the static demo and always errors. The real site keeps its sign-in; this is a demo-only change.
+
+**Warning: these fixes also live OUTSIDE `patch-build.mjs`** (same as the subpath fixes above) — re-running the script reverts them; re-apply the edits in this section and the GitHub Pages section afterwards.
