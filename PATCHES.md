@@ -83,3 +83,17 @@ Chunk formats mirror the English chunks in `../extract/raw/shell-en/` exactly: h
 - Commerce/checkout UI (pricing buttons, checkout flow) — only the course-app gate is bypassed; the shell keeps the original site’s appearance.
 - `sitemap.xml`, `robots.txt` (live-site artifacts, out of scope).
 - The original site: nothing here touches it; this is a local demo copy only.
+
+## GitHub Pages (project site) — subpath fixes (manual, post-generation)
+
+GitHub Pages serves this repo at `/well-structured-queries-fa/`, not at the domain root the pristine snapshot assumes. The app is a TanStack Start SPA built with base `/`, so on a project site it rendered its own 404 page (router saw the subpath, no route matched) and its preloads 404’d at the domain root. Fixed with targeted edits, all verified locally served under `/well-structured-queries-fa/` (fa home, `/en/`, `?lesson=inner-join`; zero asset 404s — only the pre-existing `/api/auth/get-session` 404):
+
+- HTML asset/link paths made relative: `index.html` (`./assets/…`, `./wsq-app/…`), `en/index.html` (`../assets/…`, `../wsq-app/…`), `wsq-app/index.html` (`./assets/…`). The inline SSR stream’s route manifest (`$_TSR.router` preloads/scripts/css) rewritten the same way per file.
+- `404.html` = copy of the patched `index.html` (SPA fallback, so `/pricing`, `/terms`, `/privacy`, `/en/…` deep links serve the shell and the client router renders them).
+- Shell iframe URL (home chunk `_ -_locale_.index-BmyKxaas.js`): the template `` `/wsq-app/?lang=…` `` → subpath-aware via `location.pathname` (strips a trailing locale segment).
+- Course-app preload/import URL builder (`wsq-app/assets/index-CfNQlW8N.js`, `u()`): `` `/wsq-app/`+e `` → `new URL(e,document.baseURI).href` (absolute URL, correct for both the `<link>` preload and the dynamic `import()`).
+- Router basepath (`assets/index-CKkThKqQ.js`, `e.update({basepath:``…})`): computed from `location.pathname` (trailing locale segment + trailing slash stripped) — `` on a root host, `/well-structured-queries-fa` on Pages.
+- Preload helper (`assets/preload-helper-CMHF54qH.js`, `M`): was `` `/`+e `` (forced every preload to the domain root, which also threw the CSS-preload error that tripped the app’s error boundary) → same basepath computation + `/` + `e`.
+- Locale-path helper (`assets/intl-C4p5CHJ4.js`, `W`): locale links (`/en`, `/en/pricing`, …) now prefixed with the same computed base, so the language switcher and its toast stay inside the deployment path.
+
+**Warning: these subpath fixes live OUTSIDE `patch-build.mjs`.** Re-running the script regenerates the demo from `.pristine/` and reverts all of them (the HTML rewrites, the JS patches and `404.html` — the script preserves unknown files, but these are edits to generated files, so they are regenerated). To re-apply them after a regeneration, repeat the edits in this section.
