@@ -1,0 +1,1 @@
+import{R as e,d as t}from"./index-CKkThKqQ.js";import{t as n}from"./intl-C4p5CHJ4.js";import{t as r}from"./AuthContext-Colf3MSk.js";import{c as i}from"./useSelector-ClkdxwWW.js";var a=i();function o(){let{locale:i}=t.useParams(),o=t.useLoaderData();return(0,a.jsx)(n,{locale:i??`en`,messages:o,children:(0,a.jsx)(r,{children:(0,a.jsx)(e,{})})})}export{o as component};

@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-XKyaHtl9.js";var t=e({NotFound:()=>n,default:()=>r}),n={title:`ページが見つかりません`,description:`申し訳ありません。お探しのページは存在しないか、移動されました。`,backHome:`ホームに戻る`,goBack:`前のページに戻る`},r={NotFound:n};export{t as n,r as t};

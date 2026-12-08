@@ -1,0 +1,31 @@
+/* Persian (fa) overrides for the Well-Structured Queries shell.
+   Loaded after the main CSS (see index.html). Only adds the Persian font
+   and mixed-direction safeguards; the app's own CSS files are untouched. */
+@font-face {
+  font-family: 'Vazirmatn';
+  src: url('./fonts/vazirmatn-arabic.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+  /* Arabic/Persian blocks only: Latin letters, digits and code keep rendering
+     in the app's own stacks, so technical text stays Latin. */
+  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF,
+    U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC;
+}
+/* Persian-first font stack when the document language is fa. The system
+   stack stays second so Latin/technical text renders as in the original. */
+html[lang="fa"] body {
+  font-family: 'Vazirmatn', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'Noto Sans', sans-serif;
+  line-height: 1.9;
+}
+/* Mixed-direction safeguards: code, SQL and preformatted text stay LTR
+   and isolated, so they never visually reverse inside Persian sentences. */
+html[lang="fa"] code,
+html[lang="fa"] pre,
+html[lang="fa"] kbd,
+html[lang="fa"] samp,
+html[lang="fa"] .mono {
+  direction: ltr;
+  unicode-bidi: isolate;
+  text-align: left;
+}

@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-XKyaHtl9.js";var t=e({NotFound:()=>n,default:()=>r}),n={title:`Page introuvable`,description:`Désolé, la page que vous cherchez n'existe pas ou a été déplacée.`,backHome:`Retour à l'accueil`,goBack:`Revenir en arrière`},r={NotFound:n};export{t as n,r as t};

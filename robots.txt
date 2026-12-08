@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wellstructuredqueries.fyi/sitemap.xml
+
+Disallow: /api/
+Disallow: /wsq-app/

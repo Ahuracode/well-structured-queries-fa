@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-XKyaHtl9.js";var t=e({NotFound:()=>n,default:()=>r}),n={title:`صفحه پیدا نشد`,description:`متأسفیم، صفحه‌ای که دنبالش هستید وجود ندارد یا جابه‌جا شده است.`,backHome:`بازگشت به خانه`,goBack:`بازگشت`},r={NotFound:n};export{t as n,r as t};

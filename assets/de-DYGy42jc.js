@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-XKyaHtl9.js";var t=e({NotFound:()=>n,default:()=>r}),n={title:`Seite nicht gefunden`,description:`Entschuldigung, die gesuchte Seite existiert nicht oder wurde verschoben.`,backHome:`Zurück zur Startseite`,goBack:`Zurück`},r={NotFound:n};export{t as n,r as t};

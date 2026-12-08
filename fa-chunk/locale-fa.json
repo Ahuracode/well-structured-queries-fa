@@ -1,0 +1,2042 @@
+{
+ "ui": {
+  "Learn": "یادگیری",
+  "Practice": "تمرین",
+  "Cheatsheets": "برگه‌های تقلب",
+  "Challenges": "چالش‌ها",
+  "Progress": "پیشرفت",
+  "Search lessons ({key} K or /)": "جست‌وجوی درس‌ها ({key} K یا /)",
+  "Search lessons, clauses…": "جست‌وجوی درس‌ها، بندها…",
+  "Language": "زبان",
+  "Toggle theme": "تغییر تم",
+  "designed by": "طراحی‌شده توسط",
+  "Autoplay steps (P)": "پخش خودکار قدم‌ها (P)",
+  "Replay this step (R)": "تکرار این قدم (R)",
+  "Camera follows the changes": "دوربین تغییرات را دنبال می‌کند",
+  "Camera follows the changes (tap to show everything)": "دوربین تغییرات را دنبال می‌کند (برای دیدن همه‌چیز بزنید)",
+  "Show everything (tap to follow the changes)": "نمایش همه‌چیز (برای دنبال‌کردن تغییرات بزنید)",
+  "Zoom out": "کوچک‌نمایی",
+  "Zoom in": "بزرگ‌نمایی",
+  "Reset view (F)": "بازنشانی نما (F)",
+  "drag to pan · scroll to zoom · double-click to fit": "بکشید برای جابه‌جایی · اسکرول برای زوم · دوبار کلیک برای جا شدن",
+  "Show course ( [ )": "نمایش دوره ( [ )",
+  "Course": "دوره",
+  "{n} lesson": "{n} درس",
+  "{n} lessons": "{n} درس",
+  "Hide course ( [ or Esc )": "پنهان‌کردن دوره ( [ یا Esc )",
+  "Hide course": "پنهان‌کردن دوره",
+  "soon": "به‌زودی",
+  "picked by query": "انتخاب‌شده با کوئری",
+  "Practice is coming soon": "تمرین به‌زودی می‌آید",
+  "Hands-on exercises for every lesson are on the way.": "تمرین‌های عملی برای هر درس در راه‌اند.",
+  "Cheatsheets are coming soon": "برگه‌های تقلب به‌زودی می‌آیند",
+  "One-page summaries of each chapter are on the way.": "خلاصه‌های تک‌صفحه‌ای هر فصل در راه‌اند.",
+  "Challenges are coming soon": "چالش‌ها به‌زودی می‌آیند",
+  "Harder problems to test yourself are on the way.": "مسئله‌های سخت‌تر برای خودآزمایی در راه‌اند.",
+  "Progress is coming soon": "پیشرفت به‌زودی می‌آید",
+  "For now, the course list shows what you’ve finished: {done} of {total} lessons.": "فعلاً فهرست دوره نشان می‌دهد چه چیزهایی را تمام کرده‌اید: {done} از {total} درس.",
+  "{language} is coming soon": "{language} به‌زودی می‌آید",
+  "The course is in English for now.": "فعلاً دوره به انگلیسی است.",
+  "STEP": "قدم",
+  "Back": "بازگشت",
+  "Next: {title}": "بعدی: {title}",
+  "Next lesson: {title}": "درس بعدی: {title}",
+  "Lesson complete": "درس کامل شد",
+  "CONCEPT": "مفهوم",
+  "QUERY": "کوئری",
+  "RESULT": "نتیجه",
+  "WATCH OUT": "مراقب باش",
+  "PROBLEM": "مسئله",
+  "DB CHANGE": "تغییر دیتابیس",
+  "PATTERN": "الگو",
+  "Result set": "مجموعه نتیجه",
+  "no query": "بدون کوئری",
+  "not run yet": "هنوز اجرا نشده",
+  "error": "خطا",
+  "{n} of {total} rows": "{n} از {total} سطر",
+  "{n} row": "{n} سطر",
+  "{n} rows": "{n} سطر",
+  "No query yet. The tables are just sitting there.": "هنوز کوئری‌ای نیست. جدول‌ها همین‌طور منتظر نشسته‌اند.",
+  "Query written, not run yet.": "کوئری نوشته شده، ولی هنوز اجرا نشده.",
+  "Zero rows.": "صفر سطر.",
+  "page re-runs": "صفحه دوباره اجرا می‌کند",
+  "Runs as": "اجرا می‌شود به‌صورت",
+  "No query yet.": "هنوز کوئری‌ای نیست.",
+  "Show earlier steps": "نمایش قدم‌های قبلی",
+  "Show later steps": "نمایش قدم‌های بعدی",
+  "DATABASE": "دیتابیس",
+  "QUERY RESULT": "نتیجه کوئری",
+  "APP": "اپ",
+  "result": "نتیجه",
+  "no query yet": "هنوز کوئری‌ای نیست",
+  "The result appears here…": "نتیجه اینجا نمایش داده می‌شود…",
+  "Run a query to fill the result": "یک کوئری اجرا کنید تا نتیجه پر شود",
+  "waiting for data…": "در انتظار داده…",
+  "Something went wrong": "مشکلی پیش آمد",
+  "Nothing here": "اینجا چیزی نیست",
+  "B-tree": "B-tree",
+  "Search lessons": "جست‌وجوی درس‌ها",
+  "Search lessons, clauses, concepts…": "جست‌وجوی درس‌ها، بندها، مفاهیم…",
+  "Lessons": "درس‌ها",
+  "Steps": "قدم‌ها",
+  "Recent": "اخیر",
+  "move": "جابه‌جایی",
+  "open": "باز کردن",
+  "close": "بستن",
+  "Finished": "تمام‌شده",
+  "{lessons} lessons · {steps} steps": "{lessons} درس · {steps} قدم",
+  "{n} step": "{n} قدم",
+  "{n} steps": "{n} قدم",
+  "Continue at step {n}: {title}": "ادامه از قدم {n}: {title}",
+  "{done}/{total} done": "{done}/{total} انجام‌شده",
+  "No lessons match “{q}”": "هیچ درسی با «{q}» هم‌خوانی ندارد",
+  "Try a clause like LEFT JOIN, or a word like null or index.": "بندی مثل LEFT JOIN یا کلمه‌ای مثل null یا index را امتحان کنید.",
+  "Step {n}": "قدم {n}"
+ },
+ "chapters": {
+  "01": "جدول‌ها و کوئری‌ها",
+  "02": "Joins",
+  "03": "تجمیع",
+  "04": "Subqueries، CTEs و مجموعه‌ها",
+  "05": "Window Functions",
+  "06": "تغییر داده‌ها",
+  "07": "Indexes و عملکرد",
+  "08": "دیتابیس‌ها در اپ‌های واقعی",
+  "09": "طراحی جدول‌ها"
+ },
+ "phrases": {
+  "Products": "محصولات",
+  "Product": "محصول",
+  "All": "همه",
+  "All products": "همه محصولات",
+  "All customers": "همه مشتریان",
+  "All orders": "همه سفارش‌ها",
+  "All reviews": "همه نقدها",
+  "All time": "تمام مدت",
+  "Admin": "ادمین",
+  "Shop": "فروشگاه",
+  "Customers": "مشتریان",
+  "Orders": "سفارش‌ها",
+  "People": "افراد",
+  "Everyone": "همه",
+  "Everything": "همه‌چیز",
+  "Reviews": "نقدها",
+  "Rewards": "پاداش‌ها",
+  "Sales": "فروش",
+  "Revenue": "درآمد",
+  "Total": "مجموع",
+  "Checkout": "تسویه حساب",
+  "Units": "واحدها",
+  "Month": "ماه",
+  "Category": "دسته‌بندی",
+  "City": "شهر",
+  "Name": "نام",
+  "Email": "ایمیل",
+  "Age": "سن",
+  "Rating": "امتیاز",
+  "Grid": "شبکه‌ای",
+  "List": "فهرست",
+  "Loading…": "در حال بارگذاری…",
+  "Waiting…": "در انتظار…",
+  "Nothing to show": "چیزی برای نمایش نیست",
+  "Nothing here": "اینجا چیزی نیست",
+  "Buy": "خرید",
+  "orders ≥ $50": "سفارش‌های ≥ $50",
+  "spent > $150": "خرج‌کرد > $150",
+  "Nothing to show yet": "هنوز چیزی برای نمایش نیست",
+  "Nobody here": "اینجا کسی نیست",
+  "Nobody to show": "کسی برای نمایش نیست",
+  "Nobody yet": "هنوز کسی نیست",
+  "No products": "محصولی نیست",
+  "No products match": "هیچ محصولی هم‌خوانی ندارد",
+  "Try removing a filter": "یک فیلتر را بردارید",
+  "No customers": "مشتری‌ای نیست",
+  "No orders": "سفارشی نیست",
+  "No orders yet": "هنوز سفارشی نیست",
+  "Your 3 orders are gone": "3 سفارش شما از بین رفته‌اند",
+  "No customer by that name": "مشتری‌ای با این نام نیست",
+  "the list came back empty": "فهرست خالی برگشت",
+  "Every row is gone": "همه سطرها از بین رفته‌اند",
+  "Your cart is empty": "سبد خرید شما خالی است",
+  "Your cart": "سبد خرید شما",
+  "Free shipping over $100": "ارسال رایگان برای بالای $100",
+  "Thanks for your order": "ممنون از سفارش شما",
+  "Order 501 confirmed": "سفارش 501 تأیید شد",
+  "Paid": "پرداخت‌شده",
+  "Next →": "بعدی →",
+  "Page": "صفحه",
+  "Pay in 3": "پرداخت در 3 قسط",
+  "line total": "مجموع سطر",
+  "Guest checkout": "تسویه حساب مهمان",
+  "Starter bonus": "پاداش شروع",
+  "Invite": "دعوت",
+  "Invite to rewards": "دعوت به برنامه پاداش",
+  "Send coupon": "ارسال کوپن",
+  "Win them back": "دوباره جذبشان کنید",
+  "Points holders": "دارندگان امتیاز",
+  "counted": "شمرده‌شده",
+  "skipped": "ردشده",
+  "wrong": "اشتباه",
+  "settled": "تسویه‌شده",
+  "tied": "مساوی",
+  "again": "دوباره",
+  "leaked": "نشت‌کرده",
+  "sent twice": "دو بار فرستاده‌شده",
+  "which one?": "کدام؟",
+  "big for them": "برایشان بزرگ",
+  "top spender": "پرخرج‌ترین",
+  "already here": "از قبل اینجاست",
+  "no match": "هم‌خوانی ندارد",
+  "still Paris": "هنوز پاریس",
+  "last seen": "آخرین بازدید",
+  "in stock": "موجود",
+  "customer": "مشتری",
+  "supplier": "تأمین‌کننده",
+  "done": "انجام‌شده",
+  "now": "حالا",
+  "next": "بعدی",
+  "nobody": "هیچ‌کس",
+  "first month": "ماه اول",
+  "first month: nothing before it": "ماه اول: چیزی قبل از آن نیست",
+  "last month: nothing after it": "ماه آخر: چیزی بعد از آن نیست",
+  "last ordered": "آخرین سفارش",
+  "no orders yet": "هنوز سفارشی نیست",
+  "no orders": "سفارشی نیست",
+  "no place yet": "هنوز جایی نیست",
+  "all orders": "همه سفارش‌ها",
+  "all their orders": "همه سفارش‌هایشان",
+  "top of the org": "بالای سازمان",
+  "in Math": "در Math",
+  "on your wishlist": "در فهرست علاقه‌مندی‌های شما",
+  "bought ✓": "خریداری‌شده ✓",
+  "bought anyway": "به‌هرحال خرید",
+  "adds up": "درست درمی‌آید",
+  "balance": "موجودی",
+  "fast": "سریع",
+  "slow": "کند",
+  "scan": "اسکن",
+  "index": "index",
+  "page load": "بارگذاری صفحه",
+  "Recent orders": "سفارش‌های اخیر",
+  "Latest orders": "آخرین سفارش‌ها",
+  "Newest first?": "اول جدیدترین‌ها؟",
+  "Orders & buyers": "سفارش‌ها و خریداران",
+  "Orders since September": "سفارش‌ها از سپتامبر",
+  "From 9/1 on": "از 9/1 به بعد",
+  "From Sep 1 on": "از 1 سپتامبر به بعد",
+  "Since Sep 1": "از 1 سپتامبر",
+  "Needs: item, total, name, city": "نیاز دارد: کالا، مجموع، نام، شهر",
+  "Dashboard": "داشبورد",
+  "This quarter": "این سه‌ماهه",
+  "This week": "این هفته",
+  "Top customer": "مشتری برتر",
+  "Top customers": "مشتریان برتر",
+  "Biggest spender, counting orders of $40 or more": "پرخرج‌ترین، با احتساب سفارش‌های $40 به بالا",
+  "Waiting for the query to finish…": "در انتظار تمام‌شدن کوئری…",
+  "Waiting for the totals…": "در انتظار مجموع‌ها…",
+  "April, by spend": "آوریل، بر اساس خرج‌کرد",
+  "Best sellers": "پرفروش‌ترین‌ها",
+  "Category champions": "قهرمانان دسته‌بندی",
+  "Every category": "هر دسته‌بندی",
+  "Wanted: the top 2 of every category": "خواسته‌شده: 2 تای برتر هر دسته‌بندی",
+  "The top 2 of every category": "2 تای برتر هر دسته‌بندی",
+  "The top 2 places of every category": "2 جایگاه برتر هر دسته‌بندی",
+  "The best seller of every category": "پرفروش‌ترین هر دسته‌بندی",
+  "#1 only": "فقط شماره 1",
+  "Premium picks": "انتخاب‌های ویژه",
+  "Priced above our average": "قیمت بالاتر از میانگین ما",
+  "Above average price": "قیمت بالاتر از میانگین",
+  "Needs the average price first": "اول به میانگین قیمت نیاز دارد",
+  "Deals": "تخفیف‌ها",
+  "Everything on sale": "همه‌چیز حراج",
+  "Everything under $50": "همه‌چیز زیر $50",
+  "Under $50": "زیر $50",
+  "Under $60": "زیر $60",
+  "Under $80": "زیر $80",
+  "or under $20": "یا زیر $20",
+  "Shop by category": "خرید بر اساس دسته‌بندی",
+  "Pick a variant": "یک گزینه انتخاب کنید",
+  "Every size in every colour": "هر سایز در هر رنگ",
+  "Top 3": "3 تای برتر",
+  "Top 3 priciest": "3 تای گران‌ترین",
+  "Top rated": "بهترین امتیازها",
+  "Price: high → low": "قیمت: زیاد → کم",
+  "Price: low → high": "قیمت: کم → زیاد",
+  "Rating: high → low": "امتیاز: زیاد → کم",
+  "Sort: none": "مرتب‌سازی: هیچ‌کدام",
+  "Filtered": "فیلترشده",
+  "Customer lookup": "جست‌وجوی مشتری",
+  "Find a customer by name": "پیدا کردن مشتری با نام",
+  "Find a customer": "پیدا کردن مشتری",
+  "Search by email": "جست‌وجو با ایمیل",
+  "Customers who ordered": "مشتریانی که سفارش داده‌اند",
+  "Has ordered": "سفارش داده است",
+  "Never ordered": "هرگز سفارش نداده است",
+  "With orders": "با سفارش",
+  "Every customer who ordered": "هر مشتری‌ای که سفارش داده است",
+  "Customers who spent more than $150": "مشتریانی که بیش از $150 خرج کرده‌اند",
+  "Spent more than $150": "بیش از $150 خرج کرده‌اند",
+  "Spend per customer": "خرج‌کرد به‌ازای هر مشتری",
+  "Big spenders": "پرخرج‌ها",
+  "Big spenders, counting big orders only": "پرخرج‌ها، فقط با احتساب سفارش‌های بزرگ",
+  "Above the average customer": "بالاتر از مشتری میانگین",
+  "Big customers": "مشتریان بزرگ",
+  "Big orders": "سفارش‌های بزرگ",
+  "VIP customers": "مشتریان VIP",
+  "Counting only orders of $50 or more": "فقط با احتساب سفارش‌های $50 به بالا",
+  "Orders from customers who spent over $150": "سفارش‌های مشتریانی که بیش از $150 خرج کرده‌اند",
+  "and their big orders": "و سفارش‌های بزرگشان",
+  "Doesn’t line up": "هم‌خوانی ندارد",
+  "Unmatched only": "فقط بی‌همتا",
+  "Not in Rome": "نه در رم",
+  "Revenue per customer": "درآمد به‌ازای هر مشتری",
+  "Revenue by month": "درآمد بر اساس ماه",
+  "Revenue per day, UTC": "درآمد روزانه، UTC",
+  "Revenue per day, Lima time": "درآمد روزانه، به وقت لیما",
+  "Revenue per month, UTC": "درآمد ماهانه، UTC",
+  "Revenue per city and category": "درآمد بر اساس شهر و دسته‌بندی",
+  "Revenue so far this year": "درآمد امسال تاکنون",
+  "Sales by city": "فروش بر اساس شهر",
+  "By customer": "به‌ازای مشتری",
+  "By customer and month": "به‌ازای مشتری و ماه",
+  "By day": "روزانه",
+  "By month": "ماهانه",
+  "By timestamp": "بر اساس زمان",
+  "One bar per… order?": "یک ستون به‌ازای… سفارش؟",
+  "Each month on its own": "هر ماه جداگانه",
+  "Quarter to date": "سه‌ماهه تا امروز",
+  "Q1 + Q2": "Q1 + Q2",
+  "Jan – Jun": "ژانویه – ژوئن",
+  "3-month moving average": "میانگین متحرک 3 ماهه",
+  "Monthly sales": "فروش ماهانه",
+  "Change from the month before": "تغییر نسبت به ماه قبل",
+  "Change from the month before?": "تغییر نسبت به ماه قبل؟",
+  "Each month, and the one before it": "هر ماه، و ماه قبل از آن",
+  "Each month, and the one after it": "هر ماه، و ماه بعد از آن",
+  "Units sold, Q1": "واحدهای فروخته‌شده، Q1",
+  "One row per product": "یک سطر به‌ازای هر محصول",
+  "One row per product and month": "یک سطر به‌ازای هر محصول و ماه",
+  "Average order": "میانگین سفارش",
+  "Largest": "بزرگ‌ترین",
+  "Smallest": "کوچک‌ترین",
+  "Desk lamp · reviews": "چراغ رومیزی · نقدها",
+  "Desk lamp · $40": "چراغ رومیزی · $40",
+  "Summary at the top of the page": "خلاصه در بالای صفحه",
+  "With stars": "با ستاره‌ها",
+  "Balances": "موجودی‌ها",
+  "What each customer owes": "هر مشتری چه بدهی‌ای دارد",
+  "Wanted: each order, with its share": "خواسته‌شده: هر سفارش، با سهمش",
+  "Every order": "هر سفارش",
+  "Every order, and the total of all orders": "هر سفارش، و مجموع همه سفارش‌ها",
+  "Each order’s share of all revenue": "سهم هر سفارش از کل درآمد",
+  "Each order’s share of its customer’s spending": "سهم هر سفارش از خرج‌کرد مشتری‌اش",
+  "Each order’s share of its month": "سهم هر سفارش از ماهش",
+  "Flag orders that are big for that customer": "سفارش‌هایی را که برای آن مشتری بزرگ‌اند علامت بزنید",
+  "All orders, with the customer’s name": "همه سفارش‌ها، با نام مشتری",
+  "8 cards, no names yet": "8 کارت، هنوز بدون نام",
+  "one round trip": "یک رفت‌وبرگشت",
+  "two round trips": "دو رفت‌وبرگشت",
+  "Leaderboard": "جدول امتیازها",
+  "Places are missing": "جایگاه‌ها نیستند",
+  "Shown with RANK": "نمایش‌داده‌شده با RANK",
+  "Ties go to the faster player": "در تساوی، بازیکن سریع‌تر برنده است",
+  "Org chart": "نمودار سازمانی",
+  "Whole company": "کل شرکت",
+  "Under Noah": "زیرمجموعه Noah",
+  "Timetables": "برنامه‌های هفتگی",
+  "Each student’s course": "درس هر دانش‌آموز",
+  "Every enrolment": "هر ثبت‌نام",
+  "Math class list": "فهرست کلاس Math",
+  "Math in A1, Art in B2": "Math در A1، Art در B2",
+  "Math and Art?": "Math و Art؟",
+  "Newsletter": "خبرنامه",
+  "Who gets this week’s email": "ایمیل این هفته به چه کسی می‌رسد",
+  "Customers + suppliers": "مشتریان + تأمین‌کنندگان",
+  "Names and emails": "نام‌ها و ایمیل‌ها",
+  "Wishlist": "فهرست علاقه‌مندی‌ها",
+  "Your wishlist": "فهرست علاقه‌مندی‌های شما",
+  "Bought": "خریداری‌شده",
+  "Already bought": "از قبل خریداری‌شده",
+  "Wished for and bought": "خواسته‌شده و خریداری‌شده",
+  "Still to buy": "هنوز برای خریدن",
+  "Wished for, not bought yet": "خواسته‌شده، هنوز خریده نشده",
+  "Bought, never wished for": "خریداری‌شده، هرگز خواسته نشده",
+  "Surprise purchases": "خریدهای غافلگیرکننده",
+  "New arrivals": "تازه‌رسیده‌ها",
+  "Bed under $60": "تخت زیر $60",
+  "Live site + deploy": "سایت زنده + دیپلوی",
+  "Create your account": "حساب کاربری بسازید",
+  "It takes a minute": "فقط یک دقیقه طول می‌کشد",
+  "Sign up": "ثبت‌نام",
+  "Your name": "نام شما",
+  "you@example.com": "you@example.com",
+  "An account with this email already exists": "حسابی با این ایمیل از قبل وجود دارد",
+  "Please tell us your name": "لطفاً نامتان را بگویید",
+  "You must be 13 or older": "باید 13 سال یا بیشتر داشته باشید",
+  "New order": "سفارش جدید",
+  "Create": "ایجاد",
+  "Cancel": "لغو",
+  "Delete": "حذف",
+  "This can’t be undone.": "این کار برگشت‌پذیر نیست.",
+  "There is no customer #9.": "مشتری شماره 9 وجود ندارد.",
+  "Ben still has 2 orders, so he can’t be deleted.": "Ben هنوز 2 سفارش دارد، پس نمی‌شود حذفش کرد.",
+  "His 2 orders will be deleted too.": "2 سفارش او هم حذف می‌شوند.",
+  "Dan deleted": "Dan حذف شد",
+  "Ben and his 2 orders deleted": "Ben و 2 سفارشش حذف شدند",
+  "+ Add to cart": "+ افزودن به سبد خرید",
+  "Lamp × 2": "چراغ × 2",
+  "Mug added": "لیوان اضافه شد",
+  "Already in your cart": "از قبل در سبد خرید شماست",
+  "Couldn’t add the lamp": "چراغ اضافه نشد",
+  "Accounts": "حساب‌ها",
+  "What every other session sees": "چیزی که هر جلسه دیگری می‌بیند",
+  "Bank total": "مجموع بانک",
+  "Ava wants to send Ben $100": "Ava می‌خواهد $100 برای Ben بفرستد",
+  "$100 left Ava and never reached Ben": "$100 از Ava خارج شد و هرگز به Ben نرسید",
+  "Transfer in progress…": "انتقال در حال انجام…",
+  "Sent $100 to Ben": "$100 برای Ben فرستاده شد",
+  "Transfer cancelled, nothing moved": "انتقال لغو شد، چیزی جابه‌جا نشد",
+  "Transfer failed; no money moved": "انتقال ناموفق بود؛ پولی جابه‌جا نشد",
+  "committed data only": "فقط داده‌های کامیت‌شده",
+  "still sees $500 / $200": "هنوز $500 / $200 می‌بیند",
+  "Two shoppers, the same moment": "دو خریدار، در یک لحظه",
+  "Bought! ✓": "خرید شد! ✓",
+  "Buying…": "در حال خرید…",
+  "Sold out": "تمام شد",
+  "SELECT stock → 1": "SELECT stock → 1",
+  "UPDATE 1 row (not committed)": "UPDATE 1 سطر (کامیت نشده)",
+  "UPDATE 1 · order saved": "UPDATE 1 · سفارش ذخیره شد",
+  "UPDATE 0 · nothing to buy": "UPDATE 0 · چیزی برای خریدن نیست",
+  "Ben waits": "Ben منتظر می‌ماند",
+  "both see 1 left": "هر دو 1 باقی‌مانده می‌بینند",
+  "sold one lamp twice": "یک چراغ دو بار فروخته شد",
+  "one lamp, one order": "یک چراغ، یک سفارش",
+  "Ava lives in Paris and Lyon?": "Ava در پاریس و لیون زندگی می‌کند؟",
+  "Cleo is gone too": "Cleo هم رفته است",
+  "One row changed; every order agrees": "یک سطر تغییر کرد؛ همه سفارش‌ها هم‌خوانی دارند",
+  "Where we ship to": "به کجا ارسال می‌کنیم",
+  "Where each order ships": "هر سفارش به کجا ارسال می‌شود",
+  "Nothing repeated, nothing skipped": "نه تکراری، نه جاافتاده",
+  "Bowl showed up twice": "کاسه دو بار ظاهر شد",
+  "Bowl (#9) was never shown": "کاسه (شماره 9) هرگز نشان داده نشد",
+  "Ava’s orders are counted in Paris, not Lyon": "سفارش‌های Ava در پاریس حساب می‌شوند، نه لیون",
+  "Report fixed: 1 change, 4 writes": "گزارش اصلاح شد: 1 تغییر، 4 نوشتن",
+  "Up to an hour old, never inconsistent": "تا یک ساعت قدیمی، هرگز ناسازگار",
+  "Look up by order number": "جست‌وجو با شماره سفارش",
+  "latest 3 orders": "3 سفارش آخر",
+  "waiting for a lookup": "در انتظار جست‌وجو",
+  "Coupon: pay exactly $0.30, get a gift": "کوپن: دقیقاً $0.30 بپردازید، هدیه بگیرید",
+  "Coupon applied: free gift ✓": "کوپن اعمال شد: هدیه رایگان ✓",
+  "Coupon not applied: total isn’t $0.30": "کوپن اعمال نشد: مجموع $0.30 نیست",
+  "Sticker + Pin": "استیکر + پین",
+  "account created": "حساب ساخته شد",
+  "sign-up refused": "ثبت‌نام رد شد",
+  "insert refused": "درج رد شد",
+  "delete refused": "حذف رد شد",
+  "coupon works": "کوپن کار می‌کند",
+  "coupon refused": "کوپن رد شد",
+  "query failed": "کوئری ناموفق بود",
+  "live page OK": "صفحه زنده OK",
+  "live page down": "صفحه زنده از کار افتاده",
+  "orders missing": "سفارش‌ها نیستند",
+  "every email on the page": "هر ایمیلی در صفحه",
+  "waiting for a query": "در انتظار کوئری",
+  "waiting for a sign-up": "در انتظار ثبت‌نام",
+  "waiting for one number": "در انتظار یک عدد",
+  "waiting for rows…": "در انتظار سطرها…",
+  "nothing loaded yet": "هنوز چیزی بارگذاری نشده",
+  "with their latest order": "با آخرین سفارششان",
+  "Dan’s orders": "سفارش‌های Dan",
+  "Noah’s team": "تیم Noah",
+  "500 · page broken": "500 · صفحه خراب است",
+  "RENAME COLUMN ran": "RENAME COLUMN اجرا شد",
+  "app v2 still deploying…": "اپ v2 هنوز در حال دیپلوی است…",
+  "app v1 is serving": "اپ v1 در حال سرویس‌دهی است",
+  "app v2 is serving": "اپ v2 در حال سرویس‌دهی است",
+  "app v1 reads fullname": "اپ v1 ستون fullname را می‌خواند",
+  "app v2 reads name": "اپ v2 ستون name را می‌خواند",
+  "copy fullname → name": "کپی fullname به name",
+  "account page · reads fullname": "صفحه حساب · fullname را می‌خواند",
+  "account page · reads name": "صفحه حساب · name را می‌خواند",
+  "Ben’s window": "پنجره Ben",
+  "Ava’s window": "پنجره Ava",
+  "outer query": "کوئری بیرونی",
+  "subquery": "subquery",
+  "work per page load": "کار به‌ازای هر بارگذاری صفحه",
+  "work per search": "کار به‌ازای هر جست‌وجو",
+  "work per lookup": "کار به‌ازای هر جست‌وجو",
+  "inner query runs": "اجراهای کوئری داخلی",
+  "order rows read": "سطرهای سفارش خوانده‌شده",
+  "rows read": "سطرهای خوانده‌شده",
+  "with 1M customers": "با 1M مشتری",
+  "entries + rows read": "ورودی‌ها + سطرهای خوانده‌شده",
+  "index nodes read": "گره‌های index خوانده‌شده",
+  "levels at 1M orders": "سطوح در 1M سفارش",
+  "entries checked": "ورودی‌های بررسی‌شده",
+  "to keep in step": "برای همگام نگه‌داشتن",
+  "structures holding each row": "ساختارهایی که هر سطر را نگه می‌دارند",
+  "cost of one INSERT": "هزینه یک INSERT",
+  "cost of this UPDATE": "هزینه این UPDATE",
+  "writes": "نوشتن‌ها",
+  "with 5 indexes": "با 5 تا index",
+  "two ways to answer": "دو راه برای پاسخ",
+  "scan: rows read in order": "اسکن: سطرها به ترتیب خوانده می‌شوند",
+  "index: entries + jumps": "index: ورودی‌ها + پرش‌ها",
+  "queries per page load": "کوئری‌ها به‌ازای هر بارگذاری صفحه",
+  "queries sent": "کوئری‌های فرستاده‌شده",
+  "with 100 orders": "با 100 سفارش",
+  "query the app sends": "کوئری‌ای که اپ می‌فرستد",
+  "query + parameters the app sends": "کوئری + پارامترهایی که اپ می‌فرستد",
+  "one email change": "یک تغییر ایمیل",
+  "rows rewritten": "سطرهای بازنویسی‌شده",
+  "cost": "هزینه",
+  "joins per report": "joinها به‌ازای هر گزارش",
+  "rows written when Ava moves": "سطرهای نوشته‌شده وقتی Ava جابه‌جا می‌شود",
+  "the order Postgres runs it in": "ترتیبی که Postgres آن را اجرا می‌کند",
+  "where the condition sits": "شرط کجا قرار می‌گیرد",
+  "anchor": "لنگر",
+  "anything else": "هر چیز دیگری",
+  "defines revenue": "درآمد را تعریف می‌کند",
+  "rows ▶": "سطرها ▶",
+  "✗ stopped": "✗ متوقف شد",
+  "estimates only": "فقط تخمین",
+  "every customer": "هر مشتری",
+  "build a lookup of customers": "ساخت lookup از مشتریان",
+  "Group by customers.name": "Group by customers.name",
+  "10 rows": "10 سطر",
+  "still shows $40": "هنوز $40 نشان می‌دهد",
+  "not on the page": "در صفحه نیست",
+  "one row, one chair": "یک سطر، یک صندلی",
+  "still all here": "هنوز همه اینجا هستند",
+  "order not guaranteed": "ترتیب تضمین نمی‌شود",
+  "moved by the UPDATE": "با UPDATE جابه‌جا شد",
+  "the table never moves": "جدول هرگز جابه‌جا نمی‌شود",
+  "everything below is dropped": "همه‌چیز زیر آن حذف می‌شود",
+  "Furniture, three times": "مبلمان، سه بار",
+  "1 + 2 = 3 of 5 customers": "1 + 2 = 3 از 5 مشتری",
+  "every id appears once": "هر id یک بار ظاهر می‌شود",
+  "NULL: a guest, no customer": "NULL: یک مهمان، بدون مشتری",
+  "nothing to follow": "چیزی برای دنبال‌کردن نیست",
+  "customer 9 doesn’t exist": "مشتری 9 وجود ندارد",
+  "needs columns from both tables": "به ستون‌هایی از هر دو جدول نیاز دارد",
+  "no orders → dropped": "سفارشی نیست ← حذف می‌شود",
+  "no customer → dropped": "مشتری‌ای نیست ← حذف می‌شود",
+  "1 row inserted": "1 سطر درج شد",
+  "Dan is not on the page!": "Dan در صفحه نیست!",
+  "kept anyway": "به‌هرحال نگه داشته شد",
+  "no match → NULL": "هم‌خوانی ندارد ← NULL",
+  "Ava, once…": "Ava، یک بار…",
+  "…and again": "…و دوباره",
+  "guest order kept": "سفارش مهمان نگه داشته شد",
+  "no boss: dropped": "رئیسی نیست: حذف می‌شود",
+  "Dan is gone again": "Dan دوباره رفته است",
+  "back, with NULLs": "برگشت، با NULLها",
+  "Ava again": "دوباره Ava",
+  "4 ≠ NULL is unknown": "4 ≠ NULL نامشخص است",
+  "SUM of no rows is NULL": "SUM روی هیچ سطری NULL است",
+  "23:30 on Mar 3 in Lima": "23:30 در 3 مارس در لیما",
+  "back to Mar 3": "بازگشت به 3 مارس",
+  "2 orders × 3 payments = 6 rows": "2 سفارش × 3 پرداخت = 6 سطر",
+  "should be settled": "باید تسویه شده باشد",
+  "counts 2 reviews as 0 stars": "2 نقد را 0 ستاره حساب می‌کند",
+  "no February row": "سطری برای فوریه نیست",
+  "one row, one value": "یک سطر، یک مقدار",
+  "75 < 79.50: out": "75 < 79.50: بیرون",
+  "three values, one slot": "سه مقدار، یک جا",
+  "one run per customer": "یک اجرا به‌ازای هر مشتری",
+  "+2 runs": "+2 اجرا",
+  "reads totals": "مجموع‌ها را می‌خواند",
+  "new order": "سفارش جدید",
+  "empty round ends it": "دور خالی آن را تمام می‌کند",
+  "no rows stored: a saved query": "سطری ذخیره نشده: یک کوئری ذخیره‌شده",
+  "switched off": "خاموش‌شده",
+  "new row": "سطر جدید",
+  "same address twice": "یک آدرس دو بار",
+  "different row, same email": "سطر متفاوت، ایمیل یکسان",
+  "new purchase": "خرید جدید",
+  "written beside each row": "کنار هر سطر نوشته شده",
+  "Ben’s band: 2 orders": "باند Ben: 2 سفارش",
+  "same score, different place": "امتیاز یکسان، جایگاه متفاوت",
+  "tied with Desk, cut anyway": "با Desk مساوی شد، به‌هرحال حذف شد",
+  "April is missing": "آوریل نیست",
+  "Apr: $0": "آوریل: $0",
+  "1 row deleted": "1 سطر حذف شد",
+  "3 rows copied in": "3 سطر کپی شد",
+  "3 rows deleted": "3 سطر حذف شدند",
+  "every rule passed": "همه قوانین پاس شدند",
+  "id 5, chosen by Postgres": "id 5، انتخاب‌شده توسط Postgres",
+  "no orders, no tethers": "سفارشی نیست، وابستگی‌ای نیست",
+  "new line": "خط جدید",
+  "never updated": "هرگز به‌روز نشده",
+  "uncommitted": "کامیت‌نشده",
+  "one row…": "یک سطر…",
+  "90% of the time": "90% مواقع",
+  "became part of the query": "بخشی از کوئری شد",
+  "slid into page 2": "به صفحه 2 سر خورد",
+  "never shown": "هرگز نشان داده نشد",
+  "two orders, one lamp": "دو سفارش، یک چراغ",
+  "one copy changed": "یک کپی تغییر کرد",
+  "Sep above Nov": "سپتامبر بالاتر از نوامبر",
+  "4 × 4 = 16 rows": "4 × 4 = 16 سطر",
+  "the product page is open,": "صفحه محصول باز است،",
+  "but it hasn't asked for anything yet": "ولی هنوز چیزی نخواسته است",
+  "meanwhile, someone at the shop runs:": "در همین حال، کسی در فروشگاه اجرا می‌کند:",
+  "you refresh the page:": "صفحه را تازه می‌کنید:",
+  "the chair goes on sale:": "صندلی حراج می‌شود:",
+  "later, the product list asks again:": "بعداً، فهرست محصولات دوباره می‌پرسد:",
+  "if customer_id weren't declared a foreign key:": "اگر customer_id به‌عنوان foreign key اعلام نشده بود:",
+  "the page runs its query again:": "صفحه کوئری‌اش را دوباره اجرا می‌کند:",
+  "the product page needs every size": "صفحه محصول به هر سایزی نیاز دارد",
+  "in every colour": "در هر رنگ",
+  "the page asks again:": "صفحه دوباره می‌پرسد:",
+  "the report runs the same WITH … again": "گزارش همان WITH … را دوباره اجرا می‌کند",
+  "the deals page": "صفحه تخفیف‌ها",
+  "the deals page reads the view again:": "صفحه تخفیف‌ها view را دوباره می‌خواند:",
+  "the cart page re-reads:": "صفحه سبد خرید دوباره می‌خواند:",
+  "the confirmation page reads:": "صفحه تأیید می‌خواند:",
+  "ON DELETE CASCADE also deletes orders 105 and 106": "ON DELETE CASCADE سفارش‌های 105 و 106 را هم حذف می‌کند",
+  "move $100 from Ava to Ben": "$100 را از Ava به Ben منتقل کنید",
+  "💥 the server crashes here": "💥 سرور اینجا کرش می‌کند",
+  "never runs": "هرگز اجرا نمی‌شود",
+  "not committed yet": "هنوز کامیت نشده",
+  "Ben's account is frozen: cancel": "حساب Ben مسدود است: لغو کنید",
+  "after the restart:": "بعد از ری‌استارت:",
+  "uses customers_email_idx": "از customers_email_idx استفاده می‌کند",
+  "created with the table:": "همراه جدول ساخته شد:",
+  "the admin list re-reads:": "فهرست ادمین دوباره می‌خواند:",
+  "then, for every card:": "بعد، برای هر کارت:",
+  "you scroll on, and the page asks:": "اسکرول می‌کنید، و صفحه می‌پرسد:",
+  "page 1 showed 13, 12, 11, 10; then:": "صفحه 1 نشان داد 13، 12، 11، 10؛ بعد:",
+  "page 1 (13, 12, 11, 9) ended at id 9": "صفحه 1 (13، 12، 11، 9) در id 9 تمام شد",
+  "Ava's page and Ben's page, at the same moment:": "صفحه Ava و صفحه Ben، در یک لحظه:",
+  "each page: \"1 left, so set it to 1 - 1\"": "هر صفحه: «1 باقی مانده، پس آن را 1 - 1 کن»",
+  "rewind: 1 lamp, no orders. Both pages now send:": "عقب‌گرد: 1 چراغ، بدون سفارش. هر دو صفحه حالا می‌فرستند:",
+  "Ava's runs first; Ben's has to wait for her row": "Ava اول اجرا می‌شود؛ Ben باید برای سطر او منتظر بماند",
+  "Ava commits: stock is 0, her order is saved.": "Ava کامیت می‌کند: موجودی 0 است، سفارش او ذخیره شد.",
+  "Ben's update wakes up and checks again:": "آپدیت Ben بیدار می‌شود و دوباره بررسی می‌کند:",
+  "0 rows changed: Ben's page says \"Sold out\"": "0 سطر تغییر کرد: صفحه Ben می‌گوید «Sold out»",
+  "app v1, on every page view:": "اپ v1، در هر بازدید صفحه:",
+  "app v1 is still running:": "اپ v1 هنوز در حال اجراست:",
+  "rewind, and go in small safe steps:": "عقب‌گرد، و با قدم‌های کوچک و امن جلو بروید:",
+  "(and keep both in step for new sign-ups until v2 is out)": "(و هر دو را برای ثبت‌نام‌های جدید همگام نگه دارید تا v2 بیاید)",
+  "deploy app v2:": "دیپلوی اپ v2:",
+  "once nothing reads fullname any more:": "وقتی دیگر چیزی fullname را نمی‌خواند:",
+  "Ava moves; support edits her latest order:": "Ava جابه‌جا می‌شود؛ پشتیبانی آخرین سفارش او را ویرایش می‌کند:",
+  "Cleo cancels her only order:": "Cleo تنها سفارشش را لغو می‌کند:",
+  "every order reads the city through the join:": "هر سفارش شهر را از طریق join می‌خواند:",
+  "Ava also signs up for Art. Where does it go?": "Ava برای Art هم ثبت‌نام می‌کند. کجا می‌رود؟",
+  "replaces Math": "جای Math را می‌گیرد",
+  "course_id = '1,2'?  course_id_2?  Neither works.": "course_id = '1,2'؟ course_id_2؟ هیچ‌کدام کار نمی‌کند.",
+  "her account page asks again:": "صفحه حساب او دوباره می‌پرسد:",
+  "+ 3 order rows": "+ 3 سطر سفارش",
+  "placed text  ('month/day')": "متن placed ('month/day')",
+  "the coupon check:": "بررسی کوپن:",
+  "the report still reads the copy:": "گزارش هنوز کپی را می‌خواند:",
+  "in the same transaction as the customer update": "در همان تراکنشِ آپدیت مشتری",
+  "(or in a trigger on customers):": "(یا در یک trigger روی customers):",
+  "every hour:": "هر ساعت:",
+  "planner: Seq Scan on products": "planner: Seq Scan on products",
+  "planner: Index Scan using products_price_idx": "planner: Index Scan using products_price_idx",
+  "-- the input is pasted into the text": "-- ورودی در متن چسبانده می‌شود",
+  "-- name = '' OR '1'='1'  is always true": "-- name = '' OR '1'='1' همیشه درست است"
+ },
+ "lessons": {
+  "app-db": {
+   "title": "اپ‌ها چطور با دیتابیس حرف می‌زنند",
+   "steps": [
+    [
+     "صفحه‌ای که چیزی برای نشان دادن ندارد",
+     "<p>صفحهٔ محصولات فروشگاه را باز می‌کنی. قاب صفحه سر جایش است؛ عنوان، چیپ فیلتر و جای خالی کارت‌ها، ولی هیچ محصولی برای گذاشتن در آن‌ها ندارد.</p>\n<p>محصولات در یک جدول به نام <code>products</code>، داخل دیتابیس زندگی می‌کنند: یک برنامهٔ جدا که ممکن است روی یک کامپیوتر کاملاً دیگر اجرا شود. صفحه نمی‌تواند مستقیم به آن جدول دست بزند. باید بپرسد.</p>"
+    ],
+    [
+     "صفحه یک کوئری می‌فرستد",
+     "<p>برای گرفتن محصولاتش، صفحه یک کوئری از طریق اتصالش به دیتابیس می‌فرستد: <code>SELECT * FROM products</code>. یک متن ساده است؛ درخواستی برای همهٔ ستون‌های همهٔ سطرها.</p>\n<p>دیتابیس آن را می‌گیرد، حساب می‌کند چه چیزی لازم دارد و جدول را می‌خواند؛ سطرهایی که می‌خواند روشن می‌شوند. صفحه هنوز منتظر است، چون هنوز چیزی برنگشته است.</p>"
+    ],
+    [
+     "سطرها برمی‌گردند",
+     "<p>دیتابیس با سطرها جواب می‌دهد: یک کپی از هر سطری که خوانده، بسته‌بندی‌شده در یک نتیجه. خود جدول دست‌نخورده می‌ماند.</p>\n<p>صفحه هر سطر نتیجه را به یک کارت تبدیل می‌کند، به همان ترتیبی که رسیدند. کل ماجرا همین است: صفحه می‌پرسد، دیتابیس با سطرها جواب می‌دهد، و صفحه چیزی را که گرفته رسم می‌کند.</p>"
+    ],
+    [
+     "داده‌ها زیر پای صفحه عوض می‌شوند",
+     "<p>همین‌طور که داری به صفحه نگاه می‌کنی، کسی در فروشگاه چراغ را حراج می‌کند و یک گلدان اضافه می‌کند. هر دو تغییر فوراً در جدول می‌نشیند.</p>\n<p>صفحهٔ تو متوجه نمی‌شود. هنوز همان جواب قبلی را نشان می‌دهد: چراغ 40 دلاری و بدون گلدان. یک صفحه فقط همان چیزی را می‌داند که آخرین کوئری‌اش برگردانده.</p>"
+    ],
+    [
+     "رفرش دوباره می‌پرسد",
+     "<p>رفرش می‌کنی. صفحه همان کوئری را دوباره می‌فرستد، و این بار جواب، جدول را همان‌طور که الان هست نشان می‌دهد.</p>\n<p>کارت چراغ قیمت حراج را نشان می‌دهد و یک کارت هفتم برای گلدان ظاهر می‌شود. کسی صفحه را ویرایش نکرده؛ دوباره پرسید و جواب تازه را کشید.</p>"
+    ]
+   ]
+  },
+  "tables": {
+   "title": "جدول‌ها، سطرها و ستون‌ها",
+   "steps": [
+    [
+     "یک جدول یک نوع چیز را نگه می‌دارد",
+     "<p>فروشگاه همهٔ چیزهایی را که می‌فروشد در یک جدول نگه می‌دارد، <code>products</code>. یک جدول یک نوع چیز را نگه می‌دارد و هر سطر آن شکل یکسانی دارد.</p>\n<p>ویترین سمت راست فعلاً خالی است. منتظر است به او بگویند فروشگاه چه می‌فروشد، و تنها جایی که می‌داند همین جدول است.</p>"
+    ],
+    [
+     "ستون‌ها همان اطلاعات‌اند",
+     "<p>هر ستون یک ویژگی از محصول است: id، نام، دسته‌بندی، قیمت و امتیاز. هر ستون یک نام و یک نوع دارد، پس هر قیمت یک عدد صحیح است و هر نام یک متن.</p>\n<p>ستون‌ها موقع ساختن جدول ثابت می‌شوند. هر محصول دقیقاً همین پنج ویژگی را دارد، نه بیشتر و نه کمتر، حتی اگر یکی از آن‌ها نامشخص باشد.</p>"
+    ],
+    [
+     "سطرها همان چیزها هستند",
+     "<p>هر سطر یک محصول است. یک سطر را از چپ به راست بخوان و همهٔ چیزی را که فروشگاه درباره‌اش می‌داند می‌گیری: محصول 3 یک صندلی است، مبلمان است، 75 دلار قیمت دارد و امتیازش 4.1 است.</p>\n<p>ستون <code>id</code> به هر سطر عددی می‌دهد که هیچ سطر دیگری ندارد. حتی اگر دو محصول هم‌نام بودند، فروشگاه همیشه می‌توانست دقیقاً به یکی از آن‌ها اشاره کند.</p>"
+    ],
+    [
+     "یک کوئری سطرها را کپی می‌کند",
+     "<p>ویترین با <code>SELECT * FROM products</code> همهٔ محصولات را می‌خواهد. به سطرها نگاه کن: دیتابیس اصل‌ها را تحویل نمی‌دهد. آن‌ها را در یک نتیجهٔ تازه کپی می‌کند و جدول دقیقاً همان‌طور که بود می‌ماند.</p>\n<p>نتیجه هم خودش شکل یک جدول را دارد، با ستون‌ها و سطرهای خودش. ویترین هر سطر آن را به یک کاشی تبدیل می‌کند.</p>"
+    ]
+   ]
+  },
+  "select": {
+   "title": "SELECT",
+   "steps": [
+    [
+     "SELECT * همه‌چیز را می‌فرستد",
+     "<p>صفحهٔ تسویه‌حساب برای هر خط سه چیز لازم دارد: محصول، تعداد و قیمت. با <code>SELECT *</code> می‌پرسد، یعنی همهٔ ستون‌ها، پس <code>id</code> را هم می‌گیرد، چیزی که هرگز نشانش نمی‌دهد.</p>\n<p>با چهار سطر کوتاه این هیچ هزینه‌ای ندارد. ولی روی یک جدول واقعی با ستون‌های متنی پهن و هزاران سطر، هر ستون استفاده‌نشده داده‌ای است که خوانده و فرستاده و دور انداخته می‌شود.</p>"
+    ],
+    [
+     "ستون‌هایی را که لازم داری نام ببر",
+     "<p>نام بردن ستون‌ها، <code>SELECT product, qty, price</code>، دقیقاً همان‌ها را می‌خواهد. در جدول، مسیر <code>id</code> محو می‌شود و در نتیجه سلول‌هایش جمع می‌شوند، در حالی که بقیه به هم می‌چسبند.</p>\n<p>سطرها همان چهار سطرند؛ فقط شکلشان عوض شد. صفحه دقیقاً مثل قبل به نظر می‌رسد، چون از اول هم از <code>id</code> استفاده نکرده بود.</p>"
+    ],
+    [
+     "یک ستون تازه محاسبه کن",
+     "<p>صفحه برای هر خط یک جمع می‌خواهد. به‌جای اینکه تعداد و قیمت را بگیرد و در اپ ضرب کند، خود کوئری می‌تواند این کار را بکند: <code>qty * price AS total</code>.</p>\n<p>برای هر سطر، دو سلول به هم می‌لغزند و یک سلول تازه می‌شوند. <code>AS</code> ستون تازه را نام‌گذاری می‌کند و صفحه <code>total</code> را مثل هر ستون دیگری می‌خواند.</p>"
+    ],
+    [
+     "سه قسمت کن",
+     "<p>تسویه‌حساب <b>پرداخت در 3 قسط</b> را اضافه می‌کند، پس کوئری هر جمع را بر 3 تقسیم می‌کند. چراغ 13 برمی‌گردد و سه قسط 13 دلاری می‌شود 39 دلار. یک دلار گم شده است.</p>\n<p><code>qty * price</code> و <code>3</code> هر دو عدد صحیح‌اند، و در Postgres تقسیم یک عدد صحیح بر عدد صحیح دیگر یک عدد صحیح می‌دهد: باقی‌مانده خیلی ساده دور انداخته می‌شود.</p>"
+    ],
+    [
+     "قبل از تقسیم، cast کن",
+     "<p>اینکه اول یک طرف را به عدد اعشاری تبدیل کنی، <code>(qty * price)::numeric / 3</code>، باعث می‌شود Postgres کسر را نگه دارد و <code>ROUND(…, 2)</code> آن را تا سنت گرد کند.</p>\n<p>قسط‌های چراغ 13.33 دلار برمی‌گردند. مقدارها سر جایشان عوض می‌شوند: همان سطرها، همان ستون‌ها، فقط عددهای درست.</p>"
+    ]
+   ]
+  },
+  "where": {
+   "title": "فیلتر کردن با WHERE",
+   "steps": [
+    [
+     "همهٔ سطرها برمی‌گردند",
+     "<p>صفحهٔ محصولات فروشگاه ساده شروع می‌کند: همهٔ چیزی را که می‌فروشیم نشان بده. همهٔ سطرهای <code>products</code> را می‌خواهد و هر شش‌تایشان برمی‌گردند.</p>\n<p>هر سطر یک کارت می‌شود، به همان ترتیبی که دیتابیس تحویلشان داد. هنوز چیزی فیلتر نشده، پس جدول و نتیجه و صفحه هر سه همان شش محصول را دارند.</p>"
+    ],
+    [
+     "WHERE هر سطر را امتحان می‌کند",
+     "<p>یک خریدار روی <b>زیر 80 دلار</b> می‌زند. صفحه خودش چیزی را فیلتر نمی‌کند. دوباره می‌پرسد، این بار با <code>WHERE price &lt; 80</code>.</p>\n<p>دیتابیس جدول را سطر به سطر می‌گردد و از هر کدام همان سؤال بله‌یا‌خیر را می‌پرسد. چراغ 40 دلاری قبول می‌شود، میز 120 دلاری نه. فقط سطرهایی که بله جواب دادند به نتیجه می‌رسند، پس فقط آن‌ها کارت می‌شوند. میز و قفسه هنوز در جدول‌اند؛ صفحه فقط هیچ‌وقت از آن‌ها خبردار نمی‌شود.</p>"
+    ],
+    [
+     "AND: هر دو باید قبول شوند",
+     "<p>خریدار یک فیلتر دوم اضافه می‌کند، <b>★ 4.5 به بالا</b>. با هر دو چیپ روشن، کوئری دو تست را با <code>AND</code> به هم وصل می‌کند و یک سطر باید هر دو را قبول شود.</p>\n<p>صندلی و فرش به‌اندازهٔ کافی ارزان‌اند، ولی امتیازشان نمی‌رسد، پس حذف می‌شوند. هر <code>AND</code> اضافه فقط می‌تواند نتیجه را کوچک‌تر کند. دو محصول می‌ماند و صفحه به دو کارت کوچک می‌شود.</p>"
+    ],
+    [
+     "OR: یکی هم کافی است",
+     "<p>یک خریدار دیگر مبلمان می‌خواهد، یا هر چیز کوچکی که برای هدیه مناسب باشد. <code>OR</code> اجازه می‌دهد سطر اگر یکی از تست‌ها را قبول شود وارد شود.</p>\n<p>هر سه تکه مبلمان با تست اول وارد می‌شوند و لیوان 12 دلاری با تست دوم. جایی که <code>AND</code> نتیجه را تنگ می‌کند، <code>OR</code> آن را گشاد می‌کند: چهار محصول، چهار کارت.</p>"
+    ],
+    [
+     "IN: یکی از یک لیست",
+     "<p>خریدار دو دسته‌بندی را تیک می‌زند، Lighting و Decor. <code>IN</code> امتحان می‌کند که آیا یک مقدار یکی از اعضای یک لیست است، پس دسته‌بندی هر محصول با دو مقدار مجاز چک می‌شود.</p>\n<p>دسته‌بندی‌های چراغ و فرش در جای خودشان می‌نشینند و قبول می‌شوند؛ بقیه می‌افتند در «هر چیز دیگر» و حذف می‌شوند. این راه کوتاه‌تری برای نوشتن <code>category = 'Lighting' OR category = 'Decor'</code> است.</p>"
+    ],
+    [
+     "BETWEEN: یک بازه",
+     "<p>یک اسلایدر قیمت، بازه‌ای از 40 تا 90 دلار تعیین می‌کند. <code>BETWEEN 40 AND 90</code> هر قیمتی را که داخل آن است نگه می‌دارد و هر دو سر هم حساب می‌شوند: چراغ 40 دلاری و قفسهٔ 90 دلاری داخل‌اند.</p>\n<p>هر قیمت روی خط اعداد می‌افتد. آن‌هایی که داخل باند هستند قبول می‌شوند؛ لیوان 12 دلاری و میز 120 دلاری بیرون می‌افتند.</p>"
+    ],
+    [
+     "LIKE: تطبیق متن",
+     "<p>خریدار در جعبهٔ جستجو <b>ug</b> تایپ می‌کند و صفحه نام‌هایی را می‌خواهد که <code>LIKE '%ug%'</code> باشند. <code>%</code> یعنی هر رشته‌ای از کاراکترها، پس این یعنی «ug در هر جای نام».</p>\n<p>حروف مطابق روشن می‌شوند: Mug و Rug قبول می‌شوند و هیچ نام دیگری «ug» ندارد. در Postgres، <code>LIKE</code> به بزرگی و کوچکی حروف حساس است؛ <code>ILIKE</code> حساس نیست، که معمولاً همان چیزی است که یک جعبهٔ جستجو می‌خواهد.</p>"
+    ]
+   ]
+  },
+  "order-limit": {
+   "title": "ORDER BY و LIMIT",
+   "steps": [
+    [
+     "سطرها هیچ ترتیب تضمین‌شده‌ای ندارند",
+     "<p>لیست محصولات نام، قیمت و امتیاز هر محصول را می‌خواهد و آن‌ها را به هر ترتیبی که می‌رسند نشان می‌دهد.</p>\n<p>بدون <code>ORDER BY</code>، آن ترتیب انتخاب دیتابیس است. اغلب شبیه ترتیبی است که سطرها اضافه شده‌اند، ولی هیچ‌چیز آن را تضمین نمی‌کند و با رشد جدول یا به‌روزرسانی سطرها می‌تواند عوض شود. صفحه‌ای که ترتیب خاصی لازم دارد باید آن را بخواهد.</p>"
+    ],
+    [
+     "همان کوئری، ترتیب دیگر",
+     "<p>صندلی حراج می‌شود. Postgres یک سطر را سر جایش بازنویسی نمی‌کند: یک به‌روزرسانی نسخهٔ تازه‌ای از سطر را در یک جای خالی می‌نویسد، اینجا در انتهای جدول.</p>\n<p>همان کوئری را دوباره اجرا کن و صندلی آخر برمی‌گردد. هیچ‌چیز دربارهٔ کوئری عوض نشده، ولی ترتیب صفحه عوض شد. ترتیبی که اتفاقی دیده بودی هرگز چیزی نبود که بتوانی رویش حساب کنی.</p>"
+    ],
+    [
+     "ORDER BY نتیجه را مرتب می‌کند",
+     "<p>یک خریدار <b>قیمت: کم به زیاد</b> را انتخاب می‌کند. صفحه همان کوئری را با <code>ORDER BY price</code> در انتها می‌فرستد. صعودی پیش‌فرض است، پس لیوان 12 دلاری اول می‌آید و میز 120 دلاری آخر.</p>\n<p>به جدول سمت چپ نگاه کن: تکان نمی‌خورد. مرتب‌سازی نتیجه را موقع خروج جابه‌جا می‌کند، نه دادهٔ ذخیره‌شده را. صفحه فقط نتیجه را از بالا به پایین لیست می‌کند.</p>"
+    ],
+    [
+     "DESC جهت را برعکس می‌کند",
+     "<p>عوض کردن مرتب‌سازی به <b>زیاد به کم</b> یک کلمه اضافه می‌کند، <code>DESC</code>، و همان شش سطر از گران‌ترین به ارزان‌ترین برمی‌گردند.</p>\n<p>کارت‌های صفحه جایشان را عوض می‌کنند تا با ترتیب تازه جور شوند، ولی هیچ‌کدام ظاهر یا ناپدید نمی‌شوند. مرتب‌سازی جایی را که سطرها می‌نشینند عوض می‌کند، نه اینکه کدام سطرها را می‌گیری.</p>"
+    ],
+    [
+     "LIMIT چندتای اول را نگه می‌دارد",
+     "<p>صفحهٔ اصلی برای یک نوار <b>3 گران‌ترین</b> جا دارد، نه کل کاتالوگ. <code>LIMIT 3</code> به دیتابیس می‌گوید بعد از سه سطر اول نتیجهٔ مرتب‌شده متوقف شود.</p>\n<p>همه‌چیز زیر خط، پیش از خروج از دیتابیس، بریده می‌شود، پس صفحه سه سطر می‌گیرد و فقط می‌تواند سه کارت بکشد. دادهٔ کمتری جابه‌جا می‌شود و صفحه نمی‌تواند بیشتر از چیزی که خواسته نشان بدهد.</p>"
+    ],
+    [
+     "اول مرتب کن، بعد ببُر",
+     "<p>نوار را به <b>بهترین امتیاز</b> عوض کن و سه محصول دیگر ظاهر می‌شوند. دیتابیس همیشه اول مرتب می‌کند و بعد می‌بُرد، پس عوض کردن <code>ORDER BY</code> عوض می‌کند که کدام سطرها بالای خط می‌افتند.</p>\n<p>به همین دلیل <code>LIMIT</code> تقریباً همیشه با یک <code>ORDER BY</code> می‌آید. بدون آن، «سه‌تای اول» فقط یعنی سه سطر به هیچ ترتیب خاصی.</p>"
+    ],
+    [
+     "OFFSET جلو می‌پرد",
+     "<p>صفحهٔ 2 کاتالوگ همان لیست مرتب‌شده است، که از یک پنجرهٔ پایین‌تر دیده می‌شود. <code>OFFSET 3</code> سه سطر اول را رد می‌کند و <code>LIMIT 3</code> سه‌تای بعدی را می‌گیرد: فرش، چراغ و لیوان.</p>\n<p>هر کلیک روی <b>بعدی</b> پنجره را یک صفحه پایین می‌لغزاند، در حالی که مرتب‌سازی سر جایش می‌ماند. بیشتر لیست‌های صفحه‌بندی‌شده همین‌طور کار می‌کنند.</p>"
+    ]
+   ]
+  },
+  "distinct": {
+   "title": "DISTINCT",
+   "steps": [
+    [
+     "تکراری‌ها روی صفحه",
+     "<p>ویترین یک ردیف چیپ دسته‌بندی می‌خواهد، پس <code>SELECT category FROM products</code> را می‌پرسد. به‌ازای هر محصول یک سطر برمی‌گردد، شش‌تا در کل.</p>\n<p>سه‌تا از آن محصولات مبلمان‌اند، پس <b>Furniture</b> سه بار در نوار چیپ ظاهر می‌شود. کوئری دقیقاً همان کاری را کرد که ازش خواسته شده بود؛ فقط چیز درستی ازش خواسته نشده بود.</p>"
+    ],
+    [
+     "DISTINCT تکراری‌ها را یکی می‌کند",
+     "<p><code>SELECT DISTINCT category</code> سطرهای تکراری را از نتیجه حذف می‌کند. سه سطر Furniture روی هم می‌لغزند و در یکی ادغام می‌شوند و نشان می‌گوید که نمایندهٔ چندتاست.</p>\n<p>چهار دسته‌بندی می‌ماند، پس چهار چیپ. جدول هنوز شش محصول دارد؛ فقط نتیجه یکتا شد.</p>"
+    ],
+    [
+     "DISTINCT سطرهای کامل را مقایسه می‌کند",
+     "<p>کسی قیمت را به کوئری اضافه می‌کند، <code>SELECT DISTINCT category, price</code>، و تکراری‌ها برگشته‌اند. DISTINCT سطرهای کامل را مقایسه می‌کند و هیچ دو محصولی هم دسته‌بندی و هم قیمت مشترک ندارند.</p>\n<p>سطر ادغام‌شده دوباره به سه‌تا تقسیم می‌شود. برای یک سطر به‌ازای هر دسته‌بندی به‌علاوهٔ چیزی دربارهٔ محصولاتش، به <code>GROUP BY</code> نیاز داری که در یک فصل بعدی می‌آید.</p>"
+    ],
+    [
+     "یک چیپ به‌ازای هر دسته‌بندی، به ترتیب",
+     "<p>برگردیم به یک ستون، به‌علاوهٔ <code>ORDER BY category</code> تا چیپ‌ها به ترتیب الفبا باشند. DISTINCT قبل از ORDER BY اجرا می‌شود، پس دیتابیس چهار سطر را مرتب می‌کند، نه شش‌تا را.</p>\n<p>این همان نوار چیپی است که ویترین می‌خواست: هر دسته‌بندی یک بار، به ترتیبی که از یک بازدید به بازدید بعد عوض نمی‌شود.</p>"
+    ]
+   ]
+  },
+  "null": {
+   "title": "NULL",
+   "steps": [
+    [
+     "NULL یعنی هیچ مقداری",
+     "<p>صفحهٔ پاداش هر مشتری را با امتیازهایش لیست می‌کند. Ben و Dan هرگز به برنامه نپیوسته‌اند، پس امتیازشان <code>NULL</code> است: اصلاً هیچ مقداری، که به‌صورت هاشور نشان داده می‌شود.</p>\n<p>NULL نه صفر است و نه متن خالی. یعنی «نامشخص» یا «گم‌شده»، و SQL با آن متفاوت از هر مقدار واقعی دیگری رفتار می‌کند، همان‌طور که دو قدم بعد نشان می‌دهد.</p>"
+    ],
+    [
+     "= 0 آن‌ها را جا می‌گذارد",
+     "<p>فروشگاه به همهٔ کسانی که صفر امتیاز دارند یک پاداش شروع می‌دهد: <code>WHERE points = 0</code>. Cleo واجد شرایط است.</p>\n<p>Ben و Dan نه. پرسیدن اینکه آیا NULL برابر 0 است جواب «نامشخص» می‌دهد، که با <b>؟</b> علامت زده شده، و WHERE فقط سطرهایی را نگه می‌دارد که جوابشان یک بلهٔ روشن باشد.</p>"
+    ],
+    [
+     "<> 0 آن‌ها را هم جا می‌گذارد",
+     "<p>تست را به <code>points &lt;&gt; 0</code> برگردان و انتظار داری بقیه را بگیری. Ava و Eve را می‌گیری، ولی Ben و Dan دوباره نیستند: NULL یعنی «نه 0» هم نیست، نامشخص است.</p>\n<p>روی هم، دو کوئری سه مشتری از پنج‌تا را برمی‌گردانند. هر مقایسه‌ای با NULL، حتی <code>NULL = NULL</code>، نامشخص درمی‌آید و سطر بی‌صدا حذف می‌شود.</p>"
+    ],
+    [
+     "IS NULL آن‌ها را می‌گیرد",
+     "<p>برای پیدا کردن مقدارهای گم‌شده باید مستقیم سراغشان بروی. <code>IS NULL</code> یک بله یا خیر ساده می‌دهد و Ben و Dan برمی‌گردند.</p>\n<p>صفحه از آن استفاده می‌کند تا همهٔ کسانی را که ارزش دعوت به برنامه را دارند لیست کند. <code>IS NOT NULL</code> تست برعکس است و راه درست گفتن «امتیاز دارد».</p>"
+    ],
+    [
+     "COALESCE جاهای خالی را پر می‌کند",
+     "<p>برگردیم به لیست کامل؛ صفحه ترجیح می‌دهد به‌جای خالی 0 نشان بدهد. <code>COALESCE(points, 0)</code> اولین آرگومانی را برمی‌گرداند که NULL نیست، پس امتیازهای واقعی عبور می‌کنند و جاهای خالی 0 می‌گیرند.</p>\n<p>سلول‌های هاشورخورده پر می‌شوند، همان‌طور که مقدار جایگزین سر جایش می‌لغزد. جدول هنوز NULL دارد؛ فقط نتیجه 0 نشان می‌دهد.</p>"
+    ]
+   ]
+  },
+  "case": {
+   "title": "CASE",
+   "steps": [
+    [
+     "برچسبی که جدول ندارد",
+     "<p>ویترین روی هر کاشی یک نشان می‌خواهد: Budget یا Mid یا Premium. چنین ستونی در <code>products</code> نیست؛ برچسب به قیمت بستگی دارد.</p>\n<p>کوئری می‌تواند آن را موقع خروج حساب کند. یک عبارت <code>CASE</code> لیستی از قوانین را به ترتیب چک می‌کند و برچسب اولین قانونی را برمی‌گرداند که جور درمی‌آید.</p>"
+    ],
+    [
+     "CASE قوانین را به ترتیب چک می‌کند",
+     "<p>هر قیمت از بالا به پایین روی قوانین می‌لغزد: زیر 50 دلار Budget است، زیر 100 دلار Mid، و هر چیز دیگری Premium. روی اولین قانونی که جور درمی‌آید متوقف می‌شود و آن برچسب در یک ستون تازهٔ <code>tier</code> مهر می‌خورد.</p>\n<p>چراغ و لیوان Budget هستند؛ صندلی و فرش و قفسه Mid هستند؛ فقط میز به Premium می‌رسد.</p>"
+    ],
+    [
+     "اولین تطابق برنده است",
+     "<p>دو قانون اول را جابه‌جا کن و سطح Budget ناپدید می‌شود. یک لیوان 12 دلاری زیر 100 دلار است، پس قانون Mid آن را می‌گیرد، پیش از اینکه قانون Budget اصلاً چک شود.</p>\n<p>CASE به‌محض اینکه یک قانون تطابق پیدا کند، جستجو را متوقف می‌کند، پس خاص‌ترین قوانین را اول و کلی‌ترین‌ها را آخر بگذار.</p>"
+    ],
+    [
+     "بدون تطابق و بدون ELSE",
+     "<p><code>ELSE</code> را حذف کن و محصولی که با هیچ قانونی جور نیست <code>NULL</code> می‌گیرد. میز 120 دلاری از آخرین قانون هم رد می‌شود و کاشی‌اش نشانش را از دست می‌دهد.</p>\n<p><code>ELSE</code> تور ایمنی است. بدون آن، هر مقداری که برایش برنامه‌ریزی نکرده بودی به یک NULL تبدیل می‌شود که صفحه باید با آن کنار بیاید.</p>"
+    ]
+   ]
+  },
+  "keys": {
+   "title": "کلیدها و رابطه‌ها",
+   "steps": [
+    [
+     "«مشتری شماره 3» یک نام نیست",
+     "<p>صفحهٔ <b>سفارش‌های اخیر</b> ادمین جدول <code>orders</code> را می‌خواند و برای هر سفارش، کالا و جمع آن را نشان می‌دهد. برای خریدار، فقط یک عدد دارد: «مشتری شماره 3».</p>\n<p>نام‌ها در یک جدول دیگرند، <code>customers</code>. برای نشان دادنشان، صفحه باید بداند یک سطر در یک جدول چطور به سطری در جدول دیگر اشاره می‌کند. کلیدها برای همین‌اند.</p>"
+    ],
+    [
+     "یک primary key یک سطر را نام می‌برد",
+     "<p><code>customers.id</code> همان <b>primary key</b> جدول است. دیتابیس تضمین می‌کند هر سطر یکی دارد و هیچ دو سطری آن را مشترک ندارند، پس یک id همیشه دقیقاً یک مشتری را نام می‌برد.</p>\n<p>نام‌ها می‌توانند تکرار شوند و شهرها عوض شوند، ولی id شمارهٔ 3 همیشه یعنی Cleo. به همین دلیل این همان چیزی است که جدول‌های دیگر می‌توانند با خیال راحت به آن اشاره کنند.</p>"
+    ],
+    [
+     "یک foreign key به آن اشاره می‌کند",
+     "<p>هر سفارش یک <code>customer_id</code> ذخیره می‌کند و <code>REFERENCES customers(id)</code> آن را یک <b>foreign key</b> اعلام می‌کند: مقداری که باید با primary key یکی از مشتری‌ها مطابقت داشته باشد. پیکان‌ها را از هر سفارش تا مشتری‌اش دنبال کن.</p>\n<p>دو پیکان روی Ava می‌نشینند، چون یک مشتری می‌تواند چند سفارش داشته باشد و هر سفارش فقط یک مشتری دارد. این شکل، یک‌به‌چند، رایج‌ترین رابطه‌ای است که وجود دارد.</p>"
+    ],
+    [
+     "کلید را تا نام دنبال کن",
+     "<p>حالا صفحه می‌تواند هر سفارش را همراه با نامی که کلیدش به آن اشاره می‌کند بخواهد. برای هر سفارش، دیتابیس <code>customer_id</code> را تا مشتری مطابق دنبال می‌کند و نام را برمی‌گرداند، پس هر نام به سطر سفارش خودش سفر می‌کند.</p>\n<p>«مشتری شماره 3» می‌شود Cleo. این یک <b>join</b> است و درس بعدی آن را باز می‌کند. توجه کن سفارش مهمان نرسید: کلیدش به هیچ‌کس اشاره نمی‌کند.</p>"
+    ],
+    [
+     "کلیدی که به هیچ‌جا اشاره نمی‌کند",
+     "<p>فرض کن <code>customer_id</code> هیچ <code>REFERENCES</code>ای نداشت. آن‌وقت سفارشی برای مشتری شمارهٔ 9، که وجود ندارد، مستقیم وارد می‌شود. پیکانش چیزی ندارد که روی آن بنشیند و سفارش بی‌صدا از صفحه می‌افتد.</p>\n<p>با اعلام foreign key، دیتابیس در عوض آن insert را رد می‌کند، پس این اتفاق نمی‌تواند بیفتد. آن رد شدن را در فصل «تغییر داده‌ها» می‌بینی.</p>"
+    ]
+   ]
+  },
+  "inner-join": {
+   "title": "INNER JOIN",
+   "steps": [
+    [
+     "دو جدول، یک صفحه",
+     "<p>صفحهٔ <b>سفارش‌های اخیر</b> به این نیاز دارد: چه چیزی خریده شده و به چه قیمتی، از <code>orders</code>، و چه کسی خریده و از کجا، از <code>customers</code>. پیکان‌ها همان foreign keyهای درس قبلی‌اند.</p>\n<p>Ava دو سفارش دارد، Cleo و Ben هر کدام یکی، Dan هیچی، و سفارش 104 از یک تسویه‌حساب مهمان آمده، پس به هیچ‌کس اشاره نمی‌کند. صفحه منتظر کوئری‌ای است که دو نیمه را دوباره به هم بچسباند.</p>"
+    ],
+    [
+     "روی کلید join کن",
+     "<p><code>INNER JOIN</code> هر سفارش را با مشتری‌ای جفت می‌کند که <code>id</code>اش با <code>customer_id</code> آن سفارش مطابقت دارد. هر خط در نمودار یکی از همین جفت‌هاست. Ava دو سفارش دارد، پس دو بار جفت می‌شود.</p>\n<p>سطرهایی که شریک پیدا می‌کنند بالا می‌آیند؛ سطرهایی که پیدا نمی‌کنند صاف می‌مانند. جفت‌ها پیدا شده‌اند، ولی هنوز به سطر نتیجه تبدیل نشده‌اند، پس صفحه هنوز منتظر است.</p>"
+    ],
+    [
+     "هر جفت یک سطر می‌شود",
+     "<p>هر جفت به یک سطر نتیجه چسبانده می‌شود، با ستون‌های مشتری در چپ و ستون‌های سفارش در راست.</p>\n<p>صفحهٔ سفارش‌ها چیزی دربارهٔ جدول‌ها یا کلیدها نمی‌داند. چهار سطر می‌گیرد و چهار کارت می‌کشد که هر کدام یک کالا، یک جمع، یک نام و یک شهر دارند. روی هر کارت، سطر نتیجه یا سطر جدول ماوس را نگه دار تا ببینی از کدام تکه‌ها ساخته شده.</p>"
+    ],
+    [
+     "بدون شریک، بدون سطر",
+     "<p>دو سطر هرگز به صفحه نمی‌رسند. Dan ثبت‌نام کرده ولی هرگز سفارش نداده، پس هیچ سفارشی به او اشاره نمی‌کند. سفارش مهمان به هیچ‌کس اشاره نمی‌کند، پس مشتری‌ای برای جفت شدن با آن نیست.</p>\n<p><code>INNER JOIN</code> فقط جفت‌های کامل را نگه می‌دارد و هر دو را بی‌حرف‌حدیث حذف می‌کند. برای این صفحه مناسب است، چون هر کارت یک نام لازم دارد، ولی این راه آرامی برای گم شدن داده‌هاست. درس بعدی نشان می‌دهد چطور آن‌ها را نگه داری.</p>"
+    ],
+    [
+     "دادهٔ تازه، کارت تازه",
+     "<p>Dan بالاخره یک گلدان می‌خرد. فروشگاه یک سطر در <code>orders</code> درج می‌کند که <code>id</code> او را دارد و هیچ‌چیز دیگری عوض نمی‌شود.</p>\n<p>دفعهٔ بعد که صفحه کوئری‌اش را اجرا کند، join برای Dan یک شریک پیدا می‌کند، نتیجه یک سطر بزرگ‌تر می‌شود و یک کارت تازه با درآمد به‌روز ظاهر می‌شود. هیچ‌کس به صفحه دربارهٔ Dan چیزی نگفت. آن تصویری از نتیجهٔ کوئری است و نتیجه دنبال داده‌ها می‌رود.</p>"
+    ]
+   ]
+  },
+  "left-join": {
+   "title": "LEFT JOIN",
+   "steps": [
+    [
+     "یک نفر گم شده است",
+     "<p>صفحهٔ <b>مشتریان</b> باید همهٔ کسانی را که ثبت‌نام کرده‌اند لیست کند، همراه با چیزی که خریده‌اند. آن را با همان <code>INNER JOIN</code> صفحهٔ سفارش‌ها ساختند و این یک باگ است.</p>\n<p>Dan هیچ سفارشی ندارد، پس چیزی برای جفت شدن با او نیست و هرگز به نتیجه نمی‌رسد. یک مشتری واقعی از صفحه گم شده و هیچ‌چیز روی صفحه این را نمی‌گوید.</p>"
+    ],
+    [
+     "LEFT JOIN هر سطر چپ را نگه می‌دارد",
+     "<p>یک کلمه آن را درست می‌کند. <code>LEFT JOIN</code> هر سطر جدول چپ، همان جدولی که بعد از <code>FROM</code> نام برده شده، را نگه می‌دارد، چه تطابق پیدا کند چه نه.</p>\n<p>مشتری‌هایی که سفارش دارند دقیقاً مثل قبل بیرون می‌آیند. Dan هم بیرون می‌آید، به‌عنوان یک سطر تنها که در سمت سفارش چیزی ندارد، و حالا هر مشتری روی صفحه است.</p>"
+    ],
+    [
+     "NULL جای خالی را پر می‌کند",
+     "<p>سطر Dan هنوز ستون‌های سفارش را دارد، ولی چیزی برای گذاشتن در آن‌ها نیست، پس <code>NULL</code> نگه می‌دارند.</p>\n<p>صفحه آن را چک می‌کند و به‌جای کالا و قیمت <b>هنوز سفارشی ندارد</b> را نشان می‌دهد. هر وقت صفحه‌ای نتیجهٔ یک outer join را می‌خواند، باید برای آن NULLها آماده باشد.</p>"
+    ],
+    [
+     "حداقل یک بار، نه دقیقاً یک بار",
+     "<p><code>LEFT JOIN</code> قول می‌دهد هر سطر چپ <i>حداقل</i> یک بار بیاید. Ava دو سفارش دارد، پس دو بار ظاهر می‌شود؛ Dan هیچی ندارد، پس یک بار ظاهر می‌شود که با NULLها پر شده.</p>\n<p>اگر صفحه دقیقاً یک سطر به‌ازای هر مشتری لازم داشته باشد، یک join به‌تنهایی آن را نمی‌دهد. <code>EXISTS</code> در انتهای این فصل و <code>GROUP BY</code> در فصل بعد هر دو می‌توانند.</p>"
+    ]
+   ]
+  },
+  "right-full-join": {
+   "title": "RIGHT و FULL OUTER JOIN",
+   "steps": [
+    [
+     "RIGHT JOIN هر سفارش را نگه می‌دارد",
+     "<p>یک صفحهٔ حسابرسی می‌خواهد هر سفارش را، با خریدارش هر جا که هست. <code>RIGHT JOIN</code> هر سطر جدول راست، <code>orders</code>، را نگه می‌دارد، چه تطابق داشته باشد چه نه.</p>\n<p>تسویه‌حساب مهمان با NULL در سمت مشتری ظاهر می‌شود. Dan دوباره رفته است: جدول چپ دیگر آن قول را نمی‌گیرد.</p>"
+    ],
+    [
+     "یک RIGHT JOIN همان LEFT JOIN است، برعکس‌شده",
+     "<p>دو جدول را جابه‌جا کن و <code>LEFT JOIN</code> بگو: حالا <code>orders</code> سمت چپ است و هر سطرش را نگه می‌دارد. جدول‌ها جایشان را عوض می‌کنند و نتیجه دقیقاً همان پنج سطر را دارد، فقط به ترتیب دیگری، چون هیچ‌چیز ترتیب خاصی نخواسته بود.</p>\n<p>به همین دلیل به‌ندرت <code>RIGHT JOIN</code> را در دنیای واقعی می‌بینی. بیشتر آدم‌ها جدولی را که می‌خواهند نگه دارند اول می‌گذارند و از <code>LEFT JOIN</code> استفاده می‌کنند، چون به همان ترتیبی خوانده می‌شود که جمله در سرشان است.</p>"
+    ],
+    [
+     "FULL OUTER JOIN هر دو طرف را نگه می‌دارد",
+     "<p><code>FULL OUTER JOIN</code> سطرهای بی‌تطابق هر دو جدول را هم‌زمان نگه می‌دارد. جفت‌ها مثل قبل بیرون می‌آیند، Dan با سمت سفارش خالی می‌رسد و سفارش مهمان با سمت مشتری خالی می‌رسد.</p>\n<p>شش سطر، شش کارت: هیچ‌چیز در هیچ طرفی گم نمی‌شود. این همان joinای است برای مقایسهٔ دو لیست و دیدن همه‌چیز هم‌زمان.</p>"
+    ],
+    [
+     "فقط باقی‌مانده‌ها",
+     "<p>یک حسابرسی معمولاً برعکسش را می‌خواهد: فقط چیزهایی که جور درنمی‌آیند. join کامل را نگه دار، بعد فقط سطرهایی را نگه دار که یک طرفشان NULL برگشته.</p>\n<p>چیزی که می‌ماند یک مشتری بدون سفارش و یک سفارش بدون مشتری است: دقیقاً دو موردی که ارزش دوباره نگاه کردن را دارند.</p>"
+    ]
+   ]
+  },
+  "cross-join": {
+   "title": "CROSS JOIN",
+   "steps": [
+    [
+     "دو لیست کوتاه",
+     "<p>یک تی‌شرت در سه سایز و چهار رنگ می‌آید که در دو جدول کوچک نگه داشته شده‌اند. صفحهٔ محصول برای هر واریانت یک چیپ لازم دارد: هر سایز در هر رنگ.</p>\n<p>هیچ کلیدی جدول‌ها را به هم وصل نمی‌کند و نباید هم بکند: هیچ سایزی متعلق به یک رنگ نیست. چیزی که صفحه می‌خواهد هر جفت ممکن است.</p>"
+    ],
+    [
+     "CROSS JOIN همه‌چیز را جفت می‌کند",
+     "<p><code>CROSS JOIN</code> هر سطر سمت چپ را با هر سطر سمت راست جفت می‌کند، بدون هیچ شرطی. هر سایز به هر رنگ یک خط می‌فرستد.</p>\n<p>جفت‌ها در یک شبکه می‌نشینند، یک سطر به‌ازای هر سایز و یک ستون به‌ازای هر رنگ: S با هر چهار رنگ، بعد M، بعد L.</p>"
+    ],
+    [
+     "هنوز فقط سطرها",
+     "<p>شبکه فقط یک راه برای تصویر کردن آن است. نتیجه یک لیست ساده از 12 سطر است که هر کدام یک سایز و یک رنگ‌اند و صفحه هر کدام را به یک چیپ واریانت تبدیل می‌کند.</p>\n<p>تعداد سطرها همیشه ضرب دو تعداد است: 3 سایز × 4 رنگ = 12.</p>"
+    ],
+    [
+     "سریع رشد می‌کند",
+     "<p>یک سایز اضافه کن و چهار سطر دیگر ظاهر می‌شود: 4 × 4 = 16. دو جدول هزار سطری یک میلیون سطر می‌دهند.</p>\n<p>به همین دلیل یک cross join تصادفی خطرناک است. شرط <code>ON</code> یک join را جا بینداز، یا دو جدول را در <code>FROM</code> بدون شرطی که آن‌ها را به هم وصل کند لیست کن، و همهٔ جفت‌ها را بدون اینکه بخواهی می‌گیری.</p>"
+    ]
+   ]
+  },
+  "self-join": {
+   "title": "جوین با خودِ جدول",
+   "steps": [
+    [
+     "یک کلید به همان جدول",
+     "<p>یک شرکت همه را در یک جدول نگه می‌دارد، <code>employees</code>. <code>manager_id</code> هر نفر همان <code>id</code> کسی است که به او گزارش می‌دهد، پس foreign key به همان جدول برمی‌گردد.</p>\n<p>پیکان‌ها را دنبال کن: Pete و Quinn به Noah گزارش می‌دهند، Noah و Olga به Maya. <code>manager_id</code> مایا NULL است، چون او مدیرعامل است. دایرکتوری سمت راست فعلاً فقط عددها را می‌تواند نشان بدهد.</p>"
+    ],
+    [
+     "جدول را با خودش join کن",
+     "<p>برای گذاشتن نام مدیر کنار هر نفر، کوئری <code>employees</code> را دو بار می‌خواند: یک بار به‌عنوان شخص و یک بار به‌عنوان رئیسش. <code>AS boss</code> به کپی دوم نام خودش را می‌دهد تا بتوان آن دو را از هم تشخیص داد.</p>\n<p>حالا این یک join معمولی بین دو جدول است که اتفاقاً همان سطرها را دارند. <code>manager_id</code> هر نفر سطرش را در کپی پیدا می‌کند و نام آن سطر به‌عنوان <code>manager</code> برمی‌گردد.</p>"
+    ],
+    [
+     "مدیرعامل رئیس ندارد",
+     "<p>join داخلی Maya را گم کرد، چون <code>manager_id</code> او NULL است. یک <code>LEFT JOIN</code> او را نگه می‌دارد، با NULL به‌عنوان مدیرش.</p>\n<p>دایرکتوری او را به‌عنوان بالای سازمان نشان می‌دهد. همه‌چیز از درس‌های outer join اینجا بدون تغییر اعمال می‌شود: یک self join فقط یک join است.</p>"
+    ],
+    [
+     "تیم Noah",
+     "<p>فیلتر کردن روی سمت رئیس به «چه کسی به Noah گزارش می‌دهد؟» جواب می‌دهد: <code>WHERE boss.name = 'Noah'</code> سطرهایی را نگه می‌دارد که تطابق سمت کپی‌شان Noah است.</p>\n<p>Pete و Quinn برمی‌گردند. همان جدول به سؤال‌ها در هر دو جهت جواب می‌دهد، بسته به اینکه روی کدام کپی فیلتر کنی.</p>"
+    ]
+   ]
+  },
+  "left-join-where": {
+   "title": "WHEREای که LEFT JOIN را خنثی می‌کند",
+   "steps": [
+    [
+     "هر مشتری، مثل قبل",
+     "<p>صفحهٔ مشتریان همه را لیست می‌کند، همراه با سفارش‌هایشان. از یک <code>LEFT JOIN</code> استفاده می‌کند، پس Dan که سفارشی ندارد روی آن هست.</p>\n<p>حالا صفحه باید فقط سفارش‌های <b>بزرگ</b>، بالای 50 دلار، را نشان بدهد، ولی هنوز هر مشتری را لیست کند. دو جا هست که شرط تازه می‌تواند برود.</p>"
+    ],
+    [
+     "فیلتر در WHERE",
+     "<p>گذاشتن آن در <code>WHERE</code> یعنی <i>بعد از</i> join اجرا می‌شود. سطر Dan برای <code>total</code> مقدار NULL دارد، NULL &gt; 50 نامشخص است و سطر حذف می‌شود. چراغ 40 دلاری Ava هم همین‌طور.</p>\n<p>Dan دوباره رفته است. <code>LEFT JOIN</code> او را نگه داشت و بعد WHERE دقیقاً همان سطرهایی را که نگه داشته بود دور انداخت: کوئری حالا مثل یک inner join رفتار می‌کند.</p>"
+    ],
+    [
+     "آن را به ON منتقل کن",
+     "<p>وقتی به <code>ON</code> منتقل شود، شرط بخشی از تطابق می‌شود. فقط سفارش‌های بالای 50 دلار به‌عنوان شریک حساب می‌شوند، پس چراغ Ava دیگر با او جفت نمی‌شود.</p>\n<p>ولی یک <code>LEFT JOIN</code> هنوز هر مشتری را نگه می‌دارد، چه شریک داشته باشد چه نه. Dan با NULLها برگشته و Ava فقط صندلی‌اش را نگه می‌دارد. هر مشتری، با سفارش‌های بزرگش: همان چیزی که صفحه می‌خواست.</p>"
+    ],
+    [
+     "کدام فیلتر کجا می‌رود",
+     "<p>قاعدهٔ سرانگشتی: یک شرط روی جدول <b>راست</b> یک LEFT JOIN در <code>ON</code> می‌رود؛ یک شرط روی جدول <b>چپ</b> در <code>WHERE</code> می‌رود.</p>\n<p>فیلتر کردن مشتری‌ها بر اساس شهر یک انتخاب واقعی دربارهٔ این است که کدام مشتری‌ها را نشان بدهیم، پس در WHERE جا دارد. Dan در Rome زندگی می‌کند، پس این بار قرار است حذف شود.</p>"
+    ]
+   ]
+  },
+  "exists": {
+   "title": "EXISTS و NOT EXISTS",
+   "steps": [
+    [
+     "روش join آدم‌ها را تکرار می‌کند",
+     "<p>بازاریابی لیستی از مشتری‌هایی می‌خواهد که حداقل یک بار سفارش داده‌اند. join کردن مشتری‌ها به سفارش‌ها آن‌ها را پیدا می‌کند، ولی یک join به‌ازای هر <i>جفت</i> یک سطر می‌سازد.</p>\n<p>Ava دو سفارش دارد، پس دو بار روی صفحه است. سؤال دربارهٔ مشتری‌ها بود، ولی جواب به شکل سفارش‌ها درآمده.</p>"
+    ],
+    [
+     "EXISTS روی اولین تطابق متوقف می‌شود",
+     "<p><code>EXISTS</code> به‌ازای هر مشتری یک سؤال بله‌یا‌خیر می‌پرسد: آیا حداقل یک سفارش مطابق وجود دارد؟ هر مشتری یک کاوشگر به <code>orders</code> می‌فرستد و کاوشگر روی اولین تطابق متوقف می‌شود.</p>\n<p>Ava یک بار نگه داشته می‌شود، هرچند سفارش که داشته باشد؛ سفارش دومش اصلاً نگاه هم نمی‌شود. کاوشگر Dan چیزی پیدا نمی‌کند، پس او حذف می‌شود.</p>"
+    ],
+    [
+     "NOT EXISTS کسانی را پیدا می‌کند که هیچی ندارند",
+     "<p>آن را به <code>NOT EXISTS</code> برگردان و فقط مشتری‌هایی نگه داشته می‌شوند که کاوشگرشان خالی برگشته. این همان Dan است.</p>\n<p>این تمیزترین راه برای پرسیدن «چه کسی هیچی ندارد؟» است و دقیقاً همان چیزی را می‌گوید که منظورش است. بازاریابی لیست <b>برگرداندن‌شان</b> را می‌گیرد.</p>"
+    ],
+    [
+     "NOT IN و تلهٔ NULL",
+     "<p>کسی همان لیست را با <code>NOT IN</code> می‌نویسد و صفحه خالی برمی‌گردد. لیست idها یک NULL دارد، از سفارش مهمان.</p>\n<p>برای Dan، «4 در (1، 3، 1، NULL، 2) نیست» یعنی 4 با NULL برابر نیست، که نامشخص است، پس کل تست نامشخص می‌شود و او حذف می‌شود. یک NULL در لیست و هیچ‌چیز دیگر نمی‌تواند قبول شود.</p>"
+    ],
+    [
+     "NULLها را از لیست بیرون نگه دار",
+     "<p>فیلتر کردن NULL از لیست Dan را برمی‌گرداند: بدون NULL باقی‌مانده، «4 در (1، 3، 1، 2) نیست» خیلی ساده درست است.</p>\n<p>کار می‌کند، ولی باید هر بار آن را یادت باشد. <code>NOT EXISTS</code> چنین تله‌ای ندارد، به همین دلیل معمولاً عادت بهتری است.</p>"
+    ]
+   ]
+  },
+  "aggregates": {
+   "title": "COUNT, SUM, AVG, MIN, MAX",
+   "steps": [
+    [
+     "ردیف‌های زیاد، یک عدد",
+     "<p>داشبورد مدیریت با یک ردیف عددهای شاخص باز می‌شود. اولین عدد، تعداد سفارش‌هاست و <code>COUNT(*)</code> جوابش را می‌دهد: هر سطر یک بار شمرده می‌شود، هرچه که داخلش باشد.</p>\n<p>تماشا کن که هر سفارش چطور به داخل یک سلول می‌لغزد. کوئری‌ای با یک aggregate مثل این، همه‌ی سطرهایش را به یک سطر تبدیل می‌کند و کاشی شمارش تا 8 بالا می‌رود.</p>"
+    ],
+    [
+     "SUM یک ستون را جمع می‌زند",
+     "<p>درآمد، مجموع total همه‌ی سفارش‌هاست. <code>SUM(total)</code> ستون <code>total</code> را از بالا تا پایین می‌خواند و همه‌ی مقدارها در یک سلول کنار هم جمع می‌شوند: $490.</p>\n<p>نتیجه هنوز یک سطر است. هر aggregate در <code>SELECT</code> یک ستون از آن می‌شود و داشبورد هر ستون را به یک کاشی تبدیل می‌کند.</p>"
+    ],
+    [
+     "AVG،MIN و MAX",
+     "<p>سه aggregate دیگر داشبورد را کامل می‌کنند: <code>AVG</code> برای میانگین سفارش، <code>MIN</code> و <code>MAX</code> برای کوچک‌ترین و بزرگ‌ترین. هر کدام همان ستون را می‌خواند و آن را در سلول خودش جمع می‌کند.</p>\n<p>یک کوئری، یک بار عبور از جدول، پنج عدد. گرفتن همه‌شان با هم ارزان‌تر از پنج کوئری جداست و نمی‌توانند با هم اختلاف داشته باشند.</p>"
+    ],
+    [
+     "چیزی برای جمع زدن نیست",
+     "<p>همان داشبورد، فیلترشده روی Dan که هیچ‌وقت سفارش نداده. هیچ سطری از <code>WHERE</code> عبور نمی‌کند و با این حال دقیقاً یک سطر برمی‌گردد.</p>\n<p><code>COUNT</code>ِ هیچی، 0 است. اما <code>SUM</code>،<code>AVG</code>،<code>MIN</code> و <code>MAX</code>ِ هیچی، <code>NULL</code> هستند: مجموعِ هیچ عددی وجود ندارد. صفحه همان چیزی را چاپ کرد که گرفت، پس درآمد Dan به شکل «$null» خوانده می‌شود.</p>"
+    ],
+    [
+     "COALESCE جای خالی را پر می‌کند",
+     "<p>برای درآمد، «هیچی» واقعاً یعنی 0 دلار، پس <code>COALESCE(SUM(total), 0)</code> مقدار NULL را داخل خود کوئری با صفر عوض می‌کند.</p>\n<p>اما میانگینِ هیچ سفارشی صفر نیست؛ اصلاً وجود ندارد. برای آن‌ها صفحه به‌جای عدد یک خط تیره نشان می‌دهد. عدد به عدد تصمیم بگیر که «داده‌ای نیست» باید چه شکلی باشد.</p>"
+    ]
+   ]
+  },
+  "dates": {
+   "title": "کار با تاریخ‌ها",
+   "steps": [
+    [
+     "هر سفارش لحظه‌ی خودش را دارد",
+     "<p>نمودار فروش، درآمد روزانه را می‌خواهد. گروه‌بندی با <code>placed_at</code> به آن نمی‌رسد: این ستون دقیقه‌ی دقیق ثبت سفارش را نگه می‌دارد، پس هیچ دو سفارشی در یک سطل نمی‌افتند.</p>\n<p>هشت سفارش، هشت سطل، هشت میله‌ی باریک. تایم‌استمپ‌ها آن‌قدر دقیق‌اند که به همین شکل نمی‌شود رویشان گروه‌بندی کرد.</p>"
+    ],
+    [
+     "date_trunc به روز می‌چسباند",
+     "<p><code>date_trunc('day', placed_at)</code> هر تایم‌استمپ را به ابتدای روزش می‌بُرد، پس 10:15 و 16:40 روز 2 مارس هر دو می‌شوند 2 مارس.</p>\n<p>سفارش‌هایی که به یک روز می‌چسبند در یک سطل می‌افتند و هر سطل یک میله می‌شود. حالا هشت سفارش، شش روز می‌سازند.</p>"
+    ],
+    [
+     "یا به ماه",
+     "<p>یک کلمه را عوض کن و همان سفارش‌ها به‌جای آن به اول ماهشان می‌چسبند. سطل‌های روز در دو سطل ماه، مارس و آوریل، خالی می‌شوند.</p>\n<p>نمودار از شش میله به دو میله می‌رسد. سطرهای زیرین همان‌اند؛ فقط اندازه‌ی شبکه‌ای که به آن می‌چسبند عوض شد.</p>"
+    ],
+    [
+     "نیمه‌شبِ کی؟",
+     "<p>فروشگاه در لیماست. Cleo سفارش 104 را دیر وقتِ شب 3 مارس ثبت کرد، ولی نمودار آن را روز 4 می‌شمارد.</p>\n<p>Postgres این تایم‌استمپ‌ها را به UTC ذخیره می‌کند و لیما پنج ساعت عقب‌تر است. 23:30 روز 3 مارس در لیما، در UTC می‌شود 04:30 روز 4، و «روز» در اینجا یعنی یک روز UTC.</p>"
+    ],
+    [
+     "روزها را با ساعت فروشگاه بشمار",
+     "<p><code>AT TIME ZONE 'America/Lima'</code> هر تایم‌استمپ را پیش از آن‌که به روز بریده شود، به ساعت لیما تبدیل می‌کند. همه‌ی زمان‌های داخل سطل‌ها پنج ساعت عقب می‌روند.</p>\n<p>برای بیشتر سفارش‌ها روز همان می‌ماند، ولی سفارش 104 به 3 مارس برمی‌گردد و میله‌اش هم با آن حرکت می‌کند. پیش از گروه‌بندی روی «روز»، تصمیم بگیر کدام ساعت یک «روز» را تعریف می‌کند.</p>"
+    ]
+   ]
+  },
+  "group-by": {
+   "title": "GROUP BY",
+   "steps": [
+    [
+     "یک جمع برای کل فروشگاه",
+     "<p>صفحه‌ی درآمد باید برای هر مشتری یک میله نشان دهد. فقط با <code>SUM(total)</code> همه‌ی سفارش‌ها در یک سطل بزرگ می‌افتند و صفحه یک عدد برای کل فروشگاه می‌گیرد: $490.</p>\n<p>aggregate به‌تنهایی همین کار را می‌کند: همه‌ی سطرها یکی می‌شوند. برای گرفتن یک عدد <i>به‌ازای هر مشتری</i>، سطرها اول باید در سطل‌های جداگانه مرتب شوند.</p>"
+    ],
+    [
+     "GROUP BY برای هر مشتری یک سطل می‌سازد",
+     "<p><code>GROUP BY customers.name</code> سطرهای joinشده را در یک سطل به‌ازای هر نام مرتب می‌کند. هر سفارش کلیدش را دنبال می‌کند تا به سطل مشتری‌اش برسد و داخل آن می‌افتد.</p>\n<p>بعد <code>SUM</code> یک بار برای هر سطل اجرا می‌شود و هر سطل به یک سطر نتیجه تبدیل می‌شود: Ava ‏$205، Cleo ‏$190، Ben ‏$95. Dan هیچ‌وقت سفارش نداده، پس اصلاً سطلی ندارد.</p>"
+    ],
+    [
+     "گروه‌بندی‌شده یا aggregateشده، نه چیز دیگر",
+     "<p>کسی <code>orders.total</code> را همان‌طور که هست، بدون <code>SUM</code>، می‌خواهد. Postgres قبول نمی‌کند. سطل Ava سه total دارد و کوئری نگفته کدام را نشان دهد.</p>\n<p>هر ستون در یک کوئری گروه‌بندی‌شده باید یا چیزی باشد که بر اساسش گروه‌بندی کرده‌ای، که در هر سطل یک مقدار دارد، یا یک aggregate، که یک سطل را به یک مقدار تبدیل می‌کند.</p>"
+    ],
+    [
+     "اول بزرگ‌ترین‌ها",
+     "<p>نمودار وقتی بزرگ‌ترین‌ها اول باشند بهتر خوانده می‌شود. <code>ORDER BY revenue DESC</code> نتیجه‌ی سطل‌ها را بر اساس جمعشان مرتب می‌کند. مرتب‌سازی بعد از گروه‌بندی اتفاق می‌افتد، پس می‌تواند از نام مستعار <code>revenue</code> استفاده کند.</p>\n<p>Ben به پایین می‌افتد و Cleo بالا می‌رود. سطل‌ها عوض نشده‌اند، فقط ترتیب بیرون آمدن سطرهایشان.</p>"
+    ],
+    [
+     "دو ستون، سطل‌های کوچک‌تر",
+     "<p>بر اساس دو ستون گروه‌بندی کن و هر سطل یک مشتری را در یک ماه نگه می‌دارد. سطل هر مشتری به دو قسمت تقسیم می‌شود، مارس و آوریل، و سفارش‌ها به سطل‌های کوچک‌تر می‌روند.</p>\n<p>شش سطل، شش سطر، شش میله. هر ستون اضافه در <code>GROUP BY</code> سطل‌ها را کوچک‌تر و نتیجه را بلندتر می‌کند.</p>"
+    ]
+   ]
+  },
+  "row-explosion": {
+   "title": "انفجار سطرها",
+   "steps": [
+    [
+     "هر مشتری چه سفارش داد",
+     "<p>صفحه‌ی مانده‌حساب نشان می‌دهد هر مشتری چه سفارش داده و چه پرداخته. «سفارش داده» آسان است: سفارش‌ها را به مشتری‌ها join کن و به‌ازای هر مشتری جمع بزن.</p>\n<p>Ava ‏$115 سفارش داده، Ben ‏$60 و Cleo ‏$120. هر سفارش دقیقاً در یک سطل می‌افتد، پس همه‌ی جمع‌ها درست‌اند.</p>"
+    ],
+    [
+     "پرداخت‌ها را هم join کن",
+     "<p>برای اضافه کردن «چه پرداخته»، کوئری <code>payments</code> را هم پیش از جمع زدن join می‌کند. به چیزی که join تولید می‌کند نگاه کن: هر سفارش با هر پرداخت همان مشتری جفت می‌شود.</p>\n<p>Ava ‏2 سفارش و 3 پرداخت دارد، پس 2 × 3 = 6 سطر می‌گیرد. هر کدام از سفارش‌هایش حالا سه بار دیده می‌شود و هر پرداخت دو بار.</p>"
+    ],
+    [
+     "جمع‌ها خیلی بزرگ درمی‌آیند",
+     "<p>جمع زدن آن سطرها، هر تکرار را می‌شمارد. سفارش‌های Ava سه بار جمع می‌شوند ($345 به‌جای $115) و پرداخت‌هایش دو بار ($230 به‌جای $115)، پس صفحه می‌گوید او $115 بدهکار است در حالی که هیچ بدهی ندارد. Cleo هم به همین دلیل $120 بدهکار به نظر می‌رسد.</p>\n<p>نه خطایی، نه هشداری: فقط عددهای اشتباه با اعتمادبه‌نفس. این رایج‌ترین راهی است که یک داشبورد دروغ می‌گوید.</p>"
+    ],
+    [
+     "اول هر طرف را جداگانه جمع بزن",
+     "<p>راه‌حل این است که هر طرف را جداگانه، <i>پیش از</i> join کردن، جمع بزنی. هر ساب‌کوئری جدولش را به یک سطر به‌ازای هر مشتری می‌جوشاند، که اینجا به شکل دو سینی کوچک نشان داده شده؛ بعد join یک مشتری را با یک جمع سفارش‌ها و یک جمع پرداخت‌ها جفت می‌کند.</p>\n<p>یک سطر به‌ازای هر مشتری در هر طرف یعنی هیچ‌چیز نمی‌تواند ضرب شود. Ava ‏$115 سفارش داده، $115 پرداخته و حسابش تسویه شده.</p>"
+    ]
+   ]
+  },
+  "where-having": {
+   "title": "WHERE در برابر HAVING",
+   "steps": [
+    [
+     "درآمد هر مشتری",
+     "<p>مدیر یک فهرست <b>VIP</b> می‌خواهد: مشتری‌هایی که بیش از $150 خرج کرده‌اند. از کوئری آشنا شروع کن: سفارش‌ها در یک سطل به‌ازای هر مشتری گروه‌بندی شده‌اند، جمع زده شده‌اند، و بزرگ‌ترین‌ها اول‌اند.</p>\n<p>دو راه برای کم کردن این فهرست هست و در دو لحظه‌ی متفاوت کار می‌کنند: یکی پیش از رسیدن سطرها به سطل‌ها، یکی بعد از آن.</p>"
+    ],
+    [
+     "WHERE سطرها را فیلتر می‌کند، پیش از سطل‌ها",
+     "<p><code>WHERE orders.total &gt;= 50</code> هر بار به یک سطر نگاه می‌کند، پیش از هر گروه‌بندی. چهار سفارش کوچک خط می‌خورند و هیچ‌وقت به سطل نمی‌رسند.</p>\n<p>هر مشتری هنوز سطل خودش را دارد، فقط سفارش‌های کمتری در آن است، پس جمع‌ها کوچک‌تر می‌شوند: Ava ‏$165، Cleo ‏$120، Ben ‏$60. WHERE عوض می‌کند <i>چه چیزی جمع زده شود</i>.</p>"
+    ],
+    [
+     "HAVING سطل‌ها را فیلتر می‌کند، بعد از آن",
+     "<p><code>HAVING SUM(orders.total) &gt; 150</code> <i>بعد از</i> آن‌که سطل‌ها جمع زده شدند اجرا می‌شود و هر سطل را به‌عنوان یک کل قضاوت می‌کند. همه‌ی سفارش‌ها می‌رسند؛ بعد سطل Ben با $95 خط می‌خورد.</p>\n<p>این همان فهرست VIP است: Ava و Cleo. HAVING می‌تواند aggregateها را تست کند چون وقتی نوبتش می‌رسد، آن‌ها وجود دارند.</p>"
+    ],
+    [
+     "WHERE جمع‌ها را نمی‌بیند",
+     "<p>گذاشتن شرط در <code>WHERE</code> به‌جای آن، مستقیم شکست می‌خورد. WHERE روی سطرهای تکی و پیش از آن‌که سطلی وجود داشته باشد اجرا می‌شود، پس هنوز هیچ جمعی نیست که با آن مقایسه شود.</p>\n<p>تستی روی مقدارهای یک سطر در WHERE می‌رود؛ تستی روی جمع‌های یک گروه در HAVING.</p>"
+    ],
+    [
+     "هر دو، هر کدام سر جایش",
+     "<p>با هم: اول WHERE سفارش‌های کوچک را دور می‌ریزد، بعد سطل‌ها جمع زده می‌شوند، بعد HAVING سطل‌های $150 یا کمتر را دور می‌ریزد.</p>\n<p>Ava هنوز فقط با سفارش‌های بزرگش از $150 رد می‌شود ($165). سطل Cleo بدون سفارش‌های کوچکش به $120 می‌افتد، پس این بار او هم خط می‌خورد.</p>"
+    ]
+   ]
+  },
+  "count-null": {
+   "title": "COUNT(*) در برابر COUNT(column)",
+   "steps": [
+    [
+     "COUNT(*) سطرها را می‌شمارد",
+     "<p>صفحه‌ی محصول خلاصه‌ی نظرها را نشان می‌دهد. شش نفر برای چراغ رومیزی نظر داده‌اند؛ دو نفرشان نظر متنی نوشته‌اند ولی ستاره نداده‌اند، پس <code>stars</code> آن‌ها <code>NULL</code> است.</p>\n<p><code>COUNT(*)</code> سطرها را می‌شمارد، هرچه که داخلشان باشد. هر شش نظر شمرده می‌شوند: 6.</p>"
+    ],
+    [
+     "COUNT(stars) مقدارهای NULL را رد می‌کند",
+     "<p><code>COUNT(stars)</code> فقط سطرهایی را می‌شمارد که <code>stars</code> در آن‌ها مقدار دارد. NULLهای Cleo و Eve رد می‌شوند، پس می‌گوید 4.</p>\n<p>همان جدول، همان سطرها، دو شمارش متفاوت. <code>COUNT(*)</code> جواب می‌دهد «چند سطر؟»؛ <code>COUNT(column)</code> جواب می‌دهد «در چند سطر این ستون پر شده؟».</p>"
+    ],
+    [
+     "AVG هم آن‌ها را رد می‌کند",
+     "<p><code>AVG(stars)</code> هم همین‌طور کار می‌کند: ستاره‌های موجود را جمع می‌زند، 18، و بر تعدادشان، 4، تقسیم می‌کند. امتیاز ★ 4.50 می‌شود.</p>\n<p>هر aggregate به‌جز <code>COUNT(*)</code> مقدارهای NULL را نادیده می‌گیرد. معمولاً همین را می‌خواهی: نظری بدون ستاره درباره‌ی امتیاز چیزی نمی‌گوید.</p>"
+    ],
+    [
+     "یک میانگین دستی",
+     "<p>کسی میانگین را با دست حساب می‌کند: مجموع ستاره‌ها تقسیم بر <code>COUNT(*)</code>. حالا دو نظرِ فقط-متنی صفر حساب می‌شوند و چراغ به ★ 3.00 می‌افتد.</p>\n<p>چیزی خطا نمی‌دهد؛ عدد فقط کمتر از چیزی است که باید باشد. هر وقت بر یک شمارش تقسیم می‌کنی، بررسی کن منظورت کدام شمارش است.</p>"
+    ]
+   ]
+  },
+  "pivot": {
+   "title": "پیوت کردن",
+   "steps": [
+    [
+     "یک سطر به‌ازای هر محصول در هر ماه",
+     "<p>جدول فروش به‌ازای هر محصول در هر ماه یک سطر نگه می‌دارد، که راه درست ذخیره‌کردنش است: یک ماه تازه فقط یعنی سطرهای تازه. گزارش سه‌ماهه هم آن را همان‌طور، به شکل یک فهرست بلند، نشان می‌دهد.</p>\n<p>اما فروشگاه واقعاً یک جدول می‌خواهد: محصول‌ها پایین، ماه‌ها بالا. تبدیل سطرها به ستون به این شکل <b>پیوت کردن</b> نام دارد.</p>"
+    ],
+    [
+     "FILTER برای هر ماه یک ستون می‌سازد",
+     "<p>بر اساس محصول گروه‌بندی کن، بعد ستون هر ماه را با aggregate خودش بساز: <code>SUM(units) FILTER (WHERE month = 'Jan')</code> فقط سطرهای ژانویه‌ی داخل سطل را جمع می‌زند.</p>\n<p>تماشا کن که هر مقدار چطور سطرش را ترک می‌کند و به ستون ماهش می‌چرخد. سه سطر به‌ازای هر محصول می‌شوند یک سطر با سه ستون. (بدون FILTER، <code>SUM(CASE WHEN month = 'Jan' THEN units END)</code> همین کار را می‌کند.)</p>"
+    ],
+    [
+     "ماهی که سطری ندارد NULL است",
+     "<p>فرش در فوریه هیچی نفروخت، پس اصلاً سطر فوریه ندارد. ستون <code>feb</code> آن مجموع یک مجموعه‌ی خالی را حساب می‌کند و <code>NULL</code> برمی‌گرداند، نه 0.</p>\n<p>گزارش یک حفره در جدول دارد. در پیوت، یک ترکیبِ گم‌شده از سطر و ستون همیشه به NULL تبدیل می‌شود.</p>"
+    ],
+    [
+     "حفره‌ها را پر کن، یک جمع اضافه کن",
+     "<p><code>COALESCE(…, 0)</code> فوریه‌ی خالی را به 0 تبدیل می‌کند، چون برای واحدهای فروخته‌شده، هیچی واقعاً یعنی صفر. یک <code>SUM(units)</code> ساده بدون فیلتر یک ستون جمع اضافه می‌کند، چون همه‌ی سطرهای سطل را می‌بیند.</p>\n<p>حالا گزارش یک جدول درست است. جدول زیرین اصلاً عوض نشده: پیوت فقط شکل نتیجه را عوض می‌کند.</p>"
+    ]
+   ]
+  },
+  "query-order": {
+   "title": "ترتیبی که یک کوئری اجرا می‌شود",
+   "steps": [
+    [
+     "از بالا به پایین نوشته می‌شود، به ترتیب دیگری اجرا می‌شود",
+     "<p>این یک کوئری کامل برای کارت «بهترین مشتری» داشبورد است. نوشتنش را با <code>SELECT</code> شروع می‌کنی، ولی Postgres آن را به این ترتیب اجرا نمی‌کند. سطرها روی یک نوار نقاله از بندها عبور می‌کنند، به ترتیبی که در سمت چپ است.</p>\n<p>ایستگاه اول: <code>FROM … JOIN</code> سطرهایی را می‌سازد که باید رویشان کار شود؛ هر 8 سفارش، هر کدام جفت‌شده با مشتری‌اش. صفحه هنوز منتظر است؛ فقط چیزی را می‌بیند که از انتها بیرون می‌آید.</p>"
+    ],
+    [
+     "WHERE سطرهای تکی را فیلتر می‌کند",
+     "<p>بعد، <code>WHERE</code> هر سطر را جداگانه تست می‌کند و سفارش‌های زیر $40 را می‌اندازد. شش سطر ادامه می‌دهند.</p>\n<p>هنوز چیزی گروه‌بندی نشده و چیزی نام‌گذاری نشده: WHERE فقط ستون‌هایی را می‌بیند که در جدول‌ها وجود دارند.</p>"
+    ],
+    [
+     "GROUP BY سطل‌ها را پر می‌کند",
+     "<p><code>GROUP BY</code> شش سطر را در یک سطل به‌ازای هر مشتری مرتب می‌کند و جمع‌ها برای هر سطل حساب می‌شوند. سه گروه ادامه می‌دهند.</p>\n<p>از اینجا به بعد، کوئری با سطل‌ها سروکار دارد، نه سطرها: هر قدم بعدی به‌ازای هر مشتری یک سطر می‌بیند.</p>"
+    ],
+    [
+     "HAVING سطل‌های کامل را فیلتر می‌کند",
+     "<p><code>HAVING</code> سطل‌هایی را می‌اندازد که جمعشان $100 یا کمتر است. $60ِ Ben می‌رود؛ Ava و Cleo ادامه می‌دهند.</p>\n<p>بعد از گروه‌بندی اجرا می‌شود و به همین دلیل می‌تواند <code>SUM(…)</code> را تست کند، و پیش از <code>SELECT</code> است و به همین دلیل باید جمع را کامل بنویسد به‌جای آن‌که نامی برایش به کار ببرد.</p>"
+    ],
+    [
+     "SELECT ستون‌ها را شکل می‌دهد و نام می‌گذارد",
+     "<p>فقط حالا <code>SELECT</code> اجرا می‌شود. ستون‌های خروجی را انتخاب می‌کند و نامشان را می‌گذارد: جمع، <code>revenue</code> می‌شود.</p>\n<p>با این‌که اول نوشته شده، SELECT تقریباً آخرین چیزی است که اتفاق می‌افتد. هر نامی که اختراع کند برای بندهایی که پیش از آن اجرا شده‌اند وجود ندارد.</p>"
+    ],
+    [
+     "ORDER BY، بعد LIMIT",
+     "<p><code>ORDER BY revenue DESC</code> باقی‌مانده را مرتب می‌کند و <i>می‌تواند</i> از نام <code>revenue</code> استفاده کند، چون SELECT قبلاً اجرا شده. <code>LIMIT 1</code> سطر اول را نگه می‌دارد.</p>\n<p>یک سطر از انتهای نوار نقاله بیرون می‌آید و صفحه بالاخره جوابش را می‌گیرد: Ava، ‏$205.</p>"
+    ],
+    [
+     "چرا WHERE نمی‌تواند از نام مستعار استفاده کند",
+     "<p>یک میان‌بر وسوسه‌انگیز: فیلتر با <code>WHERE revenue &gt; 100</code>. Postgres در ایستگاه WHERE متوقف می‌شود: <code>revenue</code> هنوز وجود ندارد. در SELECT تعریف شده، چهار ایستگاه جلوتر.</p>\n<p>این قاعده پشت بسیاری از خطاهای گیج‌کننده است. WHERE و HAVING نمی‌توانند از نام‌های SELECT استفاده کنند؛ ORDER BY می‌تواند. وقتی شک داری، نوار نقاله را قدم‌به‌قدم طی کن.</p>"
+    ]
+   ]
+  },
+  "subquery": {
+   "title": "ساب‌کوئری‌ها",
+   "steps": [
+    [
+     "اول یک عدد",
+     "<p>فروشگاه یک صفحه‌ی <b>Premium picks</b> می‌خواهد: هر محصولی که از میانگین گران‌تر است. این دو سؤال می‌خواهد و سؤال دوم را نمی‌شود پرسید تا وقتی سؤال اول جواب داده شده باشد.</p>\n<p>سؤال اول آسان است. <code>AVG(price)</code> هر شش قیمت را در یک عدد جمع می‌کند: $66.17. صفحه هنوز چیزی برای کشیدن ندارد؛ منتظر سؤال دوم است.</p>"
+    ],
+    [
+     "کوئری داخلی اول اجرا می‌شود",
+     "<p>به‌جای آن‌که $66.17 را با دست داخل کوئری کپی کنی، کوئری خودش آن را می‌خواهد. قسمتی که داخل براکت است یک <b>ساب‌کوئری</b> است: یک <code>SELECT</code> کامل داخل یک SELECT دیگر.</p>\n<p>Postgres اول آن را، در سینی کوچک خودش، اجرا می‌کند. جواب تکی‌اش به داخل <code>WHERE</code> بیرونی پرواز می‌کند، که بعد <code>price &gt; 66.17</code> را می‌خواند و هر محصول را مثل هر فیلتر دیگری تست می‌کند. میز، صندلی و قفسه به صفحه می‌رسند.</p>"
+    ],
+    [
+     "عدد همگام می‌ماند",
+     "<p>میز به $200 می‌رسد. کسی صفحه‌ی premium را ویرایش نمی‌کند، ولی دفعه‌ی بعد که بارگذاری می‌شود، ساب‌کوئری دوباره اجرا می‌شود و جواب تازه‌ای می‌گیرد: میانگین حالا $79.50 است.</p>\n<p>چیپ داخل <code>WHERE</code> عوض می‌شود، پس خط حرکت می‌کند. صندلی $75 بالای میانگین قدیمی و زیر میانگین تازه بود، پس از صفحه می‌افتد. عددی که با دست داخل کوئری تایپ شده باشد هنوز می‌گوید 66.17.</p>"
+    ],
+    [
+     "فقط یک مقدار جا می‌شود",
+     "<p>کسی صفحه را به «گران‌تر از مبلمان ما» تغییر می‌دهد. حالا ساب‌کوئری سه قیمت برمی‌گرداند و <code>price &gt;</code> دقیقاً به یک مقدار نیاز دارد. بزرگ‌تر از کدام؟</p>\n<p>Postgres قبول نمی‌کند: <i>more than one row returned by a subquery used as an expression</i>. ساب‌کوئری در آن جای باید یک سطر و یک ستون برگرداند. برای گرفتن یک مقدار <code>MAX(price)</code> را بخواه، یا وقتی واقعاً منظورت یک فهرست است از <code>IN</code> استفاده کن.</p>"
+    ]
+   ]
+  },
+  "correlated": {
+   "title": "ساب‌کوئری‌های همبسته",
+   "steps": [
+    [
+     "ساب‌کوئری‌ای که به بیرون نگاه می‌کند",
+     "<p>صفحه‌ی Ava در بخش مدیریت نشان می‌دهد او آخرین بار کی سفارش داده. ساب‌کوئری آن را با <code>MAX(placed_at)</code> پیدا می‌کند، ولی به <code>WHERE</code> آن نگاه کن: با <code>customers.id</code> مقایسه می‌کند، که به کوئری <i>بیرونی</i> تعلق دارد.</p>\n<p>این آن را <b>همبسته</b> می‌کند. نمی‌تواند مثل میانگین درس قبل یک بار جلوتر اجرا شود، چون جوابش بستگی دارد به این‌که کدام مشتری دارد می‌پرسد. برای Ava سه سفارشش را پیدا می‌کند و تازه‌ترین را نگه می‌دارد، 2 آوریل.</p>"
+    ],
+    [
+     "به‌ازای هر سطر دوباره اجرا می‌شود",
+     "<p>حالا فهرست همه‌ی مشتری‌ها را نشان می‌دهد. کوئری بیرونی چهار مشتری را می‌خواند و به‌ازای هر کدام، کوئری داخلی دوباره با <code>id</code> همان مشتری پرسیده می‌شود: چهار اجرا، یکی پس از دیگری.</p>\n<p>بدون index روی <code>customer_id</code>، هر اجرا هر 8 سفارش را می‌خواند تا سفارش‌های درست را پیدا کند: 32 سطر خوانده‌شده برای فهرستی از 4 نفر. Dan سفارشی ندارد، پس اجرایش چیزی پیدا نمی‌کند و <code>MAX</code> مقدار NULL می‌دهد.</p>"
+    ],
+    [
+     "مشتری بیشتر، اجرای بیشتر",
+     "<p>دو نفر ثبت‌نام می‌کنند. هنوز چیزی سفارش نداده‌اند، ولی صفحه حالا کار بیشتری می‌کند: شش مشتری یعنی شش اجرا و 48 سطر سفارش خوانده‌شده.</p>\n<p>هزینه با مشتری‌ها <i>ضربدر</i> سفارش‌ها رشد می‌کند. برای چند سطر مشکلی نیست و برای یک فروشگاه واقعی با هزاران مشتری و هزاران سفارش دردناک است، جایی که برای یک صفحه به میلیون‌ها خواندن سطر تبدیل می‌شود.</p>"
+    ],
+    [
+     "آن را به‌صورت join بازنویسی کن",
+     "<p>همان سؤال را می‌شود برعکس هم پرسید. سفارش‌ها را <b>یک بار</b> بخوان، تازه‌ترین هر مشتری را با <code>GROUP BY</code> نگه دار و آن سینی کوچک را به مشتری‌ها join کن.</p>\n<p>یک اجرا، 8 سطر خوانده‌شده، چه 6 مشتری باشد چه 6,000 مشتری. <code>LEFT JOIN</code> مشتری‌های Dan، Eve و Finn را با NULL نگه می‌دارد، دقیقاً مثل ساب‌کوئری. همان صفحه، با کسری از کار.</p>"
+    ]
+   ]
+  },
+  "cte": {
+   "title": "CTEها",
+   "steps": [
+    [
+     "به قدم اول یک نام بده",
+     "<p>مدیر یک گزارش <b>Big spenders</b> می‌خواهد. پیش از آن‌که کسی را بتوان بزرگ نامید، گزارش نیاز دارد هر مشتری چقدر خرج کرده، پس آن قدم اول است.</p>\n<p><code>WITH totals AS (…)</code> یک کوئری را اجرا می‌کند و به جوابش یک نام می‌دهد. سینی‌ای که پر می‌کند جدولی است که فقط تا وقتی این دستور اجرا می‌شود زنده است، و بقیه‌ی کوئری آن را مثل هر جدول دیگری می‌خواند: اینجا، برای نام مشتری‌ها به customers وصل شده.</p>"
+    ],
+    [
+     "قدم دوم را زنجیره کن",
+     "<p>حالا بزرگ‌ها را انتخاب کن. یک قدم نام‌دار دوم، <code>big</code>، از <code>totals</code> می‌خواند انگار یک جدول است و مشتری‌های بالای $150 را نگه می‌دارد.</p>\n<p>از بالا به پایین بخوانی، کوئری یک دستور پخت است: اول جمع‌ها، بعد بزرگ‌ها، بعد نام‌ها. همان چیز که به شکل ساب‌کوئری در ساب‌کوئری نوشته شود هم کار می‌کند، ولی از داخل به بیرون خوانده می‌شود.</p>"
+    ],
+    [
+     "یک قدم را دو بار به کار ببر",
+     "<p>«$150» یک حدس بود. بهتر: هر کسی بالای میانگین مشتری‌ها. این به <code>totals</code> دو بار نیاز دارد، یک بار برای حساب کردن میانگین و یک بار برای مقایسه با آن.</p>\n<p>یک قدم نام‌دار را هر چند بار که بخواهی می‌شود خواند. <code>avg_total</code> جمع‌ها را به $163.33 می‌رساند و <code>big</code> هر کسی را که از آن بیشتر است نگه می‌دارد. Ava و Cleo هنوز قبول می‌شوند.</p>"
+    ],
+    [
+     "هر قدم دوباره اجرا می‌شود",
+     "<p>Ben یک سفارش $100 می‌گذارد. گزارش هیچ‌یک از قدم‌هایش را ذخیره نمی‌کند: دفعه‌ی بعد که اجرا شود، هر سینی دوباره از صفر پر می‌شود.</p>\n<p>جمع Ben به $195 می‌رسد که میانگین را به $196.67 بالا می‌برد. او هنوز بالای آن نیست و حالا Cleo هم با $190 نیست. یک سطر تازه هر قدم زنجیره را حرکت داد و گزارش فقط Ava را نشان می‌دهد.</p>"
+    ]
+   ]
+  },
+  "recursive": {
+   "title": "CTEهای بازگشتی",
+   "steps": [
+    [
+     "با مدیرعامل شروع کن",
+     "<p>شرکت یک چارت سازمانی می‌خواهد. جدول فقط می‌داند مدیر مستقیم هر نفر کیست و کسی از قبل نمی‌داند چارت چقدر عمیق می‌شود. یک join ساده به یک سطح می‌رسد؛ این به هر چند سطح که باشد نیاز دارد.</p>\n<p><code>WITH RECURSIVE</code> جواب را دور به دور می‌سازد. بخش اول، <b>anchor</b>، یک بار اجرا می‌شود و پیدا می‌کند از کجا شروع کند: کسی که مدیری ندارد. آن Maya است، در سطح 1.</p>"
+    ],
+    [
+     "هر دور سطح بعدی را پیدا می‌کند",
+     "<p>بخش بعد از <code>UNION ALL</code> <b>قدم بازگشتی</b> است. <code>employees</code> را به سطرهایی که دور قبل پیدا کرده join می‌کند: هر کسی که <code>manager_id</code> او به Maya اشاره می‌کند.</p>\n<p>Noah و Olga پیدا می‌شوند، در سطح 2. به زنجیره می‌پیوندند و چارت سازمانی یک سطر رشد می‌کند.</p>"
+    ],
+    [
+     "و دور بعد",
+     "<p>همان قدم دوباره اجرا می‌شود، ولی فقط روی چیزی که دور قبل پیدا کرد: چه کسی به Noah یا Olga گزارش می‌دهد؟ Pete و Quinn به Noah گزارش می‌دهند و Rosa به Olga.</p>\n<p>هر دور فقط یک سطح پایین‌تر نگاه می‌کند. دورها هر چند بار که داده نیاز داشته باشد تکرار می‌شوند؛ کوئری هرگز نمی‌گوید چند بار.</p>"
+    ],
+    [
+     "دوری که کسی را پیدا نمی‌کند",
+     "<p>دور چهارم می‌پرسد چه کسی به Pete، Quinn یا Rosa گزارش می‌دهد. هیچ‌کس، پس دور خالی برمی‌گردد و همان چیزی است که بازگشت را متوقف می‌کند.</p>\n<p>همه‌ی چیزهایی که دورها پیدا کردند، روی هم چیده‌شده، <code>chain</code> است. شش نفر در سه سطح، از جدولی که فقط یک مدیر به‌ازای هر سطر ذخیره کرده بود.</p>"
+    ],
+    [
+     "از هر جا شروع کن",
+     "<p>anchor تصمیم می‌گیرد درخت از کجا شروع شود. به‌جای مدیرعامل روی Noah لنگر بینداز و همان قدم بازگشتی از او پایین می‌رود: Pete و Quinn، بعد دوری که کسی را پیدا نمی‌کند.</p>\n<p>این صفحه‌ی تیم یک مدیر است. همان الگو به «هر دسته زیر Furniture» یا «هر پاسخ در این رشته» جواب می‌دهد: هر چیزی که به جدول خودش اشاره می‌کند.</p>"
+    ]
+   ]
+  },
+  "views": {
+   "title": "ویوها",
+   "steps": [
+    [
+     "فیلتری که هر صفحه تکرار می‌کند",
+     "<p>صفحه‌ی فروشگاه چیزهایی را فهرست می‌کند که حراج‌اند. دو قانون همراهش است: محصول‌هایی که خاموش‌اند را رد کن (<code>active</code> برابر false است)، و هیچ‌وقت <code>cost</code> را به مرورگر نفرست، چون آن چیزی است که فروشگاه می‌پردازد.</p>\n<p>صفحه‌ی جستجو، صفحه‌ی تخفیف‌ها و نقشه‌ی سایت به همان دو قانون نیاز دارند. این کوئری را در هر کدام کپی کن و دیر یا زود یک کپی <code>WHERE</code> را فراموش می‌کند یا <code>cost</code> را برمی‌دارد.</p>"
+    ],
+    [
+     "کوئری را به‌صورت view ذخیره کن",
+     "<p><code>CREATE VIEW</code> کوئری را زیر یک نام ذخیره می‌کند. از آن به بعد، صفحه‌ها <code>active_products</code> را می‌خوانند انگار یک جدول است و قانون‌ها در یک جا زندگی می‌کنند.</p>\n<p>یک view هیچ سطری برای خودش ذخیره نمی‌کند. یک لنز روی <code>products</code> است: هر بار که صفحه‌ای آن را می‌خواند، Postgres کوئری ذخیره‌شده را اجرا می‌کند و نشان می‌دهد همین حالا در جدول چیست. از طریق آن، فقط محصول‌های فعال و فقط سه ستون دیده می‌شوند.</p>"
+    ],
+    [
+     "یک صفحه‌ی دوم، همان view",
+     "<p>صفحه‌ی تخفیف‌ها همان view را می‌خواند و فیلتر خودش را اضافه می‌کند: <code>price &lt; 50</code>. اصلاً <code>active</code> یا <code>cost</code> را ذکر نمی‌کند؛ view قبلاً هر دو را رسیدگی کرده.</p>\n<p>چراغ و لیوان قبول می‌شوند. هر صفحه‌ای که روی <code>active_products</code> ساخته شده از همان سطرهای از پیش امن شروع می‌کند.</p>"
+    ],
+    [
+     "جدول را عوض کن، view دنبال می‌کند",
+     "<p>چراغ فروش می‌رود و کسی آن را در <code>products</code> خاموش می‌کند. هیچ‌کس به view یا صفحه‌ها دست نمی‌زند.</p>\n<p>خواندن بعدی دوباره کوئری ذخیره‌شده را اجرا می‌کند، چراغ دیگر از <code>WHERE active</code> عبور نمی‌کند و از view و از هر صفحه‌ای که آن را می‌خواند رفته است: صفحه‌ی تخفیف‌ها اینجا، و صفحه‌ی فروشگاه هم.</p>"
+    ],
+    [
+     "سطرهای تازه هم نشان داده می‌شوند",
+     "<p>یک گلدان $30 تازه به <code>products</code> اضافه می‌شود، روشن. چیزی برای تازه‌کردن نیست: view همان کوئری است و کوئری حالا گلدان را پیدا می‌کند.</p>\n<p>در view دیده می‌شود و کنار لیوان روی صفحه‌ی تخفیف‌ها می‌نشیند. در جدول بنویس، از طریق view بخوان.</p>"
+    ],
+    [
+     "view چه چیزی را جا می‌اندازد",
+     "<p>یک ویجت حاشیه‌ی سود تازه از view مقدار <code>cost</code> را می‌خواهد. ستون همان‌جا در <code>products</code> است، ولی view هرگز آن را انتخاب نکرده، پس از طریق view وجود ندارد.</p>\n<p>Postgres همین را می‌گوید: <i>column \"cost\" does not exist</i>. نکته همین است. صفحه‌ای که فقط باید ستون‌های عمومی را ببیند می‌تواند view را به‌جای جدول بگیرد و نمی‌تواند به چیزی برسد که view جا انداخته.</p>"
+    ]
+   ]
+  },
+  "union": {
+   "title": "UNION و UNION ALL",
+   "steps": [
+    [
+     "یک فهرست گیرنده",
+     "<p>فروشگاه یک خبرنامه‌ی هفتگی می‌فرستد. تا حالا به مشتری‌ها می‌رفت، پس فهرست یک کوئری ساده است: ایمیل هر مشتری.</p>\n<p>حالا تأمین‌کننده‌ها هم باید آن را بگیرند. ایمیل‌هایشان در جدول دیگری با ستون‌های متفاوت است و join دو جدول را کنار هم جفت می‌کند. چیزی که فهرست نیاز دارد این است که دو دسته روی هم چیده شوند.</p>"
+    ],
+    [
+     "UNION ALL نتیجه‌ها را روی هم می‌چیند",
+     "<p><code>UNION ALL</code> هر دو کوئری را اجرا می‌کند و نتیجه‌ی دوم را زیر اولی می‌چیند. هر کدام به همان تعداد ستون نیاز دارند و اینجا هر کدام یکی می‌دهند: یک ایمیل. سه به‌علاوه‌ی سه می‌شود شش سطر.</p>\n<p>ولی به خط بین جدول‌ها نگاه کن: Ava هم مشتری است <i>و</i> Ava Studio را اداره می‌کند، یک تأمین‌کننده، با همان آدرس. <code>UNION ALL</code> هر سطر را نگه می‌دارد، پس او دو بار در فهرست است و خبرنامه را دو بار می‌گیرد.</p>"
+    ],
+    [
+     "UNION تکراری‌ها را حذف می‌کند",
+     "<p><code>ALL</code> را بردار. <code>UNION</code> ساده نتیجه‌ها را روی هم می‌چیند و بعد سطرهایی را که کپی دقیق‌اند حذف می‌کند، مثل <code>DISTINCT</code> روی کل دسته.</p>\n<p>دو سطر <code>ava@mail.com</code> یکسان‌اند، پس در یکی ادغام می‌شوند. پنج سطر، پنج ایمیل، هیچ‌کس آن را دو بار نمی‌گیرد. وقتی کپی‌ها مهم‌اند یا نمی‌توانند اتفاق بیفتند از <code>UNION ALL</code> استفاده کن؛ بررسی تکراری را رد می‌کند و سریع‌تر است.</p>"
+    ],
+    [
+     "سطرهای کامل، جفت‌شده بر اساس موقعیت",
+     "<p>حالا صفحه کنار هر ایمیل یک نام می‌خواهد. مشتری‌ها <code>name</code> دارند، تأمین‌کننده‌ها <code>company</code>؛ <code>UNION</code> به نام‌ها اهمیت نمی‌دهد. ستون اول زیر ستون اول می‌رود، دومی زیر دومی، و سرستون‌ها از کوئری اول می‌آیند.</p>\n<p>و تکراری‌ها بر اساس کل سطر قضاوت می‌شوند. «Ava، ava@mail.com» و «Ava Studio، ava@mail.com» یک سطر نیستند، پس هر دو می‌مانند و ایمیل دوتایی برگشته. فقط ستون‌هایی را union کن که یک تکراری را تعریف می‌کنند.</p>"
+    ],
+    [
+     "تعداد ستون‌ها باید برابر باشد",
+     "<p>کوئری دوم را با یک ستون و اولی را با دو ستون رها کن و چیزی برای چیدن نیست: ایمیل‌های تأمین‌کننده زیر کدام ستون می‌روند؟</p>\n<p>Postgres متوقف می‌شود: <i>each UNION query must have the same number of columns</i>. نوع‌ها هم باید هم‌خوان باشند: یک عدد نمی‌تواند زیر متن بنشیند. هر دو قانون وقتی معنا پیدا می‌کنند که تصور کنی نتیجه‌ی دوم زیر اولی می‌لغزد.</p>"
+    ]
+   ]
+  },
+  "intersect-except": {
+   "title": "INTERSECT و EXCEPT",
+   "steps": [
+    [
+     "دو فهرست محصول",
+     "<p>Ava یک wishlist نگه می‌دارد و فروشگاه می‌داند او چه خریده. صفحه‌ی حسابش دو نمای هوشمندتر می‌خواهد: آرزوهایی که قبلاً خریده و آرزوهایی که هنوز باید بخرد.</p>\n<p>هر دو سؤال‌هایی درباره‌ی دو فهرست هم‌زمان‌اند. <code>UNION</code> دو نتیجه را کنار هم گذاشت؛ <code>INTERSECT</code> و <code>EXCEPT</code> آن‌ها را مقایسه می‌کنند.</p>"
+    ],
+    [
+     "INTERSECT هم‌پوشانی را نگه می‌دارد",
+     "<p><code>INTERSECT</code> هر دو کوئری را اجرا می‌کند و فقط سطرهایی را نگه می‌دارد که در <b>هر دو</b> نتیجه دیده می‌شوند. چراغ و لیوان در هر فهرست‌اند، پس هر جفت در وسط به هم می‌رسد و یک کپی می‌ماند.</p>\n<p>فرش و گلدان فقط در wishlist هستند و صندلی فقط در خریدها، پس هر سه می‌افتند. صفحه نشان می‌دهد او چه می‌خواست و قبلاً دارد.</p>"
+    ],
+    [
+     "EXCEPT کم می‌کند",
+     "<p><code>EXCEPT</code> از نتیجه‌ی اول شروع می‌کند و هر سطری را که در دومی هم دیده می‌شود حذف می‌کند. چراغ و لیوان خط می‌خورند چون او آن‌ها را خریده.</p>\n<p>چیزی که می‌ماند فهرست مفید است: فرش و گلدان. مثل <code>UNION</code>، هم <code>INTERSECT</code> و هم <code>EXCEPT</code> سطرهای کامل را مقایسه می‌کنند و تکراری‌ها را می‌اندازند، مگر آن‌که <code>ALL</code> اضافه کنی.</p>"
+    ],
+    [
+     "ترتیب برای EXCEPT مهم است",
+     "<p>دو کوئری را جابه‌جا کن و سؤال عوض می‌شود. <code>purchases EXCEPT wishlist</code> از چیزی شروع می‌کند که او خریده و چیزی را که آرزو کرده حذف می‌کند: فقط صندلی می‌ماند.</p>\n<p><code>INTERSECT</code> هر طرف که باشد همان جواب را می‌دهد، مثل <code>UNION</code>. <code>EXCEPT</code> نه: کوئری اول فهرستی است که نگه می‌داری، دومی فهرستی است که خط می‌زنی.</p>"
+    ],
+    [
+     "فرش را بخر",
+     "<p>Ava فرش را می‌خرد، پس یک سطر در <code>purchases</code> می‌نشیند. در wishlist هیچ‌چیز عوض نمی‌شود.</p>\n<p>دفعه‌ی بعد که صفحه می‌پرسد، فرش در فهرست دوم یک همتا دارد، پس <code>EXCEPT</code> آن را خط می‌زند. فقط گلدان هنوز برای خریدن مانده.</p>"
+    ]
+   ]
+  },
+  "window-vs-group": {
+   "title": "Window در برابر GROUP BY",
+   "steps": [
+    [
+     "GROUP BY سطرها را جمع می‌کند",
+     "<p>صفحه سفارش‌ها باید هر سفارش را کنار سهمش از خرج مشتری‌اش نشان بدهد. برای این کار در یک سطر به دو چیز نیاز است: خود سفارش، و جمعی که روی چند سفارش حساب شده است.</p><p><code>GROUP BY</code> می‌تواند آن جمع را بسازد، اما برای این کار سفارش‌های هر مشتری را در یک سطر تا می‌کند. سه سطر برمی‌گردد و هشت سفارش ناپدید می‌شوند.</p>"
+    ],
+    [
+     "یک window همه سطرها را نگه می‌دارد",
+     "<p>بعد از <code>SUM</code> عبارت <code>OVER</code> را اضافه کن و به یک <b>window function</b> تبدیل می‌شود. هنوز هم چند سطر را جمع می‌زند، اما به‌جای تا کردن و کنار گذاشتنشان، جواب را <i>کنار</i> هر سطر می‌نویسد.</p><p>براکت‌های خالی یعنی window همه سطرهای نتیجه است، پس هر هشت سفارش همان 490 دلار را می‌گیرند. هیچ گروه‌بندی‌ای در کار نیست: هشت سطر وارد شد، هشت سطر بیرون آمد.</p>"
+    ],
+    [
+     "هر سطر را با جمع مقایسه کن",
+     "<p>چون جمع روی همان سطر سفارش نشسته، حساب معمولی می‌تواند از هر دو استفاده کند. سفارش 102، 120 دلار از 490 دلار است: 24٪ از کل درآمد.</p><p>با <code>GROUP BY</code> برای این کار به یک کوئری دوم نیاز بود، یا یک join برگشتی به یک subquery جمع‌ها. window این کار را همان‌جا انجام می‌دهد.</p>"
+    ],
+    [
+     "یک window برای هر مشتری",
+     "<p>صفحه می‌خواست سهم هر سفارش از خرج <i>مشتری خودش</i> را نشان بدهد. <code>PARTITION BY customers.name</code> پنجره را تقسیم می‌کند: هر سطر فقط سطرهای همان مشتری را جمع می‌زند.</p><p>سطرها در یک نوار برای هر مشتری جا می‌گیرند و هر نوار جمع خودش را می‌نویسد: 205 دلار برای Ava، 95 دلار برای Ben و 190 دلار برای Cleo. سفارش 102 حالا 63٪ از خرج Cleo است. سطرها همان قبلی‌اند؛ فقط window عوض شده است.</p>"
+    ]
+   ]
+  },
+  "partition-by": {
+   "title": "PARTITION BY",
+   "steps": [
+    [
+     "هر نوار عددهای خودش را می‌گیرد",
+     "<p>پشتیبانی می‌خواهد هر سفارش با کمی زمینه درباره مشتری‌اش نشان داده شود: چند سفارش ثبت کرده، چقدر خرج کرده، معمولاً چقدر خرج می‌کند.</p><p><code>PARTITION BY customers.name</code> سطرها را به یک نوار برای هر مشتری می‌بُرد و هر window function داخل نوار خودش کار می‌کند. <code>WINDOW w AS (…)</code> پنجره را یک بار نام‌گذاری می‌کند تا سه تابع بتوانند از آن مشترک استفاده کنند. هر نوار تعداد، جمع و میانگین خودش را کنار هر یک از سطرهایش می‌نویسد.</p>"
+    ],
+    [
+     "یک سطر را با نوار خودش مقایسه کن",
+     "<p>حالا صفحه سفارش‌هایی را علامت می‌زند که <i>برای آن مشتری</i> به‌طور غیرمعمول بزرگ‌اند. هر سطر میانگین نوارش را از جمع خودش کم می‌کند.</p><p>سفارش 120 دلاری Cleo، 56.67 دلار بالاتر از معمول اوست و سفارش 90 دلاری Ava، 21.67 دلار بالاتر از معمول او. سفارش 60 دلاری Ben برای Ben بزرگ است، حتی اگر برای Cleo معمولی بود: هر سطر فقط با نوار خودش سنجیده می‌شود.</p>"
+    ],
+    [
+     "Partition بر اساس چیز دیگری",
+     "<p>نمای مالی می‌خواهد سهم هر سفارش از <i>ماه</i> خودش را ببیند. همان سطرها، یک <code>PARTITION BY</code> متفاوت: ماهی که سفارش در آن ثبت شده است.</p><p>نوارها از هم می‌پاشند و دوباره شکل می‌گیرند. مارس پنج سفارش به ارزش 340 دلار می‌گیرد، آوریل سه سفارش به ارزش 150 دلار، و هر سهم داخل ماه خودش حساب می‌شود. partition می‌تواند هر عبارتی باشد، نه فقط یک ستون.</p>"
+    ],
+    [
+     "Windowها نمی‌توانند سطرها را فیلتر کنند",
+     "<p>کسی می‌خواهد فقط سفارش‌های مشتری‌هایی را نشان بدهد که بیش از 150 دلار خرج کرده‌اند، و window را در <code>WHERE</code> می‌گذارد. Postgres قبول نمی‌کند: <i>window functions are not allowed in WHERE</i>.</p><p>ترتیب دوباره مهم می‌شود. <code>WHERE</code> تصمیم می‌گیرد کدام سطرها وجود داشته باشند؛ windowها بعداً، روی سطرهای باقی‌مانده اجرا می‌شوند. برای فیلتر کردن روی نتیجه یک window، آن را در یک subquery یا CTE حساب کن و بیرون از آن فیلتر کن. این همان الگوی درس بعدی است.</p>"
+    ]
+   ]
+  },
+  "ranking": {
+   "title": "ROW_NUMBER،RANK،DENSE_RANK",
+   "steps": [
+    [
+     "مرتب‌شده، اما بدون رتبه",
+     "<p>جدول امتیاز بازی بازیکن‌ها را بر اساس امتیاز مرتب می‌کند، اما باید رتبه هر بازیکن را هم چاپ کند: اول، دوم، سوم. فقط مرتب کردن عددی برای نشان دادن به تو نمی‌دهد.</p><p>اما به امتیازها نگاه کن. Lia و Max هر دو 950 دارند و Oli و Pia هر دو 900. هر عددی که بدهیم، تساوی‌ها همان‌جایی‌اند که انتخاب‌ها هستند.</p>"
+    ],
+    [
+     "ROW_NUMBER سطرها را می‌شمارد",
+     "<p><code>ROW_NUMBER()</code> سطرها را به ترتیب window شماره‌گذاری می‌کند: 1، 2، 3 و همین‌طور، هر سطر یک شماره تازه. <code>ORDER BY</code> داخل <code>OVER</code> تصمیم می‌گیرد چه کسی اول بیاید.</p><p>اما Lia و Max امتیاز یکسانی دارند و با این حال یکی دوم می‌شود و دیگری سوم. اینکه کدام، دست Postgres است و ممکن است بین اجراها عوض شود. برای یک جدول امتیاز این عادلانه نیست.</p>"
+    ],
+    [
+     "RANK رتبه‌ها را مشترک می‌کند، بعد می‌پرد",
+     "<p><code>RANK()</code> به سطرهای مساوی شماره یکسان می‌دهد. Lia و Max هر دو دوم‌اند، پس بازیکن بعدی، Noa، چهارم است: رتبه سوم وجود ندارد، چون دو نفر رتبه دوم را مشترک دارند.</p><p>این همان‌طور است که جدول‌های ورزشی کار می‌کنند. Oli و Pia رتبه پنجم را مشترک دارند و Rex هفتم است. فاصله بعد از یک تساوی نشان می‌دهد چند نفر جلوتر از تو هستند.</p>"
+    ],
+    [
+     "DENSE_RANK فاصله نمی‌گذارد",
+     "<p><code>DENSE_RANK()</code> هم به تساوی‌ها شماره یکسان می‌دهد، اما بعد از آن هیچ شماره‌ای را رد نمی‌کند. Noa سوم است و Rex پنجم.</p><p>این تابع امتیازهای متفاوت را می‌شمارد، نه بازیکن‌ها را؛ برای پرسشی مثل «این در کدام سطح امتیاز است؟» مناسب‌تر است تا «چند نفر از من جلو زده‌اند؟».</p>"
+    ],
+    [
+     "هر سه کنار هم",
+     "<p>هر سه را روی همان window اجرا کن و تفاوت فقط سر تساوی‌هاست. بدون تساوی، هر سه ستون یکسان بودند.</p><p>بر اساس معنای عدد برای خواننده انتخاب کن. یک موقعیت یکتا (صفحه‌بندی، انتخاب دقیقاً یک سطر) <code>ROW_NUMBER</code> است؛ یک رتبه عادلانه <code>RANK</code> است؛ یک سطح <code>DENSE_RANK</code> است. جدول امتیاز از <code>RANK</code> استفاده می‌کند.</p>"
+    ],
+    [
+     "تساوی را عمداً بشکن",
+     "<p>اگر بازی یک tie-breaker عادلانه دارد، آن را در <code>ORDER BY</code> پنجره بگذار. با <code>score DESC, time</code>، کسی که زودتر تمام کرده برنده است: Max (2:58) از Lia (3:12) جلو می‌زند و Pia از Oli.</p><p>حالا هیچ دو سطری هم‌رتبه نیستند، پس <code>ROW_NUMBER</code> و <code>RANK</code> با هم یکی می‌شوند و جدول امتیاز دیگر به شانس وابسته نیست.</p>"
+    ]
+   ]
+  },
+  "top-n": {
+   "title": "N تای برتر در هر گروه",
+   "steps": [
+    [
+     "سطرها را در هر نوار شماره‌گذاری کن",
+     "<p>صفحه <b>پرفروش‌ترین‌ها</b> فروشگاه دو محصول برتر هر دسته را نشان می‌دهد. مرتب کردن بر اساس <code>sold</code> و گرفتن <code>LIMIT</code> کافی نیست: آن دو محصول برتر کل فروشگاه می‌شوند و آشپزخانه هر دو جا را می‌گیرد.</p><p>اول محصول‌ها را <i>داخل</i> هر دسته شماره‌گذاری کن. <code>PARTITION BY category</code> برای هر دسته یک نوار می‌سازد و <code>ROW_NUMBER()</code> در هر نوار از 1 دوباره شروع می‌کند و از پرفروش‌ترین به پایین می‌شمارد.</p>"
+    ],
+    [
+     "WHERE هنوز عدد را نمی‌بیند",
+     "<p>خط بعدیِ بدیهی <code>WHERE rn &lt;= 2</code> است. خطا می‌دهد: <i>column \"rn\" does not exist</i>.</p><p><code>WHERE</code> پیش از window functionها و پیش از اینکه <code>SELECT</code> چیزی را نام‌گذاری کند اجرا می‌شود، پس در آن لحظه <code>rn</code> وجود ندارد. عدد فقط وقتی وجود دارد که کوئری تمام شده باشد.</p>"
+    ],
+    [
+     "بیرون فیلتر کن، هر نوار را ببُر",
+     "<p>پس آن را در یک کوئری دیگر بپیچ. کوئری داخلی هر محصول را شماره‌گذاری می‌کند؛ کوئری بیرونی آن نتیجه را مثل یک جدول می‌بیند که در آن <code>rn</code> یک ستون معمولی است و <code>rn &lt;= 2</code> را نگه می‌دارد.</p><p>یک خط برش هم‌زمان در هر نوار می‌افتد: در هر دسته، هرچقدر هم بزرگ باشد، دو محصول می‌مانند. این همان الگوی پشت «آخرین سفارش هر مشتری»، «3 پست برتر هر تگ» و «جدیدترین نسخه هر سند» است.</p>"
+    ],
+    [
+     "تساوی سر خط برش",
+     "<p>به Furniture نگاه کن. Desk و Stool هر دو 40 تا فروخته‌اند، پس برای رتبه دوم مساوی‌اند. <code>ROW_NUMBER</code> باز هم باید به آن‌ها شماره‌های متفاوت بدهد، پس یکی 2 می‌شود و دیگری 3 و برش Stool را حذف می‌کند.</p><p>هیچ چیزی در Stool باعث باختنش نشد. تصادف ترتیب سطرهاست و ممکن است دفعه بعد که کوئری اجرا شود عوض شود.</p>"
+    ],
+    [
+     "RANK تساوی را با هم نگه می‌دارد",
+     "<p>به <code>RANK()</code> عوض کن و Desk و Stool رتبه دوم را مشترک می‌گیرند، پس هر دو از <code>rnk &lt;= 2</code> عبور می‌کنند. Furniture حالا سه محصول نشان می‌دهد.</p><p>تصمیم بگیر منظورت کدام است: دقیقاً دو تا در هر دسته (<code>ROW_NUMBER</code>، به‌علاوه یک tie-breaker در <code>ORDER BY</code> تا انتخاب تصادفی نباشد)، یا همه کسانی که در دو رتبه برتر هستند (<code>RANK</code>).</p>"
+    ],
+    [
+     "فقط برنده هر نوار",
+     "<p>با <code>rn = 1</code> همان کوئری در هر نوار یک سطر نگه می‌دارد: پرفروش‌ترین هر دسته.</p><p>این جواب کلیِ «اولین، آخرین یا بزرگ‌ترین سطر هر گروه» است. <code>ORDER BY</code> پنجره را به <code>placed_at DESC</code> عوض کن و سفارش‌ها را بر اساس مشتری partition کن، و در یک مرحله آخرین سفارش هر مشتری را می‌گیری.</p>"
+    ]
+   ]
+  },
+  "running-totals": {
+   "title": "جمع‌های جاری و میانگین متحرک",
+   "steps": [
+    [
+     "درآمد، ماه به ماه",
+     "<p>صفحه درآمد شش ماه را نمودار می‌کند. ماه به ماه خط بالا و پایین می‌پرد: یک مارس خوب، یک آوریل کند. چیزی که صاحب فروشگاه واقعاً می‌پرسد این است: «تا حالا امسال چقدر درآورده‌ایم؟»</p><p>این یک <b>جمع جاری</b> (running total) است: برای هر ماه، جمع آن ماه و همه ماه‌های قبلش. هر سطر باید سطرهای بالای خودش را ببیند.</p>"
+    ],
+    [
+     "یک جمع جاری",
+     "<p>یک <code>ORDER BY</code> داخل <code>OVER</code> بگذار و شکل window عوض می‌شود: هر سطر حالا فقط سطرهای تا خودش را با همان ترتیب جمع می‌زند. مقدارها سطر به سطر نوشته می‌شوند و هر بار یک ماه دیگر به آن اضافه می‌شود.</p><p>براکت window ماه مارس را نشان می‌دهد: ژانویه، فوریه و مارس، یعنی 360 دلار. تا ژوئن به 780 دلار می‌رسد. خط صفحه فقط بالا می‌رود و ستون‌های ماهانه زیر آن کوچک می‌شوند.</p>"
+    ],
+    [
+     "frame، با صراحت",
+     "<p>سطرهایی که یک window function برای یک سطر می‌خواند، <b>frame</b> آن هستند. با یک <code>ORDER BY</code> و بدون چیز دیگر، Postgres همه چیز را از اولین سطر تا سطر جاری استفاده می‌کند. نوشتن صریح آن اینجا چیزی را عوض نمی‌کند، اما نشان می‌دهد frame چیزی است که می‌توانی تنظیمش کنی.</p><p>برای ژوئن، frame هر شش سطر است. (یک تفاوت: حالت پیش‌فرض سطرهایی را هم که روی <code>ORDER BY</code> با سطر جاری <i>مساوی‌اند</i> می‌کشد؛ <code>ROWS</code> سطرها را دقیق می‌شمارد.)</p>"
+    ],
+    [
+     "یک میانگین متحرک",
+     "<p>frame را به <code>2 PRECEDING</code> تغییر بده و حداکثر سه سطر نگه می‌دارد: این ماه و دو ماه قبلش. <code>SUM</code> را با <code>AVG</code> عوض کن و هر سطر میانگین سه ماه اخیرش است.</p><p>frame آوریل فوریه، مارس و آوریل است: 116.67 دلار. خط آرام می‌شود: آوریل کند و مارس قوی همدیگر را ملایم می‌کنند تا روند از میان نویز دیده شود.</p>"
+    ],
+    [
+     "frame سر می‌خورد",
+     "<p>هر سطر frame سه‌سطری خودش را دارد، پس وقتی پایین جدول می‌روی frame هم با تو سر می‌خورد. window ژوئن آوریل، مه و ژوئن است.</p><p>در بالا سابقه کافی نیست: frame ژانویه فقط ژانویه است و فوریه فقط دو ماه. میانگین متحرک در ابتدای داده‌ها لرزان‌تر است و پیش از آنکه به نقطه‌های اولش زیاد اعتماد کنی، خوب است این را به خاطر داشته باشی.</p>"
+    ],
+    [
+     "هر فصل از اول شروع کن",
+     "<p><code>PARTITION BY quarter</code> را اضافه کن و جمع جاری در هر فصل از اول شروع می‌شود: «از ابتدای فصل تا حالا». هر نوار جمع خودش را دارد و frame هرگز به نوار دیگر سر نمی‌زند.</p><p>frame مه فقط آوریل و مه است، یعنی 280 دلار. روی نمودار خط در فصل اول تا 360 دلار بالا می‌رود، به 110 دلار آوریل برمی‌گردد و دوباره بالا می‌رود.</p>"
+    ]
+   ]
+  },
+  "lag-lead": {
+   "title": "LAG و LEAD",
+   "steps": [
+    [
+     "یک سطر به عقب برگرد",
+     "<p>صفحه فروش ماهانه باید نشان بدهد هر ماه بالا رفته یا پایین آمده. برای دانستن این، یک سطر به مقداری از سطر <i>دیگر</i> نیاز دارد: ماه قبل.</p><p><code>LAG(revenue)</code> یک سطر در ترتیب window به عقب برمی‌گردد و درآمد آن سطر را کپی می‌کند. فوریه 120 دلار ژانویه را می‌گیرد. ژانویه چیزی قبل از خودش ندارد، پس NULL می‌گیرد.</p>"
+    ],
+    [
+     "بالا یا پایین نسبت به ماه قبل",
+     "<p>وقتی رقم ماه قبل روی همان سطر است، تغییر یک تفریق است. صفحه آن را به فلش تبدیل می‌کند: فوریه 30 دلار پایین، مارس 60 دلار بالا.</p><p>تغییر ژانویه NULL است، چون هر چیزی منهای NULL، NULL است. صفحه به‌جای اینکه وانمود کند صفر بوده، یک خط تیره نشان می‌دهد.</p>"
+    ],
+    [
+     "LEAD به جلو نگاه می‌کند",
+     "<p><code>LEAD</code> تصویر آینه‌ای است: به‌جای عقب، به جلو می‌خواند. هر ماه درآمد ماه بعدش را می‌گیرد و آخرین ماه NULL می‌گیرد.</p><p>هر دو یک فاصله اختیاری و یک مقدار پیش‌فرض می‌گیرند: <code>LAG(revenue, 12, 0)</code> دوازده سطر به عقب برمی‌گردد، همان ماه سال قبل، و وقتی چنین سطری نیست از 0 استفاده می‌کند.</p>"
+    ],
+    [
+     "سطر قبل، نه ماه قبل",
+     "<p>دقیق‌تر نگاه کن: آوریل وجود ندارد. آن ماه چیزی فروخته نشده، پس جدول سطری برای آن ندارد. <code>LAG</code> از تقویم خبر ندارد؛ فقط سطر <i>قبلی</i> را می‌گیرد.</p><p>پس مه با مارس مقایسه می‌شود و ▲ 20 دلار نشان می‌دهد، طوری برچسب خورده که انگار ماه به ماه است. گذاشتن <code>prev_month</code> کنار آن، این فاصله را آشکار می‌کند.</p>"
+    ],
+    [
+     "به هر ماه یک سطر بده",
+     "<p>راه‌حل در داده‌هاست: هر ماه به یک سطر نیاز دارد، حتی ماه بدون فروش. اینجا آوریل با 0 دلار اضافه شده است. در عمل به‌جای ذخیره سطرهای خالی، به فهرستی از ماه‌ها join می‌کردی (Postgres می‌تواند با <code>generate_series</code> یکی بسازد).</p><p>حالا سطر قبلی هر سطر واقعاً ماه قبل است. آوریل 150 دلار از مارس پایین‌تر است و مه 170 دلار از آوریل بالاتر.</p>"
+    ]
+   ]
+  },
+  "changing-data": {
+   "title": "INSERT،UPDATE،DELETE",
+   "steps": [
+    [
+     "سبد خرید یک جدول است",
+     "<p>صفحه سبد خرید تو <code>SELECT * FROM cart_items</code> است که به شکل کارت کشیده شده: یک سطر برای هر قلم سبد، با جمع زیر آن. کنار آن، <code>order_items</code> چیزی را نگه می‌دارد که مردم واقعاً می‌خرند؛ تا حالا خالی است.</p><p>هر دکمه آن صفحه به یکی از سه دستور ختم می‌شود. <code>INSERT</code> یک سطر اضافه می‌کند، <code>UPDATE</code> یکی را تغییر می‌دهد و <code>DELETE</code> یکی را حذف می‌کند. صفحه هرگز خودش را ویرایش نمی‌کند. جدول را تغییر می‌دهد و بعد دوباره آن را می‌خواند.</p>"
+    ],
+    [
+     "INSERT یک سطر اضافه می‌کند",
+     "<p>روی ماگ دکمه <b>Add to cart</b> را می‌زنی و اپ یک <code>INSERT</code> اجرا می‌کند. یک سطر تازه در <code>cart_items</code> می‌نشیند.</p><p>بعد صفحه سبد را دوباره می‌خواند. سطر تازه وارد نتیجه می‌شود، یک کارت تازه می‌شود و جمع 12 دلار بالا می‌رود.</p>"
+    ],
+    [
+     "UPDATE مقدارها را عوض می‌کند",
+     "<p>تعداد چراغ را به 3 می‌رسانی و اپ یک <code>UPDATE</code> اجرا می‌کند. <code>WHERE id = 1</code> سطر را انتخاب می‌کند و <code>SET qty = 3</code> می‌گوید چه چیزی عوض شود.</p><p>همان سطر با همان کلید است؛ فقط مقدار فرق می‌کند. پس کارت چراغ سر جایش می‌ماند و عدد تازه را نشان می‌دهد و جمع دوباره از روی تعداد تازه حساب می‌شود.</p>"
+    ],
+    [
+     "DELETE سطرها را حذف می‌کند",
+     "<p>سطل کنار میز را می‌زنی و اپ یک <code>DELETE</code> با <code>WHERE id = 2</code> اجرا می‌کند. آن سطر از جدول رفته است.</p><p>وقتی سطری نیست، چیزی در نتیجه نیست که کشیده شود، پس کارت ناپدید می‌شود و جمع 120 دلار پایین می‌آید.</p>"
+    ],
+    [
+     "INSERT … SELECT سطرها را کپی می‌کند",
+     "<p>دکمه <b>Checkout</b> را می‌زنی. این <code>INSERT</code> به‌جای <code>VALUES</code> سطرهایش را از یک <code>SELECT</code> می‌گیرد: هر قلم سبد در یک دستور در <code>order_items</code> کپی می‌شود و شماره سفارش هم به هر کدام اضافه می‌شود.</p><p>کپی‌ها قیمتی را که پرداختی نگه می‌دارند. اگر هفته بعد چراغ گران‌تر شود، این سفارش هنوز 40 دلار می‌گوید. صفحه تأیید سطرهای تازه را می‌خواند.</p>"
+    ],
+    [
+     "بدون WHERE یعنی هر سطر",
+     "<p>حالا سبد می‌تواند برود. اینجا، با یک خریدار، <code>DELETE FROM cart_items</code> همان چیزی است که تسویه می‌خواهد. اما یک <code>cart_items</code> واقعی سبد همه خریدارها را نگه می‌دارد و دستور باید <code>DELETE … WHERE cart_id = 7</code> باشد.</p><p><code>WHERE</code> را جا بیندازی، روی هر سطر جدول اعمال می‌شود: سبد همه خریدارهای فروشگاه، خالی. <code>UPDATE</code> بدون <code>WHERE</code> هم به همان اندازه خطرناک است. پیش از اجرای هر کدام، دقیق بپرس به کدام سطرها می‌رسد.</p>"
+    ]
+   ]
+  },
+  "constraints": {
+   "title": "کلیدها و Constraints",
+   "steps": [
+    [
+     "جدول قوانین را نگه می‌دارد",
+     "<p>فرم ثبت‌نام ایمیل، نام و سن را می‌گیرد. اپ می‌تواند آن‌ها را بررسی کند، اما جدول حرف آخر را می‌زند: ستون‌هایش <b>constraint</b> دارند، قوانینی که Postgres روی هر سطری که قرار است ذخیره شود بررسی می‌کند.</p><p><code>PRIMARY KEY</code>: هر <code>id</code> متفاوت است. <code>UNIQUE</code>: هیچ دو حسابی ایمیل مشترک ندارند. <code>NOT NULL</code>: نام باید داده شود. <code>CHECK</code>: سن باید 13 یا بیشتر باشد. برچسب‌های سرستون جدول نشان می‌دهند کدام قانون روی کدام ستون نشسته است.</p>"
+    ],
+    [
+     "ثبت‌نامی که قبول می‌شود",
+     "<p>Dan فرم را پر می‌کند و <b>Sign up</b> را می‌زند. سطر با همه قوانین بررسی می‌شود: یک id تازه، ایمیلی که کسی ندارد، یک نام، سنی بالای 13. همه قبول می‌شوند، پس ذخیره می‌شود.</p><p><code>RETURNING id, name</code> سطر ذخیره‌شده را در همان رفت‌وبرگشت پس می‌دهد، پس صفحه می‌تواند بدون اینکه دوباره بپرسد، Dan را با شماره حسابش سلام کند.</p>"
+    ],
+    [
+     "ایمیل تکراری پس زده می‌شود",
+     "<p>کسی با <code>ava@mail.com</code> ثبت‌نام می‌کند که Ava از قبل دارد. سطر به جدول می‌رسد و برگردانده می‌شود: <i>duplicate key value violates unique constraint \"users_email_key\"</i>.</p><p>چیزی ذخیره نمی‌شود و اپ خطا را به پیامی زیر فیلد ایمیل تبدیل می‌کند. حتی اگر دو نفر در یک لحظه <b>Sign up</b> را بزنند، فقط یکی‌شان ایمیل را می‌گیرد: بررسی در دیتابیس انجام می‌شود، نه در مرورگر.</p>"
+    ],
+    [
+     "NOT NULL مقدار می‌خواهد",
+     "<p>Eli نام را خالی می‌گذارد و اپ NULL می‌فرستد. سطر دوباره پس زده می‌شود، این بار به‌خاطر <code>NOT NULL</code>: <i>null value in column \"name\" … violates not-null constraint</i>.</p><p>هر constraint قولی درباره هر سطر جدول است. کدی که <code>users.name</code> را می‌خواند می‌تواند مطمئن باشد که هیچ‌وقت خالی نیست، چون هیچ سطری بدون آن وارد نشده است.</p>"
+    ],
+    [
+     "CHECK مقدار را می‌سنجد",
+     "<p>Fay می‌گوید 9 ساله است. <code>CHECK (age &gt;= 13)</code> شرطی است که هر سطر باید داشته باشد و 9 ندارد: <i>new row for relation \"users\" violates check constraint \"users_age_check\"</i>.</p><p>همین قانون یک <code>UPDATE</code> را هم متوقف می‌کرد که بعداً سن کسی را 9 می‌کرد. یک CHECK می‌تواند هر چیزی را درباره سطر بسنجد: قیمت‌های مثبت، تاریخ پایانی بعد از تاریخ شروع، وضعیتی از یک فهرست ثابت.</p>"
+    ],
+    [
+     "بگذار دیتابیس id را انتخاب کند",
+     "<p>تا اینجا اپ خودش هر id را انتخاب می‌کرد. اگر دو ثبت‌نام هم‌زمان 5 را انتخاب می‌کردند، دومی دقیقاً مثل ایمیل تکراری به <code>PRIMARY KEY</code> می‌خورد و پس زده می‌شد.</p><p>در عوض، ستون را <code>GENERATED ALWAYS AS IDENTITY</code> اعلام کن و <code>id</code> را از <code>INSERT</code> بیرون بگذار. Postgres شماره بعدی را می‌دهد، هرگز دوبار یک شماره را نمی‌دهد، و <code>RETURNING</code> به اپ می‌گوید کدام شماره را گرفته است.</p>"
+    ]
+   ]
+  },
+  "foreign-keys": {
+   "title": "Foreign keyها و cascadeها",
+   "steps": [
+    [
+     "سفارش‌ها به یک مشتری وصل‌اند",
+     "<p>صفحه مدیریت مشتری‌ها را با یک دکمه <b>Delete</b> روی هر کدام فهرست می‌کند. هر سفارش از طریق <code>customer_id</code> به یک مشتری اشاره می‌کند و اینجا آن ستون به‌عنوان یک <b>foreign key</b> اعلام شده است: <code>REFERENCES customers (id)</code>.</p><p>این هر خط را به بندی تبدیل می‌کند که Postgres اجرا می‌کند. یک سفارش همیشه باید به مشتری‌ای اشاره کند که وجود دارد. ببین وقتی در هر دو سر سطرها اضافه و حذف می‌شوند، این چه معنایی دارد.</p>"
+    ],
+    [
+     "سفارش برای هیچ‌کس رد می‌شود",
+     "<p>یک باگ در تسویه می‌خواهد سفارشی برای مشتری 9 ذخیره کند. مشتری 9 وجود ندارد، پس سطر تازه چیزی ندارد که به آن وصل شود و پس زده می‌شود: <i>violates foreign key constraint \"orders_customer_id_fkey\"</i>.</p><p>بدون constraint سطر ذخیره می‌شد و سفارش متعلق به هیچ‌کس بود: نه نامی روی فاکتور، نه در هیچ گزارشی که به customers وصل می‌شود.</p>"
+    ],
+    [
+     "مشتری‌ای که سفارش دارد نمی‌تواند برود",
+     "<p>حالا مدیر روی Ben دکمه <b>Delete</b> را می‌زند. دو سفارش به او وصل‌اند و حذف او آن‌ها را بی‌صاحب می‌گذاشت. Postgres قبول نمی‌کند و بندها او را سر جایش نگه می‌دارند.</p><p>به‌طور پیش‌فرض یک foreign key هم از فرزند و هم از والد محافظت می‌کند: نمی‌توانی سطری را حذف کنی که سطرهای دیگر هنوز به آن وابسته‌اند. صفحه این رد شدن را داخل دیالوگ تأییدش نشان می‌دهد.</p>"
+    ],
+    [
+     "هیچ چیز به Dan اشاره نمی‌کند",
+     "<p>Dan هرگز سفارش نداده، پس هیچ بندی او را نگه نمی‌دارد. <code>DELETE</code> انجام می‌شود، سطرش از جدول بیرون می‌رود و صفحه فهرست را بدون او دوباره بار می‌کند.</p><p>قانون فقط درباره وابسته‌هاست: یک سطر والد را می‌توان حذف کرد، به شرطی که چیزی به آن اشاره نکند.</p>"
+    ],
+    [
+     "انتخاب cascade",
+     "<p>گاهی فرزندها باید با والدشان بروند. <code>ON DELETE CASCADE</code> قانون را عوض می‌کند: حذف یک مشتری حالا هر سفارش وصل به او را هم در همان دستور حذف می‌کند.</p><p>بندها می‌مانند، اما حالا به‌جای نگه داشتن، می‌کشند. اپ می‌تواند پیش از تأیید کسی این را بگوید. (گزینه‌های دیگر: <code>ON DELETE SET NULL</code> سفارش‌ها را نگه می‌دارد و <code>customer_id</code> آن‌ها را خالی می‌کند؛ <code>RESTRICT</code> همان ردی است که همین حالا دیدی.)</p>"
+    ],
+    [
+     "حذف سفارش‌ها را با خود می‌کشد",
+     "<p>مدیر تأیید می‌کند. یک <code>DELETE</code> روی <code>customers</code>، Ben را حذف می‌کند و cascade دنبال بندهایش به سفارش‌های 105 و 106 می‌رود و آن‌ها را هم حذف می‌کند.</p><p>هیچ سفارشی بی‌صاحب نمی‌ماند. cascadeها به همان اندازه که راحت‌اند خطرناک‌اند: حذف یک سطر می‌تواند بی‌سروصدا هزاران سطر را حذف کند، پس آن‌ها را جایی استفاده کن که فرزندها بدون والد واقعاً هیچ معنایی ندارند.</p>"
+    ]
+   ]
+  },
+  "upsert": {
+   "title": "Upsertها",
+   "steps": [
+    [
+     "چیزی را اضافه کن که از قبل هست",
+     "<p>سبد یک خط برای هر محصول دارد و <code>product</code> هم <code>UNIQUE</code> است تا همین‌طور بماند. حالا خریدار روی چراغ که از قبل در سبد است، <b>Add to cart</b> را می‌زند.</p><p>برای یک آدم واضح است چه باید بشود: خط چراغ از 1 به 2 می‌رود. برای دیتابیس، «اضافه کردن» شبیه <code>INSERT</code> است. ببینیم به کجا می‌رسد.</p>"
+    ],
+    [
+     "یک INSERT ساده برخورد می‌کند",
+     "<p>سطر تازه روی کلید <code>UNIQUE</code> با خط چراغ برخورد می‌کند و پس زده می‌شود: <i>duplicate key value violates unique constraint</i>.</p><p>اپ می‌توانست اول <code>SELECT</code> بزند تا ببیند چراغ هست یا نه، بعد <code>INSERT</code> یا <code>UPDATE</code> را انتخاب کند. اما بین بررسی و نوشتن، یک تب دیگر می‌تواند همان چراغ را اضافه کند و یکی‌شان باز هم خطا می‌گیرد. تصمیم باید داخل یک دستور گرفته شود.</p>"
+    ],
+    [
+     "ON CONFLICT آن را به update تبدیل می‌کند",
+     "<p><code>ON CONFLICT (product)</code> می‌گوید اگر سطر تازه به آن کلید برخورد کرد چه کار کند. <code>DO UPDATE</code> برخورد را به update سطری تبدیل می‌کند که به آن خورده است: سطر ورودی پرواز می‌کند، ادغام می‌شود و تعداد چراغ از 1 به 2 می‌رود.</p><p><code>EXCLUDED</code> همان سطری است که می‌خواستی insert کنی، پس <code>cart_items.qty + EXCLUDED.qty</code> تعداد تازه را به تعداد قبلی اضافه می‌کند. این یک <b>upsert</b> است: insert، یا اگر از قبل هست update، در یک قدم اتمی.</p>"
+    ],
+    [
+     "بدون برخورد، insert ساده",
+     "<p>همان دستور، برای ماگی که هنوز در سبد نیست. چیزی نیست که با آن برخورد کند، پس بخش <code>ON CONFLICT</code> هرگز اجرا نمی‌شود و سطر فقط insert می‌شود.</p><p>پس اپ می‌تواند برای هر بار زدن <b>Add to cart</b> یک دستور بفرستد، بدون اینکه بداند در سبد چه چیزی هست.</p>"
+    ],
+    [
+     "DO NOTHING تکرارها را نادیده می‌گیرد",
+     "<p>بعضی دکمه‌ها فقط باید یک بار شمرده شوند، مثل «Add free gift» که دوبار کلیک شده. <code>ON CONFLICT … DO NOTHING</code> می‌گذارد سطر برخوردکننده بدون اینکه چیزی را عوض کند و بدون خطا، محو شود.</p><p>ماگ روی 1 می‌ماند. یک درخواست تکراری یا یک دابل‌کلیک بی‌حوصله نمی‌تواند آن را دوبار اضافه کند.</p>"
+    ]
+   ]
+  },
+  "transactions": {
+   "title": "تراکنش‌ها",
+   "steps": [
+    [
+     "یک انتقال دو update است",
+     "<p>Ava به Ben 100 دلار می‌فرستد. در دیتابیس این دو دستور است: 100 دلار از موجودی Ava کم کن، 100 دلار به Ben اضافه کن. بانک در مجموع 700 دلار دارد و بعد از انتقال باید هنوز 700 دلار داشته باشد.</p><p>هر دستور به‌تنهایی امن است. سؤال این است که <i>بین</i> آن‌ها چه اتفاقی می‌افتد.</p>"
+    ],
+    [
+     "کرش وسط کار",
+     "<p>اولین update اجرا و ذخیره می‌شود. بعد سرور پیش از دومی کرش می‌کند. Ava 100 دلارش را از دست داده، Ben هرگز آن را نگرفته و بانک حالا 600 دلار دارد.</p><p>هیچ چیزی به شکلی خراب نشد که یک دستور به‌تنهایی متوجه شود. هر دو دستور درست‌اند؛ این جفت است که باید کامل اتفاق بیفتد یا اصلاً اتفاق نیفتد.</p>"
+    ],
+    [
+     "BEGIN: هنوز هیچ چیز نهایی نیست",
+     "<p>کسی 100 دلار Ava را با دست برمی‌گرداند و انتقال درست دوباره امتحان می‌شود. <code>BEGIN</code> یک <b>transaction</b> را شروع می‌کند: همه چیز بعد از آن یک واحد کار است.</p><p>هر دو update اجرا شده‌اند، اما مثل شبح روی سطرها معلق‌اند. فقط همین transaction موجودی‌های تازه را می‌بیند. اپ، مثل هر session دیگر، هنوز 500 و 200 دلار می‌خواند و بانک هنوز جمعش درست است.</p>"
+    ],
+    [
+     "COMMIT: هر دو هم‌زمان می‌نشینند",
+     "<p><code>COMMIT</code> هر دو تغییر را در همان لحظه واقعی می‌کند. شبح‌ها محکم می‌شوند و از این به بعد هر session، 400 و 300 دلار می‌بیند.</p><p>هیچ لحظه‌ای نیست که یک session دیگر بتواند ببیند از Ava کم شده اما هنوز به Ben اضافه نشده است. بانک قبل و بعد جمعش درست است و هیچ‌وقت چیزی بین این دو نیست.</p>"
+    ],
+    [
+     "ROLLBACK: هیچ‌کدام اتفاق نمی‌افتد",
+     "<p>یک انتقال دوم، این بار 50 دلار. هر دو update اجرا می‌شوند، بعد اپ می‌فهمد حساب Ben مسدود است و <code>ROLLBACK</code> را صدا می‌زند.</p><p>شبح‌ها محو می‌شوند. هیچ‌کدام از updateها هرگز دیده نمی‌شوند: تا جایی که بقیه می‌دانند، انتقال هرگز امتحان نشده است.</p>"
+    ],
+    [
+     "کرش داخل یک transaction",
+     "<p>برگردیم به کرش، این بار داخل یک transaction. update مربوط به Ava اجرا می‌شود، بعد سرور پیش از <code>COMMIT</code> می‌میرد.</p><p>وقتی Postgres دوباره راه می‌افتد، هر transaction که هرگز commit نشده دور انداخته می‌شود. Ava هنوز 400 دلار دارد، Ben 300 دلار، و بانک هنوز 700 دلار دارد. دستورهایی را که به هم تعلق دارند در یک transaction بپیچ و کرش فقط می‌تواند همه آن‌ها را انجام‌شده یا هیچ‌کدام را باقی بگذارد.</p>"
+    ]
+   ]
+  },
+  "index-basics": {
+   "title": "ایندکس چطور کار می‌کند",
+   "steps": [
+    [
+     "پیدا کردن یک مشتری",
+     "<p>پشتیبانی یک ایمیل را در جستجوی ادمین تایپ می‌کند. بدون هیچ کمکی، دیتابیس فقط یک راه برای جواب دادن دارد: از اولین ردیف شروع کند و همهٔ ردیف‌ها را بخواند و ایمیل هر کدام را چک کند. به این می‌گویند <b>sequential scan</b>.</p>\n             <p>Rex ردیف ۸ است، ولی scan نمی‌تواند همان‌جا متوقف شود: تا جایی که Postgres می‌داند، ممکن است ردیف دیگری هم همان ایمیل را داشته باشد. ده ردیف چیزی نیست. با یک میلیون مشتری، برای هر جستجو یک میلیون ردیف خوانده می‌شود.</p>"
+    ],
+    [
+     "نبودن هم به همان اندازه هزینه دارد",
+     "<p>دنبال کسی بگرد که اصلاً آنجا نیست؛ scan باز هم همهٔ ردیف‌ها را می‌خواند، تا آخر، تا مطمئن شود.</p>\n             <p>بیشتر جستجوها در یک اپ واقعی همین‌طورند: یک ردیف می‌خواهیم از میان خیلی‌ها. خواندن همهٔ آن‌ها کندترین راه ممکن برای پیدا کردن یکی است.</p>"
+    ],
+    [
+     "CREATE INDEX: یک کپی مرتب‌شده",
+     "<p><code>CREATE INDEX</code> یک ساختار دوم کنار جدول می‌سازد: همهٔ ایمیل‌ها، <b>مرتب‌شده</b>، هر کدام با یک اشاره‌گر به ردیفی که از آن آمده‌اند. خود جدول تغییر نمی‌کند.</p>\n             <p>مرتب بودن، تمام ترفند است. در یک لیست مرتب هرگز لازم نیست همه‌چیز را بخوانی: می‌توانی به وسط بپری و فوراً بفهمی ایمیلت در کدام نیمه است.</p>"
+    ],
+    [
+     "مستقیم سراغ ردیف برو",
+     "<p>همان جستجو، دوباره. حالا Postgres به ایندکس نگاه می‌کند: ورودی وسط <code>lia@</code> است، خیلی زود است، پس به نیمهٔ دوم می‌پرد؛ بعد <code>pia@</code>، هنوز زود است؛ بعد <code>rex@</code>. سه نگاه.</p>\n             <p>اشاره‌گر آن ورودی مستقیم به ردیف ۸ می‌رسد. نه ردیف دیگر هرگز لمس نمی‌شوند.</p>"
+    ],
+    [
+     "چرا همیشه سریع می‌ماند",
+     "<p>هر نگاه، باقی‌مانده را نصف می‌کند. ده ورودی حداکثر چهار نگاه می‌خواهد؛ هزار ورودی ده نگاه؛ یک میلیون ورودی بیست نگاه. دو برابر شدن جدول فقط یک قدم دیگر اضافه می‌کند.</p>\n             <p>به همین دلیل است که یک ایندکس جستجویی را که یک میلیون ردیف می‌خواند به جستجویی تبدیل می‌کند که حدود بیست ورودی و یک ردیف می‌خواند. ایندکس‌های واقعی به‌جای یک لیست بلند، درخت‌اند، که درس بعدی است، ولی ایدهٔ نصف کردن همان است.</p>"
+    ]
+   ]
+  },
+  "btrees": {
+   "title": "B-treeها",
+   "steps": [
+    [
+     "ایندکس یک درخت است",
+     "<p>ایندکس درس قبلی یک لیست مرتب بود. ایندکس‌های واقعی <b>B-tree</b> هستند: کلیدهای مرتب‌شده پایین قرار می‌گیرند، در بلوک‌های کوچکی به نام <b>برگ</b> (leaf)، و چند سطح علامت راهنما بالای آن‌ها می‌گویند به کدام سمت بروی.</p>\n             <p>ریشه می‌گوید «زیر 110، به چپ برو». سطح بعدی دوباره تقسیم می‌شود، و هر برگ چند شمارهٔ سفارش را با اشاره‌گر به ردیف‌هایشان نگه می‌دارد. برگ‌ها از چپ به راست هم به هم زنجیر شده‌اند، به ترتیب کلید.</p>"
+    ],
+    [
+     "سه پرش تا یک کلید",
+     "<p>جستجوی سفارش 114 از ریشه شروع می‌شود: 114 از 110 گذشته، پس به راست برو. در گرهٔ بعدی بین 113 و 116 است، پس شاخهٔ وسط را بگیر. آن برگ 113، 114 و 115 را دارد، و 114 آنجاست.</p>\n             <p>یک گره در هر سطح، از بالا تا پایین: سه خواندن، هر چقدر که جدول بزرگ باشد. یک گرهٔ واقعی صدها کلید دارد، نه دو تا، پس سه یا چهار سطح برای میلیون‌ها ردیف کافی است.</p>"
+    ],
+    [
+     "یک بازه در امتداد برگ‌ها قدم می‌زند",
+     "<p>برای یک بازه، درخت فقط یک بار استفاده می‌شود: پایین برو تا جایی که 108 باید باشد، بعد پایین رفتن را متوقف کن و در امتداد برگ‌های زنجیرشده به راست قدم بزن و کلیدها را بخوان تا یکی از 113 بگذرد.</p>\n             <p>دو پرش کوتاه به پهلو بقیهٔ بازه را برمی‌دارد. مرتب و به‌هم‌پیوسته بودن برگ‌ها همان چیزی است که <code>BETWEEN</code> و <code>&lt;</code> و <code>&gt;</code> را ارزان می‌کند.</p>"
+    ],
+    [
+     "مرتب‌شدن مجانی",
+     "<p>سه سفارش آخر: <code>ORDER BY id DESC LIMIT 3</code>. بدون ایندکس، Postgres همهٔ ردیف‌ها را می‌خواند و همه را مرتب می‌کرد تا سه تا را نگه دارد.</p>\n             <p>با ایندکس، کلیدها از قبل مرتب‌اند: از لبهٔ راست درخت پایین برو تا آخرین برگ و به عقب بخوان. سه ردیف خوانده شد، اصلاً مرتب‌سازی‌ای در کار نیست.</p>"
+    ]
+   ]
+  },
+  "composite-index": {
+   "title": "ایندکس‌های ترکیبی",
+   "steps": [
+    [
+     "یک ایندکس، دو ستون",
+     "<p>صفحهٔ محصول بر اساس دسته‌بندی فیلتر می‌کند، و اغلب بر اساس قیمت داخل آن. یک ایندکس می‌تواند هر دو را پوشش دهد: <code>(category, price)</code>. کلیدهای آن جفت‌اند، اول بر اساس دسته‌بندی مرتب شده‌اند و فقط داخل یک دسته‌بندی بر اساس قیمت.</p>\n             <p>مثل دفتر تلفن است: اول بر اساس نام خانوادگی مرتب شده، بعد بر اساس نام کوچک. در امتداد برگ‌ها بخوان و همهٔ Art با هم‌اند، ارزان‌ترین اول، بعد همهٔ Bed، بعد همهٔ Desk.</p>"
+    ],
+    [
+     "ستون اول: یک قدم کوتاه",
+     "<p>همه‌چیز در Bed در یک بخش پیوسته از برگ‌ها نشسته است. Postgres پایین می‌رود تا جایی که Bed شروع می‌شود و به راست قدم می‌زند تا دسته‌بندی عوض شود.</p>\n             <p>این دقیقاً به همان دلیلی کار می‌کند که یک ایندکس تک‌ستونه کار می‌کرد: فقط ستون اول کاملاً مرتب است.</p>"
+    ],
+    [
+     "هر دو ستون: کوتاه‌تر هم می‌شود",
+     "<p>یک محدودیت قیمت اضافه کن و بازه باریک‌تر می‌شود. داخل Bed قیمت‌ها هم مرتب‌اند، پس قدم زدن در اولین قیمتی که 60 دلار یا بیشتر است متوقف می‌شود.</p>\n             <p>تساوی روی ستون اول، بعد یک بازه روی ستون دوم: این همان شکلی است که یک ایندکس ترکیبی بهترین جواب را برایش می‌دهد.</p>"
+    ],
+    [
+     "فقط ستون دوم نمی‌تواند از آن استفاده کند",
+     "<p>حالا فقط بر اساس قیمت فیلتر کن. چیزهای ارزان پراکنده‌اند: چند تا در ابتدای Art، یکی در Bed، سه تا در ابتدای Desk. علامت‌های راهنمای درخت دربارهٔ دسته‌بندی‌اند، پس چیزی برای پایین رفتن بر اساس آن وجود ندارد.</p>\n             <p>تنها راه استفاده از ایندکس خواندن همهٔ برگ‌هاست، که بهتر از اسکن کردن جدول نیست. این همان <b>قانون leftmost-prefix</b> است: یک ایندکس روی <code>(a, b)</code> به <code>a</code> کمک می‌کند، یا به <code>a</code> و <code>b</code> با هم، ولی به تنهایی به <code>b</code> نه. جستجوی قیمت به ایندکس خودش روی <code>(price)</code> نیاز دارد.</p>"
+    ]
+   ]
+  },
+  "index-cost": {
+   "title": "هزینهٔ ایندکس‌ها",
+   "steps": [
+    [
+     "هر ایندکس یک کپی دیگر است",
+     "<p>ادمین می‌خواهد محصولات بر اساس نام قابل جستجو و بر اساس قیمت قابل فیلتر باشند، پس جدول دو ایندکس دارد. هر کدام یک کپی مرتب‌شده از یک ستون است، با یک اشاره‌گر به ردیف.</p>\n             <p>خواندن‌ها سریع‌تر می‌شوند. ولی هر کپی باید دقیقاً هم‌قدم با جدول بماند، در هر تغییر، برای همیشه. این همان بهایش است.</p>"
+    ],
+    [
+     "یک INSERT، سه write",
+     "<p>اضافه کردن یک محصول یعنی نوشتن ردیف، بعد جا دادن یک ورودی در <i>هر</i> ایندکس در جای مرتب‌شده‌اش: Bowl از نظر نام اول می‌رود، و از نظر قیمت دوم.</p>\n             <p>یک <code>INSERT</code>، سه write. جدولی با پنج ایندکس شش write می‌پردازد. روی جدولی که خیلی بیشتر نوشته می‌شود تا خوانده شود، مثل یک log، هر ایندکس هر write را کندتر می‌کند.</p>"
+    ],
+    [
+     "یک UPDATE می‌تواند ورودی‌ها را جابه‌جا کند",
+     "<p>قیمت چراغ به 95 دلار می‌رسد. ردیف عوض می‌شود، و ورودی‌اش در ایندکس قیمت باید از بین 35 و 45 دلار به بعد از 90 دلار برود، تا ایندکس مرتب بماند.</p>\n             <p>ایندکس نام اهمیتی نمی‌دهد: نام چراغ عوض نشده است. پس این آپدیت دو write هزینه دارد. آپدیت کردن ستونی که خیلی از ایندکس‌ها شاملش می‌شوند، بیشتر هزینه دارد.</p>"
+    ],
+    [
+     "بیشتر ردیف‌ها مطابقت دارند: از ایندکس بگذر",
+     "<p>فیلتری برای همه‌چیز بالای 15 دلار با هشت تا از نه محصول مطابقت دارد. استفاده از ایندکس قیمت یعنی خواندن هشت ورودی و بعد پریدن به هشت ردیف پراکنده در جدول.</p>\n             <p>خواندن کل جدول به ترتیب ارزان‌تر است، پس planner دیتابیس ایندکس را نادیده می‌گیرد و اسکن می‌کند. ایندکس وقتی کمک می‌کند که خیلی باریک کند؛ وقتی بیشتر ردیف‌ها مطابقت دارند، فقط کار اضافه است.</p>"
+    ],
+    [
+     "ردیف‌های کمی مطابقت دارند: از آن استفاده کن",
+     "<p>بالای 100 دلار فقط میز مطابقت دارد. حالا ایندکس به‌راحتی برنده می‌شود: به انتهای ایندکس قیمت برو، یک ورودی بخوان، یک اشاره‌گر را دنبال کن.</p>\n             <p>planner این انتخاب را برای هر کوئری می‌کند، بر اساس آمار اینکه مقدارها چطور پخش شده‌اند. همان جدول، همان ایندکس، فیلترهای مختلف، planهای مختلف. درس آخر نشان می‌دهد چطور ببینی کدام را انتخاب کرده است.</p>"
+    ]
+   ]
+  },
+  "query-plan": {
+   "title": "خواندن query plan",
+   "steps": [
+    [
+     "یک صفحهٔ کند",
+     "<p>گزارش <b>Top customers</b> نزدیک دو ثانیه طول می‌کشد تا لود شود. جدول‌های اینجا چند ردیف نمونه نشان می‌دهند، ولی جدول‌های واقعی 50,000 مشتری و دو میلیون سفارش دارند.</p>\n             <p>کوئری معقول به نظر می‌رسد. برای اینکه بفهمی وقت کجا می‌رود، حدس نزن: از Postgres بپرس کوئری را چطور اجرا می‌کند.</p>"
+    ],
+    [
+     "EXPLAIN طرح را نشان می‌دهد",
+     "<p><code>EXPLAIN</code> <b>plan</b> را چاپ می‌کند: قدم‌هایی که Postgres برمی‌دارد، به شکل یک درخت. آن را از پایین به بالا بخوان. داده از برگ‌ها شروع می‌شود (اسکن‌های دو جدول)، از join و گروه‌بندی بالا می‌رود، و از <code>Limit</code> در بالا بیرون می‌آید.</p>\n             <p>هر قدم نشان می‌دهد planner <i>انتظار</i> چند ردیف را دارد. این‌ها تخمین‌هایی از آمار جدول‌اند؛ هنوز چیزی اجرا نشده است.</p>"
+    ],
+    [
+     "EXPLAIN ANALYZE هر مرحله را زمان می‌گیرد",
+     "<p><code>EXPLAIN ANALYZE</code> واقعاً کوئری را اجرا می‌کند و گزارش می‌دهد در هر مرحله چه اتفاقی افتاد: ردیف‌های واقعی و زمان. قدم‌ها به ترتیبی که اجرا می‌شوند روشن می‌شوند، از پایین به بالا.</p>\n             <p>یک قدم غالب است. <b>Seq Scan on orders</b> هر دو میلیون سفارش را می‌خواند تا 38,500 تای آوریل را نگه دارد: 1.7 ثانیه از 1.9 ثانیه. همه‌چیز بالای آن سریع است. همان قدمی است که باید درست شود.</p>"
+    ],
+    [
+     "مرحلهٔ کند را درست کن، دوباره چک کن",
+     "<p>یک ایندکس روی <code>placed_at</code> به Postgres اجازه می‌دهد به سفارش‌های آوریل بپرد، به‌جای اینکه همه را بخواند. دوباره <code>EXPLAIN ANALYZE</code> را اجرا کن تا تأیید کنی planner از آن استفاده می‌کند.</p>\n             <p>استفاده می‌کند: اسکن به یک <b>Index Scan</b> تبدیل شد که 48 میلی‌ثانیه طول می‌کشد، و صفحه در یک‌چهارم ثانیه لود می‌شود. چرخه همین است: اندازه بگیر، قدم پرهزینه را پیدا کن، درستش کن، دوباره اندازه بگیر.</p>"
+    ]
+   ]
+  },
+  "sql-injection": {
+   "title": "SQL injection و پارامترها",
+   "steps": [
+    [
+     "اپ متن را به SQL می‌چسباند",
+     "<p>ابزار پشتیبانی یک جعبهٔ جستجو دارد. کد آن کوئری را با چسباندن رشته‌ها به هم می‌سازد: ابتدای کوئری، بعد هر چیزی که تایپ شده، بعد یک نقل‌قول بسته.</p>\n             <p><code>Ava</code> را تایپ کن و نتیجه یک کوئری کاملاً عادی است. متن تایپ‌شده بین نقل‌قول‌ها می‌نشیند، Postgres نام‌ها را با آن مقایسه می‌کند، و Ava برمی‌گردد.</p>"
+    ],
+    [
+     "ورودی‌ای که کوئری را بازنویسی می‌کند",
+     "<p>حالا کسی <code>{{EXPR:$o}}</code> را تایپ می‌کند. وقتی چسبانده شود، اولین نقل‌قول رشته را زودتر می‌بندد، و بقیه دیگر متن نیست: SQL است. شرط تبدیل می‌شود به <code>name = '' OR '1'='1'</code>، که برای هر ردیف درست است.</p>\n             <p>دروازهٔ <code>WHERE</code> باز می‌شود و ایمیل همهٔ مشتری‌ها روی صفحه سرازیر می‌شود. با کمی تایپ بیشتر، همان حفره می‌تواند جدول‌های دیگر را بخواند، داده را عوض کند یا آن‌ها را حذف کند. این همان <b>SQL injection</b> است.</p>"
+    ],
+    [
+     "پارامترها داده را داده نگه می‌دارند",
+     "<p>راه‌حل این نیست که ورودی را تمیز کنی، بلکه این است که دیگر آن را داخل متن قاطی نکنی. کوئری با یک placeholder فرستاده می‌شود، <code>$1</code>، و مقدار جداگانه به‌عنوان یک <b>پارامتر</b> می‌رسد.</p>\n             <p>Postgres اول شکل کوئری را می‌خواند، بعد <code>$1</code> را به‌عنوان یک مقدار مهرشده پر می‌کند. هر چقدر هم نقل‌قول داشته باشد، فقط می‌تواند نامی باشد که با آن مقایسه شود. کسی به اسم <code>{{EXPR:$o}}</code> وجود ندارد، پس چیزی برنمی‌گردد.</p>"
+    ],
+    [
+     "همان کد برای هر جستجو",
+     "<p>جستجوهای عادی دقیقاً مثل قبل کار می‌کنند: مقدار مهرشدهٔ <code>Ava</code> با Ava مطابقت دارد.</p>\n             <p>هر کتابخانهٔ دیتابیس placeholder دارد (<code>$1</code> یا <code>?</code> یا <code>:name</code>)، و ORMها آن را برایت استفاده می‌کنند. قانون ساده است: هرگز SQL را با چسباندن متنی که کاربر می‌توانسته تایپ کند نساز. پارامترها همچنین به Postgres اجازه می‌دهند plan را برای کوئری‌های تکراری دوباره استفاده کند، پس سریع‌تر هم هستند.</p>"
+    ]
+   ]
+  },
+  "n-plus-one": {
+   "title": "کوئری‌های N+1",
+   "steps": [
+    [
+     "یک کوئری برای لیست",
+     "<p>صفحهٔ سفارش‌ها هر سفارش را با نام مشتری نشان می‌دهد. کوئری اول خوب است: یک رفت‌وبرگشت کل لیست را می‌آورد.</p>\n             <p>ولی سفارش‌ها فقط <code>customer_id</code> را ذخیره می‌کنند. برای چاپ نام‌ها، صفحه هنوز چیزی از <code>customers</code> لازم دارد، و اینکه چطور آن را می‌گیرد همان‌جایی است که صفحه‌ها بی‌سروصدا کند می‌شوند.</p>"
+    ],
+    [
+     "برای هر کارت یک کوئری دیگر",
+     "<p>یک حلقهٔ معمول: برای هر سفارش، مشتری‌اش را جستجو کن. هر کارت کوئری کوچک خودش را می‌فرستد، و درخواست‌ها یکی پس از دیگری روی <code>customers</code> می‌بارند.</p>\n             <p>این همان الگوی <b>N+1</b> است: یک کوئری برای لیست، به‌علاوهٔ یکی برای هر ردیف. هر کدام سریع است، ولی هر کدام یک رفت‌وبرگشت است. با 100 سفارش می‌شود 101 کوئری، و ORMها وقتی در یک حلقه به <code>order.customer.name</code> دست می‌زنی، این کار را پشت سرت انجام می‌دهند.</p>"
+    ],
+    [
+     "یک کوئری با JOIN",
+     "<p>نام‌ها را در همان کوئری بخواه. join هر سفارش را با مشتری‌اش داخل دیتابیس جفت می‌کند، و صفحه همه‌چیز موردنیازش را در یک رفت‌وبرگشت می‌گیرد.</p>\n             <p>یک پیکان به‌جای نه تا، و هنوز با 100 سفارش یا 10,000 تا هم یکی است. کارت‌ها دقیقاً مثل قبل به نظر می‌رسند.</p>"
+    ],
+    [
+     "یا دو کوئری با IN",
+     "<p>وقتی join سخت است (نام‌ها از سرویس دیگری می‌آیند، یا ORM ردیف‌های مرتبط را جداگانه لود می‌کند)، به‌جای آن آن‌ها را در یک دسته بگیر: idهای مشتری را از لیست جمع کن، بعد یک کوئری با <code>IN</code>.</p>\n             <p>دو کوئری، هر چقدر هم کارت باشد. ORMها به این می‌گویند <b>eager loading</b> (یعنی <code>include</code>، <code>prefetch_related</code>، <code>joinedload</code>): آن را برای هر لیستی که دادهٔ مرتبط نشان می‌دهد روشن کن.</p>"
+    ]
+   ]
+  },
+  "pagination": {
+   "title": "صفحه‌بندی‌ای که دوام می‌آورد",
+   "steps": [
+    [
+     "صفحهٔ ۱: چهارتای تازه‌ترین",
+     "<p>لیست <b>New arrivals</b> محصولات را از تازه‌ترین به قدیمی‌ترین نشان می‌دهد، چهارتا چهارتا، و با اسکرول کردن صفحهٔ بعد را لود می‌کند. صفحهٔ ۱ چهار ردیف بالایی است: محصولات 12 تا 9.</p>\n             <p>کارت نتیجه همهٔ ردیف‌ها را نگه می‌دارد و صفحه را به‌عنوان یک پنجره بین خط‌های برش می‌کشد، تا ببینی هر صفحه کدام ردیف‌ها را می‌گیرد.</p>"
+    ],
+    [
+     "صفحهٔ ۲: چهارتا را با OFFSET رد کن",
+     "<p>راه معمول برای گرفتن صفحهٔ ۲ <code>OFFSET 4</code> است: به همان ترتیب مرتب کن، چهار ردیف اول را رد کن، چهارتای بعدی را بگیر. محصولات 8 تا 5.</p>\n             <p>پنجره بر اساس موقعیت تعریف می‌شود: «ردیف‌های 5 تا 8 از هر چیزی که لیست همین حالا هست». این تا وقتی کار می‌کند که لیست بین صفحه‌ها عوض نشود.</p>"
+    ],
+    [
+     "یک محصول تازه همه‌چیز را جابه‌جا می‌کند",
+     "<p>صفحهٔ ۱ را خوانده‌ای که یک محصول تازه اضافه می‌شود. هر ردیف یک جا پایین می‌لغزد، ولی پنجره همان‌جا می‌ماند. وقتی به صفحهٔ ۲ اسکرول می‌کنی، اولین ردیف آن محصول 9 است، که آخرین چیز صفحهٔ ۱ بود.</p>\n             <p>Bowl را دو بار می‌بینی، و محصول 5 به صفحهٔ ۳ رانده شده است. در یک فید شلوغ این مدام اتفاق می‌افتد.</p>"
+    ],
+    [
+     "یک محصول حذف‌شده یکی دیگر را پنهان می‌کند",
+     "<p>برعکس آن وقتی اتفاق می‌افتد که چیزی حذف شود. دوباره از یک صفحهٔ ۱ تازه شروع کن (13 تا 10)، بعد محصول 10 تمام می‌شود و ناپدید می‌شود. هر ردیف زیر آن یک جا <i>بالا</i> می‌لغزد.</p>\n             <p>صفحهٔ ۲ حالا از محصول 8 شروع می‌شود. محصول 9 بعد از اینکه رفته بودی، به پنجرهٔ صفحهٔ ۱ بالا رفت، پس اصلاً آن را نمی‌بینی.</p>"
+    ],
+    [
+     "Keyset: از آخرین ردیف ادامه بده",
+     "<p>به‌جای شمردن ردیف‌ها برای رد کردن، یادت بماند کجا توقف کردی: صفحهٔ ۱ در محصول 9 تمام شد، پس صفحهٔ ۲ «چهارتای تازه‌ترین با id کمتر از 9» است. این همان <b>keyset pagination</b> است.</p>\n             <p>صفحه به یک ردیف لنگر انداخته، نه به یک موقعیت. محصولات می‌توانند بالا اضافه شوند یا جای دیگری حذف شوند و صفحهٔ ۲ هنوز 8 تا 5 است. سریع‌تر هم هست: ایندکس primary key مستقیم به id 9 می‌پرد، در حالی که <code>OFFSET 10000</code> باید ده هزار ردیف را بخواند و دور بریزد.</p>"
+    ]
+   ]
+  },
+  "two-users": {
+   "title": "دو کاربر هم‌زمان",
+   "steps": [
+    [
+     "دو خریدار، یک چراغ مانده",
+     "<p>یک چراغ رومیزی مانده است. Ava و Ben در همان لحظه صفحه‌اش را باز می‌کنند، و هر صفحه از دیتابیس موجودی را می‌پرسد. هر دو همان جواب را می‌گیرند: 1.</p>\n             <p>حالا هر پنجره کپی خودش از آن عدد را دارد، و چیزی به هیچ‌کدامشان نمی‌گوید که کی دیگر درست نیست.</p>"
+    ],
+    [
+     "هر دو آن را می‌خرند",
+     "<p>هر دو <b>Buy</b> را می‌زنند. هر صفحه موجودی تازه را خودش حساب کرد، 1 − 1 = 0، و آن عدد را برمی‌گرداند. هر دو آپدیت موفق می‌شوند، هر دو سفارش ذخیره می‌شوند، و هر دو خریدار یک تأیید می‌بینند.</p>\n             <p>موجودی 0 می‌گوید، ولی دو سفارش برای یک چراغ وجود دارد. آپدیت Ben با همان حساب کهنه روی آپدیت Ava نوشت. این یک <b>lost update</b> است، و فقط وقتی خودش را نشان می‌دهد که دو نفر هم‌زمان کاری کنند.</p>"
+    ],
+    [
+     "بگذار دیتابیس جمع را انجام دهد",
+     "<p>به عقب برگرد، و عوض کن صفحه‌ها چه می‌فرستند. به‌جای اینکه موجودی را خودشان حساب کنند، از دیتابیس می‌خواهند این کار را بکند: <code>SET stock = stock - 1</code>، و فقط <code>WHERE … stock &gt; 0</code>.</p>\n             <p>آپدیت Ava اول می‌رسد و ردیف را عوض می‌کند، هنوز commit نشده. آپدیت Ben باید همان ردیف را عوض کند، پس Postgres مجبورش می‌کند صبر کند تا transaction اوا تمام شود.</p>"
+    ],
+    [
+     "آپدیت دوم چیزی پیدا نمی‌کند",
+     "<p>Ava commit می‌کند: موجودی 0 است و سفارشش ذخیره شده است. آپدیت Ben بیدار می‌شود، <code>stock &gt; 0</code> را با مقدار تازه دوباره چک می‌کند، و با هیچ ردیفی مطابقت ندارد: <code>UPDATE 0</code>.</p>\n             <p>صفحه‌اش می‌بیند چیزی عوض نشده و به‌جای اینکه پولش را بگیرد <b>Sold out</b> نشان می‌دهد. یک چراغ، یک سفارش. قانون سرانگشتی: هرگز مقداری را نخوان، در اپ عوضش کن و برگردان بنویس؛ بگذار یک statement با هم چک کند و عوض کند.</p>"
+    ]
+   ]
+  },
+  "live-schema": {
+   "title": "تغییر یک schema زنده",
+   "steps": [
+    [
+     "اپ زنده fullname را می‌خواند",
+     "<p>صفحهٔ حساب با <code>fullname</code> به مردم سلام می‌کند. تیم می‌خواهد نام ستون را به <code>name</code> تغییر دهد. اپ زنده است: هر ثانیه درخواست می‌رسد، از کدی که می‌گوید <code>fullname</code>.</p>\n             <p>یک migration و یک نسخهٔ تازهٔ اپ نمی‌توانند در یک لحظهٔ دقیق زنده شوند. همیشه چیزی اول اجرا می‌شود، و هر چیزی که بین آن‌ها اجرا شود باید هنوز کار کند.</p>"
+    ],
+    [
+     "تغییر نام یک‌باره: صفحه خراب می‌شود",
+     "<p>راه سریع: ستون را تغییر نام بده، بعد اپی را دیپلوی کن که از نام تازه استفاده می‌کند. تغییر نام چند میلی‌ثانیه طول می‌کشد، و از آن لحظه هر درخواست از اپ قدیمی شکست می‌خورد: <i>column \"fullname\" does not exist</i>.</p>\n             <p>سایت تا وقتی نسخهٔ تازه دیپلویش تمام شود پایین است، و هر سرور قدیمی که هنوز در حال اجراست همچنان شکست می‌خورد. برعکس انجام دادنش به‌جای آن اپ تازه را خراب می‌کند.</p>"
+    ],
+    [
+     "گسترش: ستون تازه را اضافه کن",
+     "<p>به عقب برگرد و در قدم‌هایی برو که هر کدام اپ زنده را سالم نگه می‌دارند. اول، <b>گسترش</b>: <code>name</code> را کنار <code>fullname</code> اضافه کن. اضافه کردن یک ستون بدون مقدار پیش‌فرض فوری است و برای v1 چیزی عوض نمی‌کند، چون هرگز آن را نمی‌خواهد.</p>\n             <p>ستون تازه فعلاً خالی است. اپ قدیمی همچنان <code>fullname</code> را می‌خواند، و صفحه بالا می‌ماند.</p>"
+    ],
+    [
+     "داده را کپی کن",
+     "<p>بعد، ستون تازه را از ستون قدیمی پر کن. روی یک جدول بزرگ این کار را دسته‌دسته انجام می‌دهی تا هیچ statement تکی بیش از حد قفل نکند.</p>\n             <p>تا موقع تعویض، writeها باید هر دو ستون را هم‌قدم نگه دارند، یا با اینکه اپ هر دو را بنویسد یا با یک trigger. صفحه هنوز <code>fullname</code> را می‌خواند و هنوز کار می‌کند.</p>"
+    ],
+    [
+     "اپ را عوض کن",
+     "<p>حالا نسخهٔ اپ را دیپلوی کن که <code>name</code> را می‌خواند. هر دو ستون همان مقدارها را دارند، پس مهم نیست کدام سرورها هنوز کد تازه را دارند: نسخه‌های قدیمی و تازه هر دو در حین rollout کار می‌کنند.</p>"
+    ],
+    [
+     "انقباض: ستون قدیمی را حذف کن",
+     "<p>در نهایت، <b>انقباض</b>: وقتی هیچ کد در حال اجرایی به <code>fullname</code> اشاره نمی‌کند، آن را حذف کن. تغییر نام کامل است، و در هیچ لحظه‌ای صفحه خراب نشد.</p>\n             <p>به‌جای یک دیپلوی چهار دیپلوی می‌خواهد. این الگوی <b>expand, migrate, contract</b> همان روشی است که تغییر نام، تغییر نوع و تقسیم ستون‌ها روی دیتابیس‌هایی انجام می‌شود که نمی‌توانند آفلاین شوند.</p>"
+    ]
+   ]
+  },
+  "normalization": {
+   "title": "نرمال‌سازی",
+   "steps": [
+    [
+     "یک جدول برای همه‌چیز",
+     "<p>نسخهٔ اول فروشگاه همه‌چیز را در یک جدول نگه می‌داشت: هر سفارش با نام و شهر مشتری، کامل نوشته شده. صفحهٔ مشتری‌ها با <code>DISTINCT</code> لیست می‌کند به کجا ارسال می‌کنیم.</p>\n             <p>به جدول نگاه کن: شهر Ava سه بار ذخیره شده، شهر Ben دو بار. هنوز چیزی اشتباه نیست. ولی یک واقعیت (Ava کجا زندگی می‌کند) حالا در سه جا زندگی می‌کند، و چیزی آن‌ها را با هم هماهنگ نمی‌کند.</p>"
+    ],
+    [
+     "یک کپی را آپدیت کن، کپی‌ها با هم نمی‌خوانند",
+     "<p>Ava به Lyon نقل مکان می‌کند، و پشتیبانی شهر را روی آخرین سفارشش عوض می‌کند. دو ردیف دیگر هنوز Paris می‌گویند.</p>\n             <p>حالا دیتابیس دو جواب برای یک سؤال دارد، و صفحهٔ مشتری‌ها Ava را دو بار نشان می‌دهد. به کدام آدرس ارسال کنیم؟ این یک <b>update anomaly</b> است: عوض کردن یک واقعیت یعنی پیدا کردن و عوض کردن همهٔ کپی‌های آن.</p>"
+    ],
+    [
+     "یک سفارش را حذف کن، یک مشتری را فراموش کن",
+     "<p>Cleo تنها سفارشش را لغو می‌کند. حذف آن ردیف تنها جایی را حذف می‌کند که نام و شهرش در آن ذخیره شده بود، پس از صفحهٔ مشتری‌ها هم ناپدید می‌شود.</p>\n             <p>برعکسش هم به همان بدی است: یک مشتری تازه را نمی‌توان ثبت کرد تا وقتی چیزی سفارش نداده باشد. واقعیت‌های مربوط به مشتری‌ها داخل ردیف‌های مربوط به سفارش‌ها گیر افتاده‌اند.</p>"
+    ],
+    [
+     "جدا کن: هر واقعیت، یک جا",
+     "<p>دوباره با دو جدول شروع کن. واقعیت‌های مربوط به مشتری در <code>customers</code> می‌روند، هر کدام یک بار. واقعیت‌های مربوط به سفارش در <code>orders</code> می‌روند، که به‌جای کپی کردن جزئیات مشتری، با <code>customer_id</code> به مشتری‌اش اشاره می‌کند.</p>\n             <p>جدول پهن به دو قسمت تقسیم می‌شود: سه ردیف مشتری، شش ردیف سفارش، و یک خط از هر سفارش به تنها ردیفی که شهر مشتری را می‌داند. تقسیم کردن جدول‌ها طوری که هر واقعیت یک بار ذخیره شود، <b>normalization</b> نام دارد.</p>"
+    ],
+    [
+     "حالا یک آپدیت کافی است",
+     "<p>Ava دوباره نقل مکان می‌کند. این بار دقیقاً یک جا برای عوض کردن هست: ردیف او در <code>customers</code>. هر سه سفارشش شهر را از طریق لینکشان می‌خوانند، پس هر سه هم‌زمان Lyon را نشان می‌دهند.</p>\n             <p>و Cleo می‌تواند سفارشش را لغو کند بدون اینکه فراموش شود: ردیف مشتری‌اش به آن وابسته نیست. بهایش یک join است هر وقت سفارش‌ها و شهرها را با هم بخواهی، که joinها برای همان ساخته شده‌اند.</p>"
+    ]
+   ]
+  },
+  "many-to-many": {
+   "title": "یک‌به‌چند و چندبه‌چند",
+   "steps": [
+    [
+     "یک‌به‌چند: کلید سمت «چند» است",
+     "<p>یک اپ مدرسه ساده شروع می‌کند: هر دانشجو یک درس برمی‌دارد. این <b>یک‌به‌چند</b> است: یک درس دانشجوهای زیادی دارد، هر دانشجو یک درس دارد. کلید سمت «چند» می‌رود: <code>students.course_id</code> به درس اشاره می‌کند.</p>\n             <p>سه دانشجو به Math اشاره می‌کنند، یکی به Music. همان شکل سفارش‌هایی است که به مشتری‌ها اشاره می‌کنند.</p>"
+    ],
+    [
+     "یک دانشجو دو درس برمی‌دارد",
+     "<p>بعد Ava برای Art هم ثبت‌نام می‌کند. ردیف او یک سلول <code>course_id</code> دارد، و فقط می‌تواند یک درس را نگه دارد. نوشتن 2 آنجا او را از Math بیرون می‌اندازد.</p>\n             <p>راه‌حل‌های وسوسه‌انگیز هر دو تله‌اند. یک لیست متنی مثل <code>'1,2'</code> را نمی‌توان join کرد، با foreign key چک کرد یا ایندکس زد. ستون‌های اضافه (<code>course_id_2</code>، <code>_3</code> و…) تعداد درس‌ها را سقف می‌گذارند و هر کوئری را مجبور می‌کنند همهٔ آن‌ها را چک کند. دانشجوها و درس‌ها <b>چندبه‌چند</b> هستند: هیچ سمتی نمی‌تواند کلید را نگه دارد.</p>"
+    ],
+    [
+     "جدولی از جفت‌ها",
+     "<p>به خود رابطه یک جدول بده. هر ردیف <code>enrolments</code> یک جفت است: این دانشجو این درس را برمی‌دارد. دو foreign key دارد، یکی به هر سمت اشاره می‌کند، و <code>UNIQUE</code> جلوی وارد شدن دوبارهٔ همان جفت را می‌گیرد.</p>\n             <p>Ava دو ردیف دارد، پس دو درس برمی‌دارد. Math در سه ردیف ظاهر می‌شود، پس سه دانشجو دارد. هر تعدادی در هر سمت، و جدول‌های دانشجو و درس دقیقاً همان‌طور که بودند می‌مانند. این یک <b>junction table</b> است.</p>"
+    ],
+    [
+     "برنامهٔ زمانی Ava",
+     "<p>برای خواندن در عرض، دو بار join کن: از دانشجو به enrolmentهایش، و از هر enrolment به درسش. دو جفت Ava به Math و Art می‌رسند.</p>\n             <p>جدول junction در وسط هر سؤال دربارهٔ رابطه می‌نشیند. یک join اضافه هزینه دارد، و می‌تواند هر تعدادی لینک را نگه دارد.</p>"
+    ],
+    [
+     "از طرف دیگر بخوانش",
+     "<p>همان جدول سؤال را برعکس هم جواب می‌دهد: چه کسی در Math است؟ از درس شروع کن، از طریق enrolmentهایش، به دانشجوها: Ava و Ben و Dan.</p>\n             <p>جدول‌های junction همه‌جا هستند: محصولات و سفارش‌ها (خط‌های سفارش)، کاربرها و گروه‌ها (عضویت‌ها)، پست‌ها و تگ‌ها. اغلب ستون‌های خودشان را هم بزرگ می‌کنند، مثل یک نمره یا تاریخ عضویت، چون آن واقعیت‌ها به جفت تعلق دارند، نه به هیچ‌یک از طرف‌ها.</p>"
+    ]
+   ]
+  },
+  "choosing-keys": {
+   "title": "انتخاب کلیدها",
+   "steps": [
+    [
+     "مشتری‌ها با ایمیل کلید خورده‌اند",
+     "<p>ایمیل برای هر مشتری یکتاست، پس این فروشگاه آن را primary key کرد، و هر سفارش ایمیل کسی را که آن را ثبت کرده ذخیره می‌کند. صفحهٔ حساب Ava با join روی آن، سه سفارشش را لیست می‌کند.</p>\n             <p>کلیدها بر اساس مقدار رنگ شده‌اند: هر سفارشی که <code>{{EXPR:U}}</code> را حمل می‌کند با ردیف Ava در رنگ مطابقت دارد، و یک خط هر کدام را به او وصل می‌کند.</p>"
+    ],
+    [
+     "Ava ایمیلش را عوض می‌کند",
+     "<p>Ava یک آدرس ایمیل تازه می‌گیرد و پروفایلش را آپدیت می‌کند. کلیدش عوض می‌شود، ولی سه سفارشش هنوز می‌گویند <code>{{EXPR:U}}</code>، که حالا به هیچ‌کس تعلق ندارد. خط‌هایشان آویزان می‌مانند: به جدول اشاره می‌کنند و ردیفی پیدا نمی‌کنند.</p>\n             <p>صفحهٔ حسابش هیچ سفارشی نشان نمی‌دهد. (اگر foreign key اعلام شده بود، Postgres به‌جای آن آپدیت را رد می‌کرد و Ava را با ایمیل قدیمی‌اش گیر می‌انداخت.)</p>"
+    ],
+    [
+     "تغییر را آبشاری کن",
+     "<p><code>ON UPDATE CASCADE</code> تغییر را در هر ردیفی که به مقدار قدیمی اشاره می‌کند دنبال می‌کند. سه سفارش او بازنویسی می‌شوند، و خط‌ها دوباره وصل می‌شوند.</p>\n             <p>کار می‌کند، ولی یک ویرایش پروفایل همین‌طور چهار ردیف را بازنویسی کرد، و هر فاکتور و نظر و خط logای را که ایمیل او را ذخیره می‌کند بازنویسی می‌کرد. و کلیدی که مردم می‌توانند ببینند و عوضش کنند، مثل ایمیل، عوض خواهد شد.</p>"
+    ],
+    [
+     "کلیدی که هیچ معنایی ندارد",
+     "<p>دوباره با یک عدد ساده به‌عنوان کلید شروع کن. <code>id</code> را دیتابیس تولید می‌کند، به هیچ‌کس نشان داده نمی‌شود، و هیچ معنایی ندارد، پس هرگز دلیلی برای عوض کردنش نیست. سفارش‌ها به id اشاره می‌کنند.</p>\n             <p>ایمیل هنوز یکتاست (یک قید <code>UNIQUE</code> آن قانون را نگه می‌دارد)، ولی حالا فقط یک ستون است، مثل نام.</p>"
+    ],
+    [
+     "دوباره ایمیل را عوض کن",
+     "<p>Ava دوباره ایمیلش را عوض می‌کند. یک سلول در یک ردیف عوض می‌شود. سفارش‌های او به id 1 اشاره می‌کنند، که تکان نخورده، پس هر خط وصل می‌ماند و صفحهٔ حسابش هنوز هر سه سفارش را لیست می‌کند.</p>\n             <p>به همین دلیل است که بیشتر جدول‌ها یک id تولیدشده (یا یک UUID) را به‌عنوان primary key استفاده می‌کنند، و شناسه‌های دنیای واقعی مثل ایمیل‌ها، نام‌های کاربری و کدهای محصول را به‌عنوان ستون‌های یکتایی نگه می‌دارند که آزادند عوض شوند.</p>"
+    ]
+   ]
+  },
+  "data-types": {
+   "title": "نوع‌های داده",
+   "steps": [
+    [
+     "تاریخ‌هایی که به‌صورت متن ذخیره شده‌اند مثل متن مرتب می‌شوند",
+     "<p>کسی تاریخ سفارش‌ها را به‌صورت متن ذخیره کرد، همان‌طور که مردم می‌نویسند: <code>9/1</code>، <code>10/2</code>. صفحهٔ ادمین آخرین سفارش‌ها را اول لیست می‌کند، و بالایی از سپتامبر است، با اینکه سفارش نوامبر همان‌جاست.</p>\n             <p>متن حرف‌به‌حرف مرتب می‌شود. <code>'9'</code> بعد از <code>'1'</code> می‌آید، پس <code>'9/1'</code> بالای <code>'11/20'</code> و <code>'10/2'</code> مرتب می‌شود. برای Postgres این‌ها رشته‌اند؛ نمی‌داند تاریخ‌اند.</p>"
+    ],
+    [
+     "مقایسه‌ها هم اشتباه می‌شوند",
+     "<p>«سفارش‌ها از اول سپتامبر» باید سه سفارش باشد. وقتی متن را مقایسه می‌کنی، <code>'10/2' &gt;= '9/1'</code> غلط است، چون <code>'1'</code> از <code>'9'</code> کمتر است. اکتبر و نوامبر بیرون می‌افتند، و صفحه یک سفارش نشان می‌دهد.</p>\n             <p>بدون خطا، فقط جواب‌های اشتباه. و چیزی جلوی کسی را نمی‌گیرد که <code>'13/45'</code> یا <code>'next week'</code> را در ستون تایپ کند.</p>"
+    ],
+    [
+     "از نوع date استفاده کن",
+     "<p>ستون را به <code>date</code> تبدیل کن. حالا Postgres تاریخ‌های واقعی ذخیره می‌کند، آن‌ها را بر اساس زمان مرتب می‌کند، به‌عنوان تاریخ مقایسه‌شان می‌کند، و هر چیزی را که تاریخ نباشد رد می‌کند.</p>\n             <p>نوامبر اول می‌آید و هر سه سفارش پاییزی برگشته‌اند. همین برای <code>timestamptz</code> برای لحظه‌ها در زمان، <code>int</code> برای شمارش‌ها و <code>boolean</code> برای بله/خیر هم صادق است: نوع یک قانون است که دیتابیس برایت نگه می‌دارد.</p>"
+    ],
+    [
+     "پول با floating point",
+     "<p>قیمت‌ها به‌صورت <code>float</code> ذخیره شده بودند. یک استیکر 0.10 دلاری و یک پین 0.20 دلاری با هم می‌شوند… <code>0.30000000000000004</code>.</p>\n             <p>Floating point عددها را به‌صورت دودویی ذخیره می‌کند، و بیشتر کسرهای اعشاری (مثل 0.1) را نمی‌توان در دودویی دقیق نوشت، همان‌طور که ⅓ را نمی‌توان در اعشار دقیق نوشت. خطای کوچک برای اینکه چک کوپن «دقیقاً 0.30 دلار» شکست بخورد کافی است، و در جمع‌های زیاد، سنت‌ها سر می‌خورند.</p>"
+    ],
+    [
+     "برای پول از numeric استفاده کن",
+     "<p><code>numeric(10, 2)</code> عددهای اعشاری را دقیق ذخیره می‌کند، با دو رقم بعد از نقطه. 0.10 + 0.20 دقیقاً 0.30 است، و کوپن کار می‌کند.</p>\n             <p>برای پول و هر چیز دیگری که باید تا سنت درست جمع شود از <code>numeric</code> استفاده کن (یا سنت‌های کامل در یک <code>int</code>)؛ <code>float</code> را برای اندازه‌گیری‌هایی نگه دار که یک خطای کوچک در آن‌ها مهم نیست.</p>"
+    ]
+   ]
+  },
+  "denormalize": {
+   "title": "کی denormalize کنیم",
+   "steps": [
+    [
+     "گزارشی که با join ساخته شده",
+     "<p>گزارش فروش درآمد را بر اساس شهر مشتری و دسته‌بندی محصول گروه‌بندی می‌کند. در یک طراحی نرمال‌شده، آن‌ها در جدول‌های مختلف زندگی می‌کنند، پس هر لود سفارش‌ها را به مشتری‌ها و به محصولات join می‌کند، بعد گروه‌بندی می‌کند.</p>\n             <p>با شش سفارش این چیزی نیست. با پنجاه میلیون، و داشبوردی که هر دقیقه ریلود می‌شود، آن joinها هر بار بخش پرهزینه‌اند.</p>"
+    ],
+    [
+     "یک کپی تخت‌شده ذخیره کن",
+     "<p>joinها را یک بار انجام بده و جواب را نگه دار: <code>sales_report</code> هر سفارش را با شهر و دسته‌بندی‌اش که داخلش کپی شده ذخیره می‌کند. گزارش یک جدول را می‌خواند بدون هیچ joinای.</p>\n             <p>این همان <b>denormalizing</b> است: عمداً یک واقعیت را در بیشتر از یک جا ذخیره کنی، تا خواندن ارزان‌تر شود. شهرهایی که نرمال‌سازی با دقت یک بار ذخیره‌شان کرده بود، دوباره کپی می‌شوند.</p>"
+    ],
+    [
+     "کپی کهنه می‌شود",
+     "<p>Ava به Lyon نقل مکان می‌کند. ردیف او در <code>customers</code> عوض می‌شود، ولی چیزی به <code>sales_report</code> دست نمی‌زند: سه سفارش او آنجا هنوز Paris می‌گویند.</p>\n             <p>گزارش حالا اشتباه است، و اشتباه به نظر نمی‌رسد. این دقیقاً همان update anomaly است که نرمال‌سازی برای جلوگیری از آن بود، و عمداً دعوت شده برگردد.</p>"
+    ],
+    [
+     "هر تغییر باید به هر کپی برسد",
+     "<p>برای اینکه کپی صادق بماند، هر writeای که شهری را عوض می‌کند باید کپی‌ها را هم آپدیت کند: در همان transaction، یا در یک trigger روی <code>customers</code>. یک جابه‌جایی حالا چهار ردیف می‌نویسد.</p>\n             <p>و جا انداختن یک مسیر آسان است: یک ابزار ادمین، یک import انبوه، یک فیکس دستی. هر کدام باید بداند کپی وجود دارد.</p>"
+    ],
+    [
+     "یا طبق برنامه بازسازی‌اش کن",
+     "<p>یک معاملهٔ ساده‌تر برای گزارش‌ها: یک <b>materialized view</b> یک کپی ذخیره‌شده از نتیجهٔ یک کوئری است که Postgres وقتی بگویی <code>REFRESH</code> آن را بازسازی می‌کند. writeها ساده می‌مانند (یک ردیف وقتی Ava جابه‌جا می‌شود)، و گزارش حداکثر یک ساعت قدیمی است.</p>\n             <p>پس: به‌صورت پیش‌فرض نرمال کن، و فقط جایی denormalize کن که خواندنی برای هر بار محاسبه خیلی کند است، و تصمیم گرفته‌ای کپی چطور درست می‌ماند، چه با آپدیت کردن هر کپی و چه با پذیرفتن تأخیر refresh.</p>"
+    ]
+   ]
+  }
+ }
+}

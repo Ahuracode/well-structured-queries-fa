@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-XKyaHtl9.js";var t=e({NotFound:()=>n,default:()=>r}),n={title:`페이지를 찾을 수 없어요`,description:`죄송해요. 찾으시는 페이지가 없거나 다른 곳으로 이동되었어요.`,backHome:`홈으로 돌아가기`,goBack:`이전 페이지로`},r={NotFound:n};export{t as n,r as t};

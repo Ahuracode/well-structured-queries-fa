@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-XKyaHtl9.js";var t=e({NotFound:()=>n,default:()=>r}),n={title:`找不到頁面`,description:`抱歉,您要找的頁面不存在或已移至他處。`,backHome:`返回首頁`,goBack:`返回上一頁`},r={NotFound:n};export{t as n,r as t};

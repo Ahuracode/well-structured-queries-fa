@@ -1,0 +1,1 @@
+import{m as e}from"./index-CKkThKqQ.js";import{c as t}from"./useSelector-ClkdxwWW.js";var n=t();function r(){return(0,n.jsx)(e,{})}export{r as notFoundComponent};
