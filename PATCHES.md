@@ -128,3 +128,9 @@ The user reported the drawer list ends and does not go further down — chapter 
 - Drawer toggle (`wsq-app/assets/index-CfNQlW8N.js`, `Gl`): on open it used to `scrollIntoView` the current lesson link; now it collapses every chapter (`Z.openChap=null,su()`) so all 9 chapter headers fit in the drawer without inner scrolling. The current chapter still gets the `active` (accent) folder mark, so the user can see where he is; tapping any chapter expands it as before (`cu` is untouched).
 
 **Warning: this fix also lives OUTSIDE `patch-build.mjs`** — re-running the script reverts it; re-apply the edits in this section and the sections above afterwards.
+
+## Marketing sections below the course removed (2026-12-08, user order)
+
+The user said the lower homepage content is not part of the course at all and asked to remove it from the title "Queries: یادگیری SQL با تماشای اجرای آن" down. The shell homepage below the course iframe contained the H1 + long description, how-it-works, what-you'll-learn, key features, who-uses-it, free-examples, FAQ, discover-more and the footer. Fixed with a CSS rule only (no SSR edit, so no new hydration mismatch): `<style>.wsq-hero~.site-section{display:none!important}</style>` in the `<head>` of `index.html`, `en/index.html` and `404.html`. The `~` sibling selector hides exactly the two `.site-section` elements after the hero (the lower-content div and the footer), only on the home page (other routes have no `.wsq-hero`). Verified locally in a real browser: both sections `display:none`, hero + course iframe visible, page height = viewport only. The text is still in the DOM/source (hidden, not deleted) — a full removal from the React render was judged riskier than the visual removal the user asked for.
+
+**Warning: this fix also lives OUTSIDE `patch-build.mjs`** — re-running the script reverts it; re-apply the edits in this section and the sections above afterwards.
